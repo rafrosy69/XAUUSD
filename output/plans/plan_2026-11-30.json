@@ -1,0 +1,62 @@
+{
+ "tday": "2026-11-30",
+ "asof": "2026-11-29T23:18:00+00:00",
+ "price": 3673.54,
+ "bias": "Rialzista",
+ "score": 0.35,
+ "close": "2026-11-30T22:00:00+00:00",
+ "invalidation": 3630.8,
+ "evaluated": false,
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3646.6,
+   "zone_hi": 3657.3,
+   "trigger": null,
+   "entry": 3651.9,
+   "stop": 3630.8,
+   "risk": 21.1,
+   "targets": [
+    {
+     "price": 3678.2,
+     "rr": 1.25,
+     "label": "Massimo di ieri (PDH) +4",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 2.28,
+     "label": "Pivot R1 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.25,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3678.2,
+   "zone_hi": 3693.3,
+   "trigger": 3693.3,
+   "entry": 3695.9,
+   "stop": 3677.6,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3758.4,
+     "rr": 3.41,
+     "label": "Pivot R2 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 3.41,
+   "title": "Rottura rialzista"
+  }
+ ]
+}
