@@ -576,12 +576,16 @@ def summary_line(v: dict) -> str:
 
 # ----------------------------------------------------------------------------- page: style and script
 CSS = r"""
-:root{color-scheme:light dark;--bg:#f6f3ec;--card:#fff;--ink:#1c222b;--mut:#626d7f;--line:#e7e1d5;--soft:#f3efe7;--gold:#a67710;--goldbg:#fbf2d9;
---up:#0a7f58;--upbg:#e2f5ec;--down:#c62f41;--downbg:#fdeaec;--blue:#2560cf;--bluebg:#e7effd;--sh:0 1px 2px rgba(28,34,43,.05),0 8px 24px rgba(28,34,43,.06)}
-@media (prefers-color-scheme:dark){:root{--bg:#0c1015;--card:#141a22;--ink:#e8edf3;--mut:#96a3b4;--line:#242d3a;--soft:#1b222c;--gold:#e3b341;--goldbg:#2a2413;
---up:#2ebd85;--upbg:#11281f;--down:#f6566b;--downbg:#2c171b;--blue:#6aaeff;--bluebg:#14243b;--sh:none}}
+/* Dark blue page, white boxes. The colours of text, links and lines come in two sets: c… on the page background,
+   k… inside the boxes; --ink, --mut, --blue and --line always hold the set of the place where they are used. */
+:root{color-scheme:dark;--bg:#263040;--cink:#f4f1ea;--cmut:#b9c2ce;--cblue:#9cc4ff;--cline:#3d4859;
+--card:#fff;--kink:#1c222b;--kmut:#626d7f;--kblue:#2560cf;--kline:#e7e1d5;--soft:#f3efe7;--gold:#a67710;--goldbg:#fbf2d9;--sun:#e3b341;
+--up:#0a7f58;--upbg:#e2f5ec;--down:#c62f41;--downbg:#fdeaec;--bluebg:#e7effd;--sh:0 1px 2px rgba(0,0,0,.25),0 10px 26px rgba(0,0,0,.28);
+--ink:var(--kink);--mut:var(--kmut);--blue:var(--kblue);--line:var(--kline)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
+body{--ink:var(--cink);--mut:var(--cmut);--blue:var(--cblue);--line:var(--cline)}
+.card,.bar nav a,.banner,.note,.warnbox,.pastnote,.pager a{--ink:var(--kink);--mut:var(--kmut);--blue:var(--kblue);--line:var(--kline);color:var(--ink);color-scheme:light}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
 .wrap{max-width:960px;margin:0 auto;padding:14px 18px 48px}
 a{color:var(--blue)}
@@ -595,7 +599,7 @@ a{color:var(--blue)}
 .bar nav a svg{width:20px;height:20px;flex:none;color:var(--gold)}
 .bar nav a:hover{border-color:var(--gold);background:var(--goldbg)}
 .bar nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.bar nav a.on,.bar nav a.on:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bar nav a.on,.bar nav a.on:hover{background:var(--sun);border-color:var(--sun);color:var(--kink)}
 .bar nav a.on svg{color:inherit}
 h1{font-size:15px;font-weight:600;color:var(--mut);margin:0 0 12px}
 h1 b{color:var(--ink);font-weight:750}
@@ -769,7 +773,7 @@ details.fold .frows{padding:0 20px 6px;border-top:1px solid var(--line)}
 .card.sum b{font-size:16.5px}
 .big2{font-size:17.5px;margin:8px 0 0;line-height:1.4}
 .days{display:grid;gap:10px}
-a.dayc{display:block;color:inherit;text-decoration:none;padding:15px 20px}
+a.dayc{display:block;color:var(--ink);text-decoration:none;padding:15px 20px}
 a.dayc:hover{border-color:var(--gold)}
 .dh{display:flex;justify-content:space-between;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
 .dh b{display:inline-block;font-size:17px;font-weight:740}
@@ -784,8 +788,8 @@ a.dayc:hover{border-color:var(--gold)}
 .pager{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
 .pager a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 15px;font-size:14px;font-weight:600;white-space:nowrap}
 .pager a:hover{border-color:var(--gold)}
-.upd{display:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 24px);padding:10px 12px 10px 18px;border-radius:16px;background:var(--ink);color:var(--bg);font-size:14.5px;line-height:1.4;box-shadow:0 10px 34px rgba(0,0,0,.35)}
-.upd button{flex:none;background:var(--gold);color:#fff;border:0;border-radius:999px;padding:7px 16px;font:inherit;font-weight:750;font-size:14px;cursor:pointer}
+.upd{display:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 24px);padding:10px 12px 10px 18px;border-radius:16px;background:var(--sun);color:var(--kink);font-size:14.5px;line-height:1.4;box-shadow:0 10px 34px rgba(0,0,0,.45)}
+.upd button{flex:none;background:var(--kink);color:#fff;border:0;border-radius:999px;padding:7px 16px;font:inherit;font-weight:750;font-size:14px;cursor:pointer}
 @media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:939px){.hero.hs{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:700px) and (max-width:939px){.hs>.side{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}}
@@ -799,7 +803,7 @@ a.dayc:hover{border-color:var(--gold)}
 .bar{gap:11px;margin-bottom:16px}}
 @media (max-width:640px){.bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
 .bar nav a{flex-direction:column;justify-content:flex-start;gap:4px;min-width:0;padding:9px 4px;border-radius:13px;font-size:13.5px;white-space:normal;text-align:center}}
-@media print{body{background:#fff}.card{box-shadow:none}.banner,.seg,.upd,.bar nav,.pager{display:none!important}}
+@media print{body{background:#fff;--ink:var(--kink);--mut:var(--kmut);--blue:var(--kblue);--line:var(--kline)}.card{box-shadow:none}.banner,.seg,.upd,.bar nav,.pager{display:none!important}}
 """
 
 JS = r"""

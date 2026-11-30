@@ -205,9 +205,8 @@ def latest_replay(out_dir: str) -> dict | None:
 
 # ----------------------------------------------------------------------------- page chrome
 def _head(cfg: dict, title: str, desc: str, root: str, path: str, article: bool, dark: bool = False) -> str:
-    theme = ("<meta name='theme-color' content='#0a0e13'><meta name='color-scheme' content='dark'>" if dark else
-             "<meta name='theme-color' content='#f6f3ec' media='(prefers-color-scheme: light)'>"
-             "<meta name='theme-color' content='#0c1015' media='(prefers-color-scheme: dark)'><meta name='color-scheme' content='light dark'>")
+    # colour of the browser bar on phones: the page background (plain pages: dark blue; technical pages: almost black)
+    theme = f"<meta name='theme-color' content='{'#0a0e13' if dark else '#263040'}'><meta name='color-scheme' content='dark'>"
     tags = [f"<meta name='description' content='{E(desc)}'>",
             f"<meta name='robots' content='{'index,follow' if cfg['indicizzabile'] else 'noindex,nofollow'}'>", theme,
             f"<link rel='icon' type='image/svg+xml' href='{ICON_URI}'>",
