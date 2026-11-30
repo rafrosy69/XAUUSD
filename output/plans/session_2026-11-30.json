@@ -75,6 +75,12 @@
      "rr": 3.41,
      "label": "Pivot R2 +2",
      "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 8.4,
+     "label": "Cifra tonda 3850 +1",
+     "proj": false
     }
    ],
    "rr1": 3.41,
