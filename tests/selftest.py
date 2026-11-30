@@ -479,10 +479,11 @@ def test_site():
         assert "href='dettagli/index.html'" in index and "href='../dettagli/2026-11-16.html'" in last
         # menu at the top of every page: the three pages of the site, the current one marked
         on = " class='on' aria-current='page'"
+        assert [m[:3] for m in site.MENU] == [("latest", "index.html", "Oggi"), ("archive", "archivio/index.html", "Giorni passati"),
+                                              ("tech", "dettagli/index.html", "Per chi fa trading")]
+        assert all(icon.startswith("<svg ") and "aria-hidden='true'" in icon for _, _, _, icon in site.MENU)
         menu = lambda root, here: "<nav aria-label='Pagine del sito'>" + "".join(
-            f"<a href='{root}{href}'{on if key == here else ''}>{label}</a>" for key, href, label in (
-                ("latest", "index.html", "Oggi"), ("archive", "archivio/index.html", "Giorni passati"),
-                ("tech", "dettagli/index.html", "Per chi fa trading"))) + "</nav>"
+            f"<a href='{root}{href}'{on if key == here else ''}>{icon}<span>{label}</span></a>" for key, href, label, icon in site.MENU) + "</nav>"
         assert menu("", "latest") in index and menu("../", "latest") in last and menu("../", "archive") in arch
         assert menu("../", "") in first, "a past day: no page of the menu is the current one"
         for text in (tech, tech_first):
@@ -542,6 +543,9 @@ def test_site():
         assert "<span>Minimo di venerdì</span><b>3850,0</b>" in shut and "<span>Massimo di venerdì</span><b>3900,0</b>" in shut
         assert "<span>Tra minimo e massimo</span><b>50 $</b><small>di solito 95 $</small>" in shut      # market closed: the last session
         assert "<span>Chiusura del giorno prima</span><b>3876,6</b>" in shut and "<b id='pxeur'>3530 €</b>" in shut and not jargon(shut)
+        exact = simple.body(dict(live, prev_hl={"high": 3900.0, "low": 3850.0, "base": 3870.0}), {"latest": True})
+        assert "<span>Chiusura del giorno prima</span><b>3870,0</b>" in exact, "the stored close wins over the one derived from the change"
+        assert f"{simple.fnum(live['prev_close'] - 3870.0, 1, True)} $" in exact
         assert "id='oro-data'" in read("archivio/2026-11-16.html") and "2 idee in attesa" in read("archivio/index.html")
         # a summary that cannot be drawn never breaks the site: that page falls back to the official plan
         simple.save(out, dict(live, trend={"level": 9}))
@@ -660,6 +664,7 @@ def test_plain_pages():
         assert max(r["close"] for r in v["past"][:3]) <= y["high"] and y["low_day"] <= iso(d0) and y["high_day"] <= iso(d0)
         assert v["eur"] is None and v["feed_ok"] is False and v["adr"] > 0
         assert v["prev_hl"]["low"] <= v["prev_close"] <= v["prev_hl"]["high"]
+        assert abs(v["prev_hl"]["base"] - v["prev_close"] / (1 + v["prev_chg"])) < 0.2
         assert len(v["ideas"]) == len(A["scenarios"]) and all(i["state"] == "in attesa" and i["official"] for i in v["ideas"])
         assert v["test"] == {"days": 250, "trades": 221, "win": 38.0, "avg": -0.096, "se": 0.083}
         A, v, n = run(out, d0, 15, 0)                                    # afternoon refresh: the official ideas are still there
@@ -711,7 +716,7 @@ def test_plain_pages():
             assert not jargon(text), (name, jargon(text))
         assert "Le idee di oggi" in index and "id='px'" in index and "id='banner'" in index and "Tendenza" in index
         assert "Rispetto al passato" in index and "Nell'ultimo anno" in index and "Tra minimo e massimo" in index and "In euro" not in index
-        assert "Rispetto al passato" not in past and "Per chi fa trading</a></nav>" in index + past + arch
+        assert "Rispetto al passato" not in past and "<span>Per chi fa trading</span></a></nav>" in index + past + arch
         assert json.loads(site.BLOB_RE.search(tech).group(1))["feed"] is False
         blob = json.loads(re.search(r"id='oro-data'>(.*?)</script>", index).group(1))
         assert blob["live"] is True and blob["market_open"] is True and blob["prev_close"] == rec0["price"] and blob["since"] == "rispetto a ieri"

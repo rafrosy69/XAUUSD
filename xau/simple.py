@@ -295,7 +295,8 @@ def view(A: dict, X: dict) -> dict:
         # figures added later: the page shows each one only when it is there
         "eur": _f(eur, 5) if eur and eur > 0 else None,                 # dollars for one euro
         "adr": _f(A["ind"].get("adr20")),                               # usual distance between the low and the high of a day
-        "prev_hl": {"high": _f(prev["high"]), "low": _f(prev["low"])},  # last complete session
+        # last complete session: its extremes and the close it started from
+        "prev_hl": {"high": _f(prev["high"]), "low": _f(prev["low"]), "base": _f(prev["close"] / (1 + prev["chg"]))},
         "past": past, "year": year,
         "feed_ok": bool(X.get("feed_ok")),                              # the live quote agreed with our prices at this update
     }
@@ -586,12 +587,16 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-a
 a{color:var(--blue)}
 .up{color:var(--up)}.down{color:var(--down)}.mut{color:var(--mut)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--sh);min-width:0}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:0 0 18px}
+.bar{display:flex;flex-direction:column;align-items:center;gap:13px;margin:0 0 22px}
 .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:780;font-size:18px;letter-spacing:-.01em}
 .brand svg{width:30px;height:30px;flex:none}
-.bar nav{display:flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
-.bar nav a{color:var(--mut);text-decoration:none;font-size:14.5px;font-weight:650;padding:5px 14px;border-radius:999px;white-space:nowrap}
-.bar nav a.on{background:var(--ink);color:var(--bg)}
+.bar nav{display:flex;justify-content:center;gap:10px}
+.bar nav a{display:flex;align-items:center;justify-content:center;gap:9px;min-width:140px;padding:10px 20px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);font-size:16px;font-weight:720;line-height:1.25;text-decoration:none;white-space:nowrap;box-shadow:var(--sh);transition:border-color .15s,background-color .15s}
+.bar nav a svg{width:20px;height:20px;flex:none;color:var(--gold)}
+.bar nav a:hover{border-color:var(--gold);background:var(--goldbg)}
+.bar nav a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.bar nav a.on,.bar nav a.on:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bar nav a.on svg{color:inherit}
 h1{font-size:15px;font-weight:600;color:var(--mut);margin:0 0 12px}
 h1 b{color:var(--ink);font-weight:750}
 h1.big{font-size:29px;line-height:1.2;color:var(--ink);font-weight:780;letter-spacing:-.02em;margin:6px 0 4px}
@@ -791,8 +796,9 @@ a.dayc:hover{border-color:var(--gold)}
 @media (max-width:560px){body{font-size:16px}.wrap{padding:12px 12px 40px}.card{padding:16px;border-radius:16px}.idea{padding-left:21px}.price{font-size:44px}
 .ch{height:200px;margin-right:52px}.ch .x.opt{display:none}h2{font-size:20px;margin-top:30px}.done,.evs{padding:4px 16px}a.dayc,details.fold summary,.card.sum{padding:14px 16px}details.fold .frows{padding:0 16px 4px}.trend .lab{font-size:25px}
 .seg label{padding:5px 11px}.drow{grid-template-columns:30px minmax(0,1fr)}.drow .r{grid-column:2}.brand{font-size:17px}h1.big{font-size:26px}
-.bar{margin-bottom:14px}.bar nav{flex:1 1 100%}.bar nav a{flex:auto;text-align:center;padding:6px 8px;font-size:14px}}
-@media (max-width:350px){.bar nav a{font-size:13px;padding:6px 5px}}
+.bar{gap:11px;margin-bottom:16px}}
+@media (max-width:640px){.bar nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+.bar nav a{flex-direction:column;justify-content:flex-start;gap:4px;min-width:0;padding:9px 4px;border-radius:13px;font-size:13.5px;white-space:normal;text-align:center}}
 @media print{body{background:#fff}.card{box-shadow:none}.banner,.seg,.upd,.bar nav,.pager{display:none!important}}
 """
 
@@ -961,7 +967,9 @@ def _hero(v: dict, past: bool) -> str:
                 label, badge = "Ultimo prezzo dell’oro", "mercato fermo"
                 when = f"Nessuno scambio dalle {report.hm(asof)} di {day_name(asof)} (ora italiana)"
         else:                           # nothing has traded since the last close: show the change of that session
-            base = v["prev_close"] / (1 + v["prev_chg"]) if v.get("prev_chg") is not None else v["prev_close"]
+            base = (v.get("prev_hl") or {}).get("base")                    # the close before that session
+            if not base:
+                base = v["prev_close"] / (1 + v["prev_chg"]) if v.get("prev_chg") is not None else v["prev_close"]
             chg, label, badge = v["prev_close"] - base, "Ultimo prezzo dell’oro", "mercato chiuso"
             since = f"nella giornata di {weekday(pd.Timestamp(v['prev_day']))}"
             when = f"Riapre {reopen_phrase(_ts(v['open']))} (ora italiana)"
@@ -988,7 +996,7 @@ def _hero(v: dict, past: bool) -> str:
     elif not past and not v["market_open"] and v.get("prev_hl") and v.get("prev_day"):      # market closed: the last session
         lo, hi, name = v["prev_hl"]["low"], v["prev_hl"]["high"], weekday(pd.Timestamp(v["prev_day"]))
         tiles = [(f"Minimo di {name}", px(lo), ""), (f"Massimo di {name}", px(hi), ""), ("Tra minimo e massimo", f"{usd(hi - lo)} $", usual)]
-        if v.get("prev_chg") is not None:                              # `base`: the close before that session
+        if v["prev_hl"].get("base") or v.get("prev_chg") is not None:
             tiles.append(("Chiusura del giorno prima", px(base), ""))
     if tiles:
         mm = "<div class='mm'>" + "".join(f"<div><span>{a}</span><b>{b}</b>{c}</div>" for a, b, c in tiles) + "</div>"

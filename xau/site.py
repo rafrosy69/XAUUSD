@@ -53,12 +53,18 @@ ICON_SVG = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' aria-hi
 ICON_URI = "data:image/svg+xml," + quote(ICON_SVG.replace(" aria-hidden='true'", ""), safe="")
 
 SITE_CSS = """
-.sitebar{display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:-4px 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.brand{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.1px}
-.brand svg{width:24px;height:24px;flex:none}
-.sitelinks{display:flex;gap:2px}
-.sitelinks a{color:var(--muted);text-decoration:none;font-size:13px;padding:5px 11px;border-radius:7px;white-space:nowrap}
-.sitelinks a:hover,.sitelinks a.on{color:var(--text);background:var(--panel2)}
+.sitebar{display:flex;flex-direction:column;align-items:center;gap:12px;margin:-4px 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.1px}
+.brand svg{width:26px;height:26px;flex:none}
+.sitelinks{display:flex;justify-content:center;gap:8px}
+.sitelinks a{display:flex;align-items:center;justify-content:center;gap:8px;min-width:130px;padding:9px 18px;border-radius:10px;background:var(--panel);border:1px solid var(--line);color:var(--text);font-size:14.5px;font-weight:650;line-height:1.25;text-decoration:none;white-space:nowrap}
+.sitelinks a svg{width:18px;height:18px;flex:none;color:var(--gold)}
+.sitelinks a:hover{border-color:var(--gold)}
+.sitelinks a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sitelinks a.on{background:var(--text);border-color:var(--text);color:var(--bg)}
+.sitelinks a.on svg{color:inherit}
+@media (max-width:640px){.sitelinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%}
+.sitelinks a{flex-direction:column;justify-content:flex-start;gap:4px;min-width:0;padding:8px 4px;font-size:12.5px;white-space:normal;text-align:center}}
 .sitenote{display:flex;justify-content:space-between;align-items:center;gap:6px 16px;flex-wrap:wrap;margin:0 0 16px;padding:10px 14px;border-radius:10px;background:rgba(88,166,255,.08);border:1px solid rgba(88,166,255,.35);color:#c5d0dc;font-size:13px}
 .sitenote b{color:var(--text)}
 .sitenote a{white-space:nowrap;font-weight:600;text-decoration:none}
@@ -227,24 +233,37 @@ def _head(cfg: dict, title: str, desc: str, root: str, path: str, article: bool,
     return "".join(tags)
 
 
-MENU = (("latest", "index.html", "Oggi"), ("archive", "archivio/index.html", "Giorni passati"),
-        ("tech", "dettagli/index.html", "Per chi fa trading"))
+def _icon(shapes: str) -> str:
+    """Small line drawing beside the name of a page in the menu (it takes the colour of the text)."""
+    return ("<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' "
+            f"stroke-linejoin='round' aria-hidden='true'>{shapes}</svg>")
+
+
+# the pages of the site, in the order of the menu: key, address, name, icon
+MENU = (("latest", "index.html", "Oggi", _icon("<path d='M3 20h18M4 15l5-5 4 3 7-8'/>")),
+        ("archive", "archivio/index.html", "Giorni passati",
+         _icon("<rect x='3.5' y='5' width='17' height='15.5' rx='2.5'/><path d='M3.5 10h17M8 3v4M16 3v4'/>")),
+        ("tech", "dettagli/index.html", "Per chi fa trading",
+         _icon("<path d='M7 3v3M7 14v4M17 6v3M17 16v5'/><rect x='4.5' y='6' width='5' height='8' rx='1'/>"
+               "<rect x='14.5' y='9' width='5' height='7' rx='1'/>")))
+
+
+def _menu(root: str, here: str) -> str:
+    """The buttons of the menu; the page being read is marked."""
+    return "".join(f"<a href='{root}{href}'" + (" class='on' aria-current='page'" if key == here else "") + f">{icon}<span>{label}</span></a>"
+                   for key, href, label, icon in MENU)
 
 
 def _bar(cfg: dict, root: str, here: str) -> str:
     """Name of the site and menu of its pages, at the top of every plain page."""
-    links = "".join(f"<a href='{root}{href}'" + (" class='on' aria-current='page'" if key == here else "") + f">{label}</a>"
-                    for key, href, label in MENU)
     return (f"<header class='bar'><a class='brand' href='{root}index.html'>{ICON_SVG}<span>{E(cfg['titolo'])}</span></a>"
-            f"<nav aria-label='Pagine del sito'>{links}</nav></header>")
+            f"<nav aria-label='Pagine del sito'>{_menu(root, here)}</nav></header>")
 
 
 def _bar_tech(cfg: dict, root: str) -> str:
-    """Navigation of the technical pages (they keep the dark look of the report)."""
-    links = "".join(f"<a href='{root}{href}'" + (" class='on' aria-current='page'" if key == "tech" else "") + f">{label}</a>"
-                    for key, href, label in MENU)
+    """Name of the site and menu on the technical pages (they keep the dark look of the report)."""
     return (f"<div class='sitebar' role='navigation' aria-label='Pagine del sito'><a class='brand' href='{root}index.html'>{ICON_SVG}"
-            f"<span>{E(cfg['titolo'])}</span></a><div class='sitelinks'>{links}</div></div>")
+            f"<span>{E(cfg['titolo'])}</span></a><div class='sitelinks'>{_menu(root, 'tech')}</div></div>")
 
 
 def _contact(c: str) -> str:
