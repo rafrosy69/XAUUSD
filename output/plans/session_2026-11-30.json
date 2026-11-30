@@ -686,6 +686,37 @@
    "title": "Rottura ribassista",
    "pub": "2026-11-30T13:30:00+00:00",
    "official": false,
+   "withdrawn": "2026-11-30T13:55:00+00:00"
+  },
+  {
+   "id": "W",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3595.1,
+   "zone_hi": 3607.0,
+   "trigger": 3595.1,
+   "entry": 3592.4,
+   "stop": 3610.8,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3557.4,
+     "rr": 1.91,
+     "label": "Minimo di ieri (PDL) +2",
+     "proj": false
+    },
+    {
+     "price": 3504.4,
+     "rr": 4.8,
+     "label": "Soglia psicologica 3500 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.91,
+   "title": "Rottura ribassista",
+   "pub": "2026-11-30T13:55:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
