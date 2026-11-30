@@ -1,7 +1,7 @@
 {
  "tday": "2026-11-30",
- "asof": "2026-11-30T00:30:00+00:00",
- "price": 3679.38,
+ "asof": "2026-11-30T00:58:00+00:00",
+ "price": 3684.545,
  "bias": "Rialzista",
  "score": 0.35,
  "close": "2026-11-30T22:00:00+00:00",
@@ -35,6 +35,28 @@
    ],
    "rr1": 1.25,
    "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "C",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3678.2,
+   "zone_hi": 3693.3,
+   "trigger": 3693.3,
+   "entry": 3695.9,
+   "stop": 3677.6,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3758.4,
+     "rr": 3.41,
+     "label": "Pivot R2 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 3.41,
+   "title": "Rottura rialzista"
   }
  ]
 }
