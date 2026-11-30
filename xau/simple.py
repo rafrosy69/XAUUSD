@@ -30,6 +30,9 @@ from .engine import ROME
 
 VERSION = 1
 HALT_MIN = 30             # minutes without trades after which a running session is shown as halted (holiday, early close)
+GRAMS = 31.1034768        # grams in one (troy) ounce
+PAST = (("w1", "Una settimana fa", pd.Timedelta(days=7)), ("m1", "Un mese fa", pd.DateOffset(months=1)),
+        ("m3", "Tre mesi fa", pd.DateOffset(months=3)), ("y1", "Un anno fa", pd.DateOffset(years=1)))
 NAME_RE = re.compile(r"^XAUUSD_briefing_(\d{4}-\d{2}-\d{2})\.html$")
 LIVE_STATES = ("in attesa", "aperto")
 
@@ -219,6 +222,26 @@ def _test(replay: dict | None) -> dict | None:
     return {"days": int(replay["days"]), "trades": int(t["trades"]), "win": _f(t["win"]), "avg": _f(t["avg"], 3), "se": _f(t["se"], 3)}
 
 
+def _history(d1: pd.DataFrame, base: pd.Timestamp) -> tuple:
+    """(past, year) for the card «Rispetto al passato». past: the closing price of the last session on or before
+    the date one week, one month, three months and one year earlier than `base` (the day of the last price);
+    year: highest and lowest price of the twelve months ending on `base`, each with its day. What the daily
+    history does not cover is left out."""
+    past = []
+    for key, _, back in PAST:
+        limit = base - back
+        g = d1[d1["tday"] <= limit]
+        if len(g) and (limit - pd.Timestamp(g["tday"].iloc[-1])).days <= 7:
+            past.append({"k": key, "day": pd.Timestamp(g["tday"].iloc[-1]).strftime("%Y-%m-%d"), "close": _f(g["close"].iloc[-1])})
+    year, start = None, base - pd.DateOffset(years=1)
+    win = d1[(d1["tday"] > start) & (d1["tday"] <= base)]
+    if len(win) and pd.Timestamp(d1["tday"].iloc[0]) <= start:
+        hi, lo = win.loc[win["high"].idxmax()], win.loc[win["low"].idxmin()]
+        year = {"high": _f(hi["high"]), "high_day": pd.Timestamp(hi["tday"]).strftime("%Y-%m-%d"),
+                "low": _f(lo["low"]), "low_day": pd.Timestamp(lo["tday"]).strftime("%Y-%m-%d")}
+    return past, year
+
+
 def view(A: dict, X: dict) -> dict:
     """Everything the plain page needs about the running (or next) session, JSON-serialisable."""
     ev = report.prepare_events(A, X.get("calendar") or [], X.get("context") or {})
@@ -251,6 +274,8 @@ def view(A: dict, X: dict) -> dict:
 
     tf, fl = bias["tf"], bias["flags"]
     halted = bool(A["market_open"] and (X["generated"] - asof) > pd.Timedelta(minutes=HALT_MIN))
+    past, year = _history(d1, tday if A["today"] else pd.Timestamp(prev["tday"]))
+    eur = X.get("eurusd")
     v = {
         "v": VERSION, "final": False, "tday": tday.strftime("%Y-%m-%d"), "asof": _iso(asof), "generated": _iso(X["generated"]),
         "market_open": bool(A["market_open"]), "halted": halted,
@@ -267,6 +292,12 @@ def view(A: dict, X: dict) -> dict:
         "prev": ({"day": pv["tday"].strftime("%Y-%m-%d"),
                   "ideas": [_idea_from_row(r) for r in pv["rows"] if r.get("official") or r["entry_px"] is not None]} if pv else None),
         "test": _test(X.get("replay")), "chart": chart,
+        # figures added later: the page shows each one only when it is there
+        "eur": _f(eur, 5) if eur and eur > 0 else None,                 # dollars for one euro
+        "adr": _f(A["ind"].get("adr20")),                               # usual distance between the low and the high of a day
+        "prev_hl": {"high": _f(prev["high"]), "low": _f(prev["low"])},  # last complete session
+        "past": past, "year": year,
+        "feed_ok": bool(X.get("feed_ok")),                              # the live quote agreed with our prices at this update
     }
     v["summary"] = summary_line(v)
     return v
@@ -605,10 +636,28 @@ h2{font-size:21px;line-height:1.25;margin:34px 0 3px;font-weight:760;letter-spac
 .ch .tag.buy{color:var(--up)}.ch .tag.sell{color:var(--down)}
 .cap{font-size:14px;color:var(--mut)}
 .cap b{font-weight:700}
-.mm{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-.mm div{flex:1;min-width:118px;background:var(--soft);border-radius:12px;padding:8px 13px}
+.eur{font-size:15px;color:var(--mut);margin-top:5px;line-height:1.45}
+.eur b{color:var(--ink);font-weight:700;white-space:nowrap}
+.eur span{white-space:nowrap;font-size:13.5px}
+.mm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.mm div{background:var(--soft);border-radius:12px;padding:8px 13px}
 .mm span{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
-.mm b{font-size:17px;font-weight:720}
+.mm b{font-size:17px;font-weight:720;white-space:nowrap}
+.mm small{font-size:12.5px;color:var(--mut);margin-left:7px;white-space:nowrap}
+.side{display:grid;gap:14px;grid-template-rows:auto 1fr;min-width:0}
+.plead{font-size:13.5px;color:var(--mut);line-height:1.45;margin:6px 0 10px}
+.prow{display:grid;grid-template-columns:minmax(0,1fr) minmax(56px,auto) 66px;gap:8px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line)}
+.prow span{font-size:15px;line-height:1.35}
+.prow small{font-size:12.5px;color:var(--mut);white-space:nowrap;margin-left:2px}
+.prow b{font-size:15.5px;font-weight:700;text-align:right}
+.prow em{font-style:normal;font-weight:700;font-size:15px;text-align:right;white-space:nowrap}
+.eyebrow.yr{margin-top:6px;padding-top:16px;border-top:1px solid var(--line)}
+.rng{position:relative;height:8px;border-radius:4px;background:var(--soft);margin:16px 7px 10px}
+.rng i{position:absolute;top:50%;width:15px;height:15px;border-radius:50%;background:var(--gold);border:2px solid var(--card);transform:translate(-50%,-50%);box-shadow:0 0 0 3px rgba(190,140,30,.2)}
+.rcap{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mut);line-height:1.4}
+.rcap b{display:block;font-size:15.5px;color:var(--ink);font-weight:700}
+.rcap small{font-size:12.5px}
+.rcap span+span{text-align:right}
 .trend .big{display:flex;align-items:center;gap:13px;margin:10px 0 14px}
 .trend .ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;flex:none;background:var(--goldbg);color:var(--gold)}
 .trend .ico svg{width:27px;height:27px}
@@ -733,9 +782,17 @@ a.dayc:hover{border-color:var(--gold)}
 .upd{display:none;position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;align-items:center;gap:12px;width:max-content;max-width:calc(100vw - 24px);padding:10px 12px 10px 18px;border-radius:16px;background:var(--ink);color:var(--bg);font-size:14.5px;line-height:1.4;box-shadow:0 10px 34px rgba(0,0,0,.35)}
 .upd button{flex:none;background:var(--gold);color:#fff;border:0;border-radius:999px;padding:7px 16px;font:inherit;font-weight:750;font-size:14px;cursor:pointer}
 @media (max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:939px){.hero.hs{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:700px) and (max-width:939px){.hs>.side{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}}
+@media (min-width:940px){.hs>.card,.hs>.card>.tabs{display:flex;flex-direction:column}
+.hs>.card>.tabs{flex:1 1 auto}.hs>.card .seg{align-self:flex-start}
+.hs>.card #rg1:checked~.p1,.hs>.card #rg2:checked~.p2,.hs>.card #rg3:checked~.p3{display:flex;flex-direction:column;flex:1 1 auto}
+.hs>.card .ch{flex:1 1 230px;height:auto;min-height:230px;max-height:440px}}
 @media (max-width:560px){body{font-size:16px}.wrap{padding:12px 12px 40px}.card{padding:16px;border-radius:16px}.idea{padding-left:21px}.price{font-size:44px}
 .ch{height:200px;margin-right:52px}.ch .x.opt{display:none}h2{font-size:20px;margin-top:30px}.done,.evs{padding:4px 16px}a.dayc,details.fold summary,.card.sum{padding:14px 16px}details.fold .frows{padding:0 16px 4px}.trend .lab{font-size:25px}
-.seg label{padding:5px 11px}.drow{grid-template-columns:30px minmax(0,1fr)}.drow .r{grid-column:2}.brand{font-size:17px}.bar nav a{padding:5px 12px}h1.big{font-size:26px}}
+.seg label{padding:5px 11px}.drow{grid-template-columns:30px minmax(0,1fr)}.drow .r{grid-column:2}.brand{font-size:17px}h1.big{font-size:26px}
+.bar{margin-bottom:14px}.bar nav{flex:1 1 100%}.bar nav a{flex:auto;text-align:center;padding:6px 8px;font-size:14px}}
+@media (max-width:350px){.bar nav a{font-size:13px;padding:6px 5px}}
 @media print{body{background:#fff}.card{box-shadow:none}.banner,.seg,.upd,.bar nav,.pager{display:none!important}}
 """
 
@@ -759,8 +816,10 @@ JS = r"""
   /* live price in the header (needs a normal browser with network access) */
   function setPrice(p){ var a=$('px'), c=$('pxchg'), s=$('pxsince'), l=$('pxlabel'); if(!a) return; a.textContent=f(p,1);
     var d=p-D.prev_close; if(c){ c.textContent=(d>=0?'\u25B2 +':'\u25BC ')+f(d,1)+' $ ('+(d>=0?'+':'')+f(100*d/D.prev_close,2)+'%)'; c.className=d>=0?'up':'down'; }
-    if(s) s.textContent=D.since; if(l) l.textContent='Prezzo dell\u2019oro adesso'; }
-  function live(){ var n=Date.now(); if(D.halted||n>D.close_ms||n<D.open_ms||!(D.prev_close>0)) return;
+    if(s) s.textContent=D.since; if(l) l.textContent='Prezzo dell\u2019oro adesso';
+    var e=$('pxeur'), g=$('pxeurg'); if(D.eur>0){ if(e) e.textContent=f(p/D.eur,0)+' \u20AC'; if(g) g.textContent=f(p/D.eur/31.1034768,2)+' \u20AC'; } }
+  /* D.feed: at the last update the live quote agreed with our prices; otherwise the page keeps its own price */
+  function live(){ var n=Date.now(); if(!D.feed||D.halted||n>D.close_ms||n<D.open_ms||!(D.prev_close>0)) return;
     fetch('https://api.gold-api.com/price/XAU',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){ if(j&&j.price>0){ setPrice(+j.price);
       var b=$('livebadge'); if(b){ b.className='live on'; b.textContent='in diretta · '+hm(new Date()); } } }).catch(function(){}); }
   live(); setInterval(live,60000);
@@ -906,14 +965,33 @@ def _hero(v: dict, past: bool) -> str:
             chg, label, badge = v["prev_close"] - base, "Ultimo prezzo dell’oro", "mercato chiuso"
             since = f"nella giornata di {weekday(pd.Timestamp(v['prev_day']))}"
             when = f"Riapre {reopen_phrase(_ts(v['open']))} (ora italiana)"
+        eur = v.get("eur")
+        euro = ""
+        if eur:                         # the same price in euro, per ounce and per gram, at the exchange rate of the update
+            euro = (f"<div class='eur'>In euro: <b id='pxeur'>{fnum(p / eur, 0)} €</b> l'oncia · <b id='pxeurg'>{fnum(p / eur / GRAMS, 2)} €</b> "
+                    f"al grammo <span>(cambio {fnum(eur, 4)})</span></div>")
         head = (f"<div class='eyebrow' id='pxlabel'>{label}</div><div class='price'><span id='px'>{px(p)}</span><small>$ per oncia</small></div>"
                 f"<div class='chg'><span class='{'up' if chg >= 0 else 'down'}' id='pxchg'>{'▲' if chg >= 0 else '▼'} {fnum(chg, 1, True)} $ "
-                f"({spct(chg / base, 2)})</span> <span id='pxsince'>{E(since)}</span></div>"
+                f"({spct(chg / base, 2)})</span> <span id='pxsince'>{E(since)}</span></div>{euro}"
                 f"<div class='when'><span class='live' id='livebadge'>{E(badge)}</span><span>{E(when)}</span></div>")
         lo_l, hi_l = "Minimo di oggi", "Massimo di oggi"
+    usual = f"<small>di solito {usd(v['adr'])} $</small>" if v.get("adr") else ""
+    tiles = []
     if v.get("day"):
-        mm = (f"<div class='mm'><div><span>{lo_l}</span><b>{px(v['day']['low'])}</b></div>"
-              f"<div><span>{hi_l}</span><b>{px(v['day']['high'])}</b></div></div>")
+        lo, hi = v["day"]["low"], v["day"]["high"]
+        tiles = [(lo_l, px(lo), ""), (hi_l, px(hi), "")]
+        if not past:
+            tiles.append(("Tra minimo e massimo", f"{usd(hi - lo)} $", usual))
+            if v.get("prev_close") is not None and v.get("prev_day"):
+                d = pd.Timestamp(v["prev_day"])
+                tiles.append((f"Chiusura di {'ieri' if (pd.Timestamp(v['tday']) - d).days == 1 else weekday(d)}", px(v["prev_close"]), ""))
+    elif not past and not v["market_open"] and v.get("prev_hl") and v.get("prev_day"):      # market closed: the last session
+        lo, hi, name = v["prev_hl"]["low"], v["prev_hl"]["high"], weekday(pd.Timestamp(v["prev_day"]))
+        tiles = [(f"Minimo di {name}", px(lo), ""), (f"Massimo di {name}", px(hi), ""), ("Tra minimo e massimo", f"{usd(hi - lo)} $", usual)]
+        if v.get("prev_chg") is not None:                              # `base`: the close before that session
+            tiles.append(("Chiusura del giorno prima", px(base), ""))
+    if tiles:
+        mm = "<div class='mm'>" + "".join(f"<div><span>{a}</span><b>{b}</b>{c}</div>" for a, b, c in tiles) + "</div>"
     ch = v["chart"]
     panes = ""
     if ch.get("g2"):
@@ -932,6 +1010,46 @@ def _hero(v: dict, past: bool) -> str:
             boxes = "".join(f"<div class='pane p{k + 1}'>{box}</div>" for k, (_, box) in enumerate(tabs))
             panes = f"<div class='tabs'>{inputs}<div class='seg' role='group' aria-label='Periodo del grafico'>{labels}</div>{boxes}</div>"
     return f"<div class='card'>{head}{panes}{mm}</div>"
+
+
+def _date(d: pd.Timestamp, ref: pd.Timestamp) -> str:
+    """'23 nov', with the year when it is not the one of `ref`."""
+    return f"{d.day} {MESI_S[d.month - 1]}" + ("" if d.year == ref.year else f" {d.year}")
+
+
+def _then(v: dict) -> str:
+    """Card «Rispetto al passato»: what gold cost one week, one month, three months and one year ago with the
+    change since then, and where the price stands between the lowest and the highest of the last twelve months."""
+    p, ref = v["price"], pd.Timestamp(v["tday"])
+    labels = {k: text for k, text, _ in PAST}
+    rows = ""
+    for r in v.get("past") or []:
+        if r.get("k") not in labels or not r.get("close"):
+            continue
+        chg = p / r["close"] - 1
+        rows += (f"<div class='prow'><span>{labels[r['k']]} <small>{_date(pd.Timestamp(r['day']), ref)}</small></span>"
+                 f"<b>{px(r['close'])}</b><em class='{'up' if chg >= 0 else 'down'}'>{spct(chg)}</em></div>")
+    if rows:
+        rows = f"<p class='plead'>Quanto costava un'oncia d'oro (in dollari, a fine giornata) e di quanto è cambiata da allora.</p>{rows}"
+    y, year = v.get("year"), ""
+    if y and y.get("high") and y.get("low") and y["high"] > y["low"]:
+        pos = min(max((p - y["low"]) / (y["high"] - y["low"]), 0.0), 1.0)
+        below, above = 1 - p / y["high"], p / y["low"] - 1
+        pc = lambda x: fnum(100 * x, 0 if 100 * x >= 9.95 else 1) + "%"
+        if below < 0.0005:
+            say = "Adesso è <b>sul massimo</b> dell'ultimo anno."
+        elif above < 0.0005:
+            say = "Adesso è <b>sul minimo</b> dell'ultimo anno."
+        else:
+            say = f"Adesso: <b>{pc(below)} sotto</b> il massimo, <b>{pc(above)} sopra</b> il minimo."
+        ends = "".join(f"<span>{name} <small>{_date(pd.Timestamp(y[key + '_day']), ref)}</small><b>{px(y[key])}</b></span>"
+                       for key, name in (("low", "minimo"), ("high", "massimo")))
+        year = (f"<div class='eyebrow yr'>Nell'ultimo anno</div><div class='rng' role='img' aria-label='Posizione del prezzo tra il minimo "
+                f"e il massimo dell&#39;ultimo anno'><i style='left:{100 * pos:.1f}%'></i></div><div class='rcap'>{ends}</div>"
+                f"<p class='fine'>{say}</p>")
+    if not rows and not year:
+        return ""
+    return f"<div class='card then'><div class='eyebrow'>Rispetto al passato</div>{rows}{year}</div>"
 
 
 def _trend_sentences(v: dict) -> list:
@@ -1266,6 +1384,8 @@ def _results(v: dict, opt: dict) -> str:
 
 GLOSSARY = [
     ("Oncia", "L'unità con cui si misura l'oro sui mercati: circa 31 grammi. Il prezzo in alto è in dollari per un'oncia."),
+    ("Prezzo in euro e al grammo", "Lo stesso prezzo, trasformato in euro con il cambio del momento e diviso per i grammi di "
+                                   "un'oncia. È il prezzo dell'oro puro sui mercati: negozi e «compro oro» applicano prezzi diversi."),
     ("Comprare e vendere", "Si compra quando si pensa che il prezzo salirà. Si vende quando si pensa che scenderà: con i contratti "
                            "dei broker si può vendere anche senza possedere oro. Sulle piattaforme si chiamano Buy e Sell."),
     ("Entrata", "Il prezzo a cui aprire l'operazione."),
@@ -1309,7 +1429,10 @@ def body(v: dict, opt: dict | None = None) -> str:
         hero = f"<div class='hero{'' if price and trend else ' solo'}'>{price}{trend}</div>" if price or trend else ""
     else:
         trend = _trend(v, past)
-        hero = f"<div class='hero{'' if trend else ' solo'}'>{_hero(v, past)}{trend}</div>"
+        then = "" if past else _then(v)
+        side = f"<div class='side'>{trend}{then}</div>" if trend and then else trend + then
+        cls = " hs" if trend and then else "" if side else " solo"       # hs: the price card beside a column of two cards
+        hero = f"<div class='hero{cls}'>{_hero(v, past)}{side}</div>"
     if past:
         h1 = f"<h1>Il prezzo dell'oro · <b>{day_name(day, True)}</b></h1>"
     elif v.get("halted"):
@@ -1333,6 +1456,7 @@ def page_data(v: dict, latest: bool) -> dict:
     live = bool(latest and not v.get("final"))
     ms = lambda iso: int(pd.Timestamp(iso).timestamp() * 1000) if iso else 0
     return {"live": live, "market_open": bool(v.get("market_open")), "halted": bool(v.get("halted")),
+            "feed": bool(v.get("feed_ok")), "eur": v.get("eur") or 0,
             "gen_ms": ms(v.get("generated") or v.get("asof")), "open_ms": ms(v.get("open")), "close_ms": ms(v.get("close")),
             "prev_close": v.get("prev_close"), "since": _since(v) if live and v.get("prev_day") else ""}
 

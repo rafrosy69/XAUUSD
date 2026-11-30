@@ -1122,7 +1122,8 @@ def sec_method(A: dict, quality: dict) -> str:
             f"le barre in corso. Giornata di trading con chiusura alle 17:00 di New York (convenzione delle piattaforme FX/CFD).</li>"
             f"<li><b>Altre fonti</b>: calendario macro dal feed settimanale di ForexFactory; rendimenti dei Treasury e indice del "
             f"dollaro da TradingView; mercati collegati da Dukascopy; prezzo in tempo reale mostrato in alto da gold-api.com "
-            f"(indicativo: può scostarsi di qualche dollaro dal feed delle candele). Le notizie riportano la fonte accanto al testo.</li>"
+            f"(indicativo: può scostarsi di qualche dollaro dal feed delle candele; viene mostrato solo se all'ultimo aggiornamento "
+            f"lo scarto era entro lo 0,2%, altrimenti resta il prezzo delle candele). Le notizie riportano la fonte accanto al testo.</li>"
             f"<li><b>Livelli</b>: massimo/minimo/chiusura di ieri, pivot classici, estremi settimanali e mensili, soglie tonde, "
             f"massimi/minimi di swing su D1, H4 e H1, medie mobili, estremi di sessione, proiezioni ADR. I livelli vicini "
             f"(entro {fnum(min(max(0.07 * A['ind']['atr_d'], 3), 9), 1)} $) sono fusi in zone; la forza (★) cresce col numero e col peso "
@@ -1314,7 +1315,8 @@ JS = r"""
     var row=document.getElementById('pxrow'); if(!row) return; var tb=row.parentNode, rows=[].slice.call(tb.querySelectorAll('tr[data-lo]')), placed=false;
     rows.forEach(function(r){ var lo=+r.getAttribute('data-lo'), hi=+r.getAttribute('data-hi'), mid=(lo+hi)/2, dist=lo>p?lo-p:(hi<p?hi-p:0); var c=r.querySelector('.dist'); if(c) c.innerHTML=fs(dist,1)+' $ <span class="mut">('+fs(100*dist/p,2)+'%)</span>'; if(!placed&&mid<p){ tb.insertBefore(row,r); placed=true; } });
     if(!placed) tb.appendChild(row); }
-  function live(){ if(D.historical||Date.now()>D.close_ms) return; if(!D.market_open&&Date.now()<D.open_ms) return; /* prepared with the market closed: wait for the reopening */
+  function live(){ if(D.historical||!D.feed||Date.now()>D.close_ms) return; /* D.feed: the live quote agreed with our prices at the last update */
+    if(!D.market_open&&Date.now()<D.open_ms) return; /* prepared with the market closed: wait for the reopening */
     fetch('https://api.gold-api.com/price/XAU',{cache:'no-store'}).then(function(r){return r.json();}).then(function(j){ if(j&&j.price>0){ setPrice(+j.price); var t=new Date(); badge.className='badge live'; badge.textContent='prezzo live '+('0'+t.getHours()).slice(-2)+':'+('0'+t.getMinutes()).slice(-2)+' (indicativo)'; } }).catch(function(){ /* sandboxed preview or offline: keep the snapshot */ }); }
   live(); setInterval(live,60000);
 })();
@@ -1337,7 +1339,7 @@ def build_html(A: dict, X: dict) -> str:
                  "stale_ms": int((fresh_from + 4 * H).timestamp() * 1000), "market_open": bool(A["market_open"]),
                  "open_ms": int(A["bounds"]["open"].timestamp() * 1000),
                  "since": since_text(A), "price": A["price"], "prev_close": A["prev"]["close"],
-                 "historical": bool(X.get("historical")),
+                 "historical": bool(X.get("historical")), "feed": bool(X.get("feed_ok")),
                  "tday": day.strftime("%Y-%m-%d"), "generated_ms": int(X["generated"].timestamp() * 1000),
                  "bias": A["bias"]["label"], "summary": one_liner(A)}
     parts = [

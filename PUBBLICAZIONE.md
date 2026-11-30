@@ -5,7 +5,7 @@ pronto da pubblicare:
 
 | Percorso | Contenuto |
 |---|---|
-| `site/index.html` | La pagina semplice di oggi: prezzo, tendenza, idee del giorno, appuntamenti, com'è andata |
+| `site/index.html` | La pagina semplice di oggi: prezzo (anche in euro), confronto col passato, tendenza, idee del giorno, appuntamenti, com'è andata |
 | `site/archivio/index.html` | «Giorni passati»: una riga per giornata e il bilancio di tutte le idee scattate |
 | `site/archivio/<data>.html` | Il riepilogo semplice di ogni giornata (indirizzo che non cambia) |
 | `site/dettagli/index.html` | Il report tecnico completo di oggi, per chi fa trading |
@@ -56,7 +56,7 @@ essere indicizzate: il sito è raggiungibile da chi ha il link, ma non compare s
 così finché i punti a) e b) non sono a posto, poi mettere `true`.
 
 Il sito non usa cookie né strumenti di tracciamento (lo dice anche il piè di pagina). Il prezzo in tempo
-reale è chiesto dal browser di chi legge a gold-api.com.
+reale, quando viene mostrato, è chiesto dal browser di chi legge a gold-api.com.
 
 ## 2. GitHub Pages con aggiornamento automatico
 

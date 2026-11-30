@@ -27,11 +27,13 @@ Il report viene scritto in `output/`:
 Accanto a `output/` viene ricostruito a ogni esecuzione anche il **sito da pubblicare**: cartella `site/`
 e `xauusd-sito.zip`. Il sito ha due livelli:
 
-- **le pagine semplici** («Oro oggi»): prezzo, tendenza, idee del giorno con entrata, obiettivo e stop,
-  appuntamenti importanti e com'è andata, in italiano di tutti i giorni e senza gergo. Sono la pagina
-  principale e l'elenco dei giorni passati;
-- **il report tecnico completo** descritto qui sopra, raggiungibile dal link «Tutti i numeri, per chi fa
-  trading» (cartella `dettagli/` del sito).
+- **le pagine semplici** («Oro oggi»): prezzo (anche in euro, all'oncia e al grammo), minimo e massimo
+  del giorno, confronto con una settimana, un mese, tre mesi e un anno fa, massimo e minimo dell'ultimo
+  anno, tendenza, idee del giorno con entrata, obiettivo e stop, appuntamenti importanti e com'è andata,
+  in italiano di tutti i giorni e senza gergo. Sono la pagina principale e l'elenco dei giorni passati;
+- **il report tecnico completo** descritto qui sopra (cartella `dettagli/` del sito).
+
+In cima a ogni pagina c'è il menu con le tre pagine del sito: «Oggi», «Giorni passati», «Per chi fa trading».
 
 Come metterlo online, anche con aggiornamento automatico su GitHub, è spiegato in
 [PUBBLICAZIONE.md](PUBBLICAZIONE.md).
@@ -39,6 +41,11 @@ Come metterlo online, anche con aggiornamento automatico su GitHub, è spiegato 
 Aperto in un normale browser, il report aggiorna da solo il prezzo ogni minuto (fonte indicativa:
 gold-api.com) e ricalcola le distanze dai livelli. Se la seduta è finita o i dati hanno più di
 quattro ore compare un avviso: va rigenerato.
+
+Il prezzo in diretta è usato, nel report e nelle pagine semplici, solo se al momento dell'aggiornamento
+coincideva con i prezzi Dukascopy entro lo 0,2% (`FEED_TOL` in `xau/extras.py`). Se la fonte si scosta
+di più, le pagine mostrano il prezzo dell'ultimo aggiornamento con la sua ora: livelli, grafico e idee
+sono calcolati sui prezzi Dukascopy e un prezzo diverso in cima li contraddirebbe.
 
 Altre opzioni:
 

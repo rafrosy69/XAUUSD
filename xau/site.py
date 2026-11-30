@@ -227,21 +227,24 @@ def _head(cfg: dict, title: str, desc: str, root: str, path: str, article: bool,
     return "".join(tags)
 
 
+MENU = (("latest", "index.html", "Oggi"), ("archive", "archivio/index.html", "Giorni passati"),
+        ("tech", "dettagli/index.html", "Per chi fa trading"))
+
+
 def _bar(cfg: dict, root: str, here: str) -> str:
-    """Navigation of the plain pages."""
-    on_l = " class='on'" if here == "latest" else ""
-    on_a = " class='on'" if here == "archive" else ""
+    """Name of the site and menu of its pages, at the top of every plain page."""
+    links = "".join(f"<a href='{root}{href}'" + (" class='on' aria-current='page'" if key == here else "") + f">{label}</a>"
+                    for key, href, label in MENU)
     return (f"<header class='bar'><a class='brand' href='{root}index.html'>{ICON_SVG}<span>{E(cfg['titolo'])}</span></a>"
-            f"<nav aria-label='Pagine del sito'><a href='{root}index.html'{on_l}>Oggi</a>"
-            f"<a href='{root}archivio/index.html'{on_a}>Giorni passati</a></nav></header>")
+            f"<nav aria-label='Pagine del sito'>{links}</nav></header>")
 
 
 def _bar_tech(cfg: dict, root: str) -> str:
     """Navigation of the technical pages (they keep the dark look of the report)."""
-    return (f"<div class='sitebar' role='navigation' aria-label='Sito'><a class='brand' href='{root}index.html'>{ICON_SVG}"
-            f"<span>{E(cfg['titolo'])}</span></a><div class='sitelinks'><a href='{root}index.html'>Oggi</a>"
-            f"<a href='{root}archivio/index.html'>Giorni passati</a><a href='{root}dettagli/index.html' class='on'>Per chi fa trading</a>"
-            f"</div></div>")
+    links = "".join(f"<a href='{root}{href}'" + (" class='on' aria-current='page'" if key == "tech" else "") + f">{label}</a>"
+                    for key, href, label in MENU)
+    return (f"<div class='sitebar' role='navigation' aria-label='Pagine del sito'><a class='brand' href='{root}index.html'>{ICON_SVG}"
+            f"<span>{E(cfg['titolo'])}</span></a><div class='sitelinks'>{links}</div></div>")
 
 
 def _contact(c: str) -> str:
@@ -268,10 +271,11 @@ def _who(cfg: dict) -> str:
 
 def _foot(cfg: dict, pager: str = "") -> str:
     """Footer of the plain pages: who publishes, where the data come from, privacy."""
-    src = ("<p>Da dove vengono i dati: prezzi dell'oro da Dukascopy, calendario degli appuntamenti da ForexFactory, prezzo in "
-           "diretta da gold-api.com. Tutti gli orari sono italiani.</p>")
-    privacy = ("<p>Questo sito non usa cookie e non raccoglie dati su chi lo legge. Il prezzo in diretta viene chiesto dal tuo "
-               "browser direttamente a gold-api.com.</p>")
+    src = ("<p>Da dove vengono i dati: prezzi dell'oro e cambio euro/dollaro da Dukascopy, calendario degli appuntamenti da "
+           "ForexFactory, prezzo in diretta da gold-api.com (mostrato solo quando coincide con i prezzi di Dukascopy). "
+           "Tutti gli orari sono italiani.</p>")
+    privacy = ("<p>Questo sito non usa cookie e non raccoglie dati su chi lo legge. Il prezzo in diretta, quando c'è, viene chiesto "
+               "dal tuo browser direttamente a gold-api.com.</p>")
     return f"<footer class='foot'>{pager}{_who(cfg)}{src}{privacy}</footer>"
 
 

@@ -140,6 +140,7 @@ def main(argv=None) -> int:
     if not historical:
         X["calendar"] = load_calendar(os.path.join(a.out, "cache"), now, A["tday"])
         X["quality"] = extras.quality_check(A, m1_last)
+        X["feed_ok"] = extras.feed_ok(X["quality"], A["price"])          # may the pages show the live quote?
         X["yields"] = extras.yields_snapshot()
     try:
         X["intermarket"], X["eurusd"] = extras.intermarket(h1, asof, A["price"], live=not historical)

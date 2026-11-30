@@ -210,7 +210,7 @@ def jargon(page: str) -> list:
 def test_simple():
     """Plain pages: everyday wording, dollars per ounce, outcome of the ideas, scoreboard, recap of a concluded session."""
     import tempfile
-    from xau import simple
+    from xau import extras, simple
     assert simple.px(3650.46) == "3650,5" and simple.usd(18.44) == "18" and simple.usd(4.46) == "4,5" and simple.susd(-38.6) == "−39"
     assert [simple.trend_level(x) for x in (0.9, 0.6, 0.35, 0.0, -0.3, -0.75)] == [2, 2, 1, 0, -1, -2]
     buy_dip = {"id": "H", "dir": 1, "kind": "fade", "level": 3650.5, "entry": 3650.5, "stop": 3631.1, "target": 3689.6, "state": "in attesa",
@@ -315,6 +315,59 @@ def test_simple():
         assert simple.finalize_past(out, A, m5) == 1
         again = simple.load(out, "2026-01-05")
         assert again["final"] and again["events"]["today"] == [ev("2026-01-05T13:30:00+00:00", "Inflazione", 3, past=True)]
+    # main page, figures against the past: the last close on or before the date one week, one month, three months and
+    # one year earlier; highest and lowest price of the last twelve months (nothing older, nothing the history lacks)
+    bd = pd.bdate_range("2025-01-01", "2026-03-13")
+    hist = pd.DataFrame({"tday": bd, "open": 1000.0, "high": 1300.0, "low": 900.0, "close": [1000.0 + k for k in range(len(bd))]})
+    at = lambda d: hist.index[hist["tday"] == pd.Timestamp(d)][0]
+    hist.loc[at("2025-02-03"), ["high", "low"]] = [9000.0, 100.0]                  # more than a year before: ignored
+    hist.loc[at("2025-06-10"), "high"], hist.loc[at("2026-01-20"), "low"] = 5000.0, 500.0
+    base = pd.Timestamp("2026-03-13")
+    past, year = simple._history(hist, base)
+    assert [(r["k"], r["day"]) for r in past] == [("w1", "2026-03-06"), ("m1", "2026-02-13"), ("m3", "2025-12-12"), ("y1", "2025-03-13")]
+    assert [r["close"] for r in past] == [1000.0 + at(r["day"]) for r in past]
+    assert year == {"high": 5000.0, "high_day": "2025-06-10", "low": 500.0, "low_day": "2026-01-20"}
+    short, no_year = simple._history(hist[hist["tday"] >= "2026-01-01"], base)
+    assert [r["k"] for r in short] == ["w1", "m1"] and no_year is None
+    holes = hist[(hist["tday"] < "2026-02-01") | (hist["tday"] > "2026-02-20")]
+    assert [r["k"] for r in simple._history(holes, base)[0]] == ["w1", "m3", "y1"], "a close much older than asked is not used"
+    run = {"v": simple.VERSION, "final": False, "tday": "2026-03-13", "asof": "2026-03-13T14:00:00+00:00",
+           "generated": "2026-03-13T14:01:00+00:00", "market_open": True, "halted": False, "open": "2026-03-12T22:00:00+00:00",
+           "close": "2026-03-13T21:00:00+00:00", "deadline": "2026-03-13T19:00:00+00:00", "price": 1250.0, "prev_close": 1240.0,
+           "prev_day": "2026-03-12", "prev_chg": 0.001, "atr": 30.0, "day": {"open": 1241.0, "high": 1262.0, "low": 1238.0},
+           "trend": {"score": 0.5, "level": 1, "short": 0.5, "long": 0.5, "ran_up": False, "ran_down": False}, "ideas": [],
+           "events": {"available": True, "today": [], "next": []}, "prev": None, "test": None,
+           "chart": {"g2": None, "s2": None, "m6": None}, "eur": 1.25, "adr": 31.4, "past": past, "year": year, "feed_ok": True}
+    run["summary"] = simple.summary_line(run)
+    page = simple.body(run, {"latest": True})
+    assert "In euro: <b id='pxeur'>1000 €</b> l'oncia · <b id='pxeurg'>32,15 €</b> al grammo <span>(cambio 1,2500)</span>" in page
+    assert "<span>Tra minimo e massimo</span><b>24 $</b><small>di solito 31 $</small>" in page
+    assert "<span>Chiusura di ieri</span><b>1240,0</b>" in page and "<span>Minimo di oggi</span><b>1238,0</b>" in page
+    week, ago = 1000.0 + at("2026-03-06"), 1000.0 + at("2025-03-13")
+    assert f"Una settimana fa <small>6 mar</small></span><b>{simple.px(week)}</b><em class='down'>{simple.spct(1250 / week - 1)}</em>" in page
+    assert f"Un anno fa <small>13 mar 2025</small></span><b>{simple.px(ago)}</b><em class='up'>{simple.spct(1250 / ago - 1)}</em>" in page
+    assert "Rispetto al passato" in page and "Nell'ultimo anno" in page and "<i style='left:16.7%'></i>" in page
+    assert "<div class='hero hs'>" in page and "<div class='side'>" in page
+    assert "minimo <small>20 gen</small><b>500,0</b>" in page and "massimo <small>10 giu 2025</small><b>5000,0</b>" in page
+    assert "Adesso: <b>75% sotto</b> il massimo, <b>150% sopra</b> il minimo." in page
+    assert "sul massimo" in simple.body(dict(run, price=5000.0), {"latest": True})
+    assert "sul minimo" in simple.body(dict(run, price=500.0), {"latest": True})
+    assert not jargon(page), jargon(page)
+    data_ = simple.page_data(run, True)
+    assert data_["feed"] is True and data_["eur"] == 1.25 and simple.page_data(dict(run, feed_ok=False), True)["feed"] is False
+    older = {k: x for k, x in run.items() if k not in ("eur", "adr", "past", "year", "feed_ok")}      # written before these figures
+    page = simple.body(older, {"latest": True})
+    assert "In euro" not in page and "Rispetto al passato" not in page and "<small>di solito" not in page
+    assert "<div class='hero'>" in page and "class='side'" not in page
+    assert "<span>Tra minimo e massimo</span><b>24 $</b></div>" in page and "<span>Chiusura di ieri</span>" in page
+    assert simple.page_data(older, True)["feed"] is False and simple.page_data(older, True)["eur"] == 0
+    recap = simple.body(run, {"latest": False})                             # page of a past day: as before
+    assert "Rispetto al passato" not in recap and "In euro" not in recap and "Tra minimo e massimo" not in recap
+    assert "<div class='hero'>" in recap and "class='side'" not in recap
+    # the live quote is shown only when it agreed with our prices at the update (0,2%: 7,2 $ at 3600)
+    assert extras.feed_ok({"feed_gap": 4.2}, 3600.0) and extras.feed_ok({"feed_gap": -7.0}, 3600.0)
+    assert not extras.feed_ok({"feed_gap": 25.0}, 3600.0) and not extras.feed_ok({"feed_gap": -7.3}, 3600.0)
+    assert not extras.feed_ok({"feed_gap": None}, 3600.0) and not extras.feed_ok({}, 3600.0) and not extras.feed_ok(None, 3600.0)
 
 
 def test_site():
@@ -424,6 +477,16 @@ def test_site():
         assert "Obiettivo raggiunto" in first and "+64 $" in first and "Non scattata" in first and "si saprà a fine giornata" in index
         assert "href='../archivio/2026-11-13.html'" in first and "href='../dettagli/2026-11-12.html'" in first
         assert "href='dettagli/index.html'" in index and "href='../dettagli/2026-11-16.html'" in last
+        # menu at the top of every page: the three pages of the site, the current one marked
+        on = " class='on' aria-current='page'"
+        menu = lambda root, here: "<nav aria-label='Pagine del sito'>" + "".join(
+            f"<a href='{root}{href}'{on if key == here else ''}>{label}</a>" for key, href, label in (
+                ("latest", "index.html", "Oggi"), ("archive", "archivio/index.html", "Giorni passati"),
+                ("tech", "dettagli/index.html", "Per chi fa trading"))) + "</nav>"
+        assert menu("", "latest") in index and menu("../", "latest") in last and menu("../", "archive") in arch
+        assert menu("../", "") in first, "a past day: no page of the menu is the current one"
+        for text in (tech, tech_first):
+            assert menu("../", "tech").replace("<nav aria-label='Pagine del sito'>", "<div class='sitelinks'>").replace("</nav>", "</div>") in text
         assert "id='oro-data'" not in index + last + first, "no live figures without the summary of the running session"
         # the current page offers the reload when a newer one is published; past ones do not
         for text, is_index in ((index, True), (last, False)):
@@ -473,6 +536,12 @@ def test_site():
         assert "In 2 giornate le idee sono scattate <b>1 volta</b>" in index and "id='banner'" in index and "id='px'" in index
         blob = json.loads(re.search(r"id='oro-data'>(.*?)</script>", index).group(1))
         assert blob["live"] is True and blob["market_open"] is False and blob["prev_close"] == 3883.2 and blob["since"] == "rispetto a venerdì"
+        assert blob["feed"] is False and blob["eur"] == 0, "no live quote unless it was checked against our prices"
+        assert "Minimo di" not in index
+        shut = simple.body(dict(live, prev_hl={"high": 3900.0, "low": 3850.0}, adr=95.0, eur=1.1), {"latest": True})
+        assert "<span>Minimo di venerdì</span><b>3850,0</b>" in shut and "<span>Massimo di venerdì</span><b>3900,0</b>" in shut
+        assert "<span>Tra minimo e massimo</span><b>50 $</b><small>di solito 95 $</small>" in shut      # market closed: the last session
+        assert "<span>Chiusura del giorno prima</span><b>3876,6</b>" in shut and "<b id='pxeur'>3530 €</b>" in shut and not jargon(shut)
         assert "id='oro-data'" in read("archivio/2026-11-16.html") and "2 idee in attesa" in read("archivio/index.html")
         # a summary that cannot be drawn never breaks the site: that page falls back to the official plan
         simple.save(out, dict(live, trend={"level": 9}))
@@ -581,6 +650,16 @@ def test_plain_pages():
         os.makedirs(out)
         A, v, n = run(out, d0, 1, 45)                                    # first plan of the session: the official one
         assert n == 0 and not v["final"] and v["market_open"] and v["tday"] == iso(d0) and json.loads(json.dumps(v)) == v
+        assert [r["k"] for r in v["past"]] == ["w1", "m1", "m3", "y1"] and all(r["day"] < iso(d0) and r["close"] > 0 for r in v["past"])
+        d1_ = A["frames"]["d1"]
+        for r, days_back in zip(v["past"], (7, 31, 92, 366)):               # each one is a real close, not older than asked by more than a week
+            row = d1_[d1_["tday"] == pd.Timestamp(r["day"])].iloc[0]
+            assert abs(row["close"] - r["close"]) < 0.06 and days_back - 7 <= (d0 - pd.Timestamp(r["day"])).days <= days_back + 7, r
+        y = v["year"]
+        assert y["low"] <= v["day"]["low"] <= v["day"]["high"] <= y["high"] and y["low"] <= min(r["close"] for r in v["past"][:3])
+        assert max(r["close"] for r in v["past"][:3]) <= y["high"] and y["low_day"] <= iso(d0) and y["high_day"] <= iso(d0)
+        assert v["eur"] is None and v["feed_ok"] is False and v["adr"] > 0
+        assert v["prev_hl"]["low"] <= v["prev_close"] <= v["prev_hl"]["high"]
         assert len(v["ideas"]) == len(A["scenarios"]) and all(i["state"] == "in attesa" and i["official"] for i in v["ideas"])
         assert v["test"] == {"days": 250, "trades": 221, "win": 38.0, "avg": -0.096, "se": 0.083}
         A, v, n = run(out, d0, 15, 0)                                    # afternoon refresh: the official ideas are still there
@@ -598,6 +677,11 @@ def test_plain_pages():
         assert not jargon(page), jargon(page)
         blob = simple.page_data(still, True)
         assert blob["halted"] is True and blob["gen_ms"] == int(later.timestamp() * 1000)
+        # the exchange rate and the check of the live quote arrive from the briefing
+        rich = simple.view(A, dict(last["X"], eurusd=1.1, feed_ok=True))
+        assert rich["eur"] == 1.1 and rich["feed_ok"] is True and simple.page_data(rich, True)["feed"] is True
+        page = simple.body(rich, {"latest": True})
+        assert f"<b id='pxeur'>{simple.fnum(rich['price'] / 1.1, 0)} €</b>" in page and "(cambio 1,1000)" in page and not jargon(page)
         A, v, n = run(out, d1, 2, 0)                                     # next session: the recap of the previous one is written
         assert n == 1 and v["tday"] == iso(d1) and v["market_open"]
         rec0 = simple.load(out, iso(d0))
@@ -626,9 +710,12 @@ def test_plain_pages():
         for name, text in (("index", index), ("past", past), ("arch", arch)):
             assert not jargon(text), (name, jargon(text))
         assert "Le idee di oggi" in index and "id='px'" in index and "id='banner'" in index and "Tendenza" in index
+        assert "Rispetto al passato" in index and "Nell'ultimo anno" in index and "Tra minimo e massimo" in index and "In euro" not in index
+        assert "Rispetto al passato" not in past and "Per chi fa trading</a></nav>" in index + past + arch
+        assert json.loads(site.BLOB_RE.search(tech).group(1))["feed"] is False
         blob = json.loads(re.search(r"id='oro-data'>(.*?)</script>", index).group(1))
         assert blob["live"] is True and blob["market_open"] is True and blob["prev_close"] == rec0["price"] and blob["since"] == "rispetto a ieri"
-        assert blob["halted"] is False and blob["gen_ms"] > 0
+        assert blob["halted"] is False and blob["gen_ms"] > 0 and blob["feed"] is False
         assert "Chiusura della giornata" in past and "Stai guardando una giornata passata" in past and "id='oro-data'" not in past
         assert "Giorno per giorno" in arch and arch.index(f"{iso(d1)}.html") < arch.index(f"{iso(d0)}.html")
         assert "id='plan-data'" in tech and "Torna alla pagina semplice" in tech

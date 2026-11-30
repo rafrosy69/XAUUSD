@@ -97,7 +97,18 @@ def quality_check(A: dict, m1_last: float | None) -> dict:
                      "diff": fnum(v - ours, d, True) + unit})
     note = ("Scarti di pochi decimi sono fisiologici: feed diversi (bid Dukascopy contro prezzo medio OANDA) e istanti di "
             "rilevazione non identici, mentre il prezzo si muove.")
-    return {"rows": rows, "note": note, "swissquote": sq, "goldapi": ga}
+    return {"rows": rows, "note": note, "swissquote": sq, "goldapi": ga, "feed_gap": (ga["price"] - ref) if ga else None}
+
+
+FEED_TOL = 0.002          # the live quote shown by the pages may differ from our prices by at most 0,2% (about 7 $)
+
+
+def feed_ok(quality: dict | None, price: float) -> bool:
+    """True when the live quote read by the pages (gold-api.com) agreed with our prices at this update.
+    The pages show it only in that case: a quote that drifts away (it has happened: +25 $ for days) would
+    contradict the levels, the chart and the ideas, which are all computed on the Dukascopy prices."""
+    gap = (quality or {}).get("feed_gap")
+    return gap is not None and price > 0 and abs(gap) <= FEED_TOL * price
 
 
 NO_TRADE = ("non attivato", "annullato")          # outcomes without a position: never counted as trades
