@@ -376,7 +376,7 @@
     {
      "price": 3637.1,
      "rr": 2.09,
-     "label": "Pivot P +3",
+     "label": "Pivot P +4",
      "proj": false
     },
     {
@@ -537,6 +537,43 @@
    "rr1": 2.0,
    "title": "Rottura ribassista",
    "pub": "2026-11-30T11:49:00+00:00",
+   "official": false,
+   "withdrawn": "2026-11-30T12:14:00+00:00"
+  },
+  {
+   "id": "S",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3630.2,
+   "zone_hi": 3637.1,
+   "trigger": 3630.2,
+   "entry": 3627.6,
+   "stop": 3646.0,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3607.0,
+     "rr": 1.12,
+     "label": "Soglia psicologica 3600 +4",
+     "proj": false
+    },
+    {
+     "price": 3586.3,
+     "rr": 2.25,
+     "label": "Pivot S1 +2",
+     "proj": false
+    },
+    {
+     "price": 3557.4,
+     "rr": 3.83,
+     "label": "Minimo di ieri (PDL) +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.12,
+   "title": "Rottura ribassista",
+   "pub": "2026-11-30T12:14:00+00:00",
    "official": false,
    "withdrawn": null
   }
