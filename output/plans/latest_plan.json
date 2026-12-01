@@ -1,45 +1,45 @@
 {
  "tday": "2026-12-01",
- "asof": "2026-12-01T11:27:00+00:00",
- "price": 3663.368,
+ "asof": "2026-12-01T11:52:00+00:00",
+ "price": 3660.495,
  "bias": "Rialzista",
  "score": 0.3,
  "close": "2026-12-01T22:00:00+00:00",
- "invalidation": 3630.9,
+ "invalidation": 3600.2,
  "evaluated": false,
  "setups": [
   {
-   "id": "N",
+   "id": "Q",
    "type": "fade",
    "dir": 1,
    "role": "con il trend",
-   "zone_lo": 3646.6,
-   "zone_hi": 3657.3,
+   "zone_lo": 3615.9,
+   "zone_hi": 3630.2,
    "trigger": null,
-   "entry": 3651.9,
-   "stop": 3630.9,
-   "risk": 21.0,
+   "entry": 3623.1,
+   "stop": 3600.2,
+   "risk": 22.8,
    "targets": [
     {
+     "price": 3646.6,
+     "rr": 1.03,
+     "label": "Pivot P +7",
+     "proj": false
+    },
+    {
      "price": 3678.2,
-     "rr": 1.25,
+     "rr": 2.42,
      "label": "Pivot R1 +3",
      "proj": false
     },
     {
      "price": 3700.0,
-     "rr": 2.29,
+     "rr": 3.37,
      "label": "Massimo di ieri (PDH) +1",
-     "proj": false
-    },
-    {
-     "price": 3800.0,
-     "rr": 7.05,
-     "label": "Soglia psicologica 3800 +1",
      "proj": false
     }
    ],
-   "rr1": 1.25,
+   "rr1": 1.03,
    "title": "Acquisto su ritracciamento"
   },
   {
