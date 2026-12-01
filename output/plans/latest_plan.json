@@ -1,18 +1,18 @@
 {
  "tday": "2026-12-01",
- "asof": "2026-12-01T05:52:00+00:00",
- "price": 3631.305,
- "bias": "Ribassista",
- "score": -0.275,
+ "asof": "2026-12-01T06:17:00+00:00",
+ "price": 3634.035,
+ "bias": "Neutrale / laterale",
+ "score": -0.075,
  "close": "2026-12-01T22:00:00+00:00",
- "invalidation": 3672.9,
+ "invalidation": null,
  "evaluated": false,
  "setups": [
   {
    "id": "J",
    "type": "fade",
    "dir": -1,
-   "role": "con il trend",
+   "role": "range",
    "zone_lo": 3646.6,
    "zone_hi": 3657.3,
    "trigger": null,
@@ -23,7 +23,7 @@
     {
      "price": 3630.2,
      "rr": 1.03,
-     "label": "Chiusura di ieri +5",
+     "label": "Chiusura di ieri +6",
      "proj": false
     },
     {
@@ -40,35 +40,41 @@
     }
    ],
    "rr1": 1.03,
-   "title": "Vendita su rimbalzo"
+   "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "B",
-   "type": "break",
-   "dir": -1,
-   "role": "con il trend · rottura",
-   "zone_lo": 3586.3,
-   "zone_hi": 3600.3,
-   "trigger": 3586.3,
-   "entry": 3583.7,
-   "stop": 3602.0,
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3605.3,
+   "zone_hi": 3610.5,
+   "trigger": null,
+   "entry": 3607.9,
+   "stop": 3589.7,
    "risk": 18.2,
    "targets": [
     {
-     "price": 3557.4,
-     "rr": 1.44,
-     "label": "Pivot S2 +3",
+     "price": 3646.6,
+     "rr": 2.12,
+     "label": "Pivot P +6",
      "proj": false
     },
     {
-     "price": 3502.7,
-     "rr": 4.44,
-     "label": "Soglia psicologica 3500 +2",
+     "price": 3678.2,
+     "rr": 3.85,
+     "label": "Pivot R1 +3",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 5.05,
+     "label": "Massimo di ieri (PDH) +1",
      "proj": false
     }
    ],
-   "rr1": 1.44,
-   "title": "Rottura ribassista"
+   "rr1": 2.12,
+   "title": "Acquisto su supporto (range)"
   }
  ]
 }
