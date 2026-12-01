@@ -580,7 +580,7 @@
    "id": "S",
    "type": "fade",
    "dir": -1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3678.2,
    "zone_hi": 3689.6,
    "trigger": null,
@@ -648,7 +648,7 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-01T13:33:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-01T13:58:00+00:00"
   }
  ]
 }
