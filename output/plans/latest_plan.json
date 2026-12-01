@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-01",
- "asof": "2026-12-01T04:11:00+00:00",
- "price": 3635.635,
+ "asof": "2026-12-01T04:37:00+00:00",
+ "price": 3638.388,
  "bias": "Neutrale / laterale",
  "score": -0.175,
  "close": "2026-12-01T22:00:00+00:00",
@@ -9,71 +9,71 @@
  "evaluated": false,
  "setups": [
   {
-   "id": "E",
+   "id": "G",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3646.6,
-   "zone_hi": 3657.3,
+   "zone_lo": 3678.2,
+   "zone_hi": 3689.6,
    "trigger": null,
-   "entry": 3651.9,
-   "stop": 3672.9,
-   "risk": 21.0,
+   "entry": 3683.9,
+   "stop": 3705.2,
+   "risk": 21.3,
    "targets": [
     {
+     "price": 3657.3,
+     "rr": 1.25,
+     "label": "Pivot P +6",
+     "proj": false
+    },
+    {
      "price": 3630.2,
-     "rr": 1.03,
+     "rr": 2.52,
      "label": "Chiusura di ieri +6",
      "proj": false
     },
     {
      "price": 3608.4,
-     "rr": 2.07,
+     "rr": 3.54,
      "label": "Minimo di ieri (PDL) +1",
-     "proj": false
-    },
-    {
-     "price": 3557.4,
-     "rr": 4.5,
-     "label": "Pivot S2 +3",
      "proj": false
     }
    ],
-   "rr1": 1.03,
+   "rr1": 1.25,
    "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "F",
+   "id": "H",
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3605.3,
-   "zone_hi": 3610.5,
+   "zone_lo": 3615.9,
+   "zone_hi": 3630.2,
    "trigger": null,
-   "entry": 3607.9,
-   "stop": 3589.7,
-   "risk": 18.2,
+   "entry": 3623.1,
+   "stop": 3600.2,
+   "risk": 22.8,
    "targets": [
     {
      "price": 3646.6,
-     "rr": 2.12,
+     "rr": 1.03,
      "label": "Pivot P +6",
      "proj": false
     },
     {
      "price": 3678.2,
-     "rr": 3.85,
+     "rr": 2.42,
      "label": "Pivot R1 +3",
      "proj": false
     },
     {
      "price": 3700.0,
-     "rr": 5.05,
+     "rr": 3.37,
      "label": "Massimo di ieri (PDH) +1",
      "proj": false
     }
    ],
-   "rr1": 2.12,
+   "rr1": 1.03,
    "title": "Acquisto su supporto (range)"
   }
  ]
