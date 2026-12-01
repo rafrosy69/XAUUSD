@@ -1,80 +1,68 @@
 {
  "tday": "2026-12-01",
- "asof": "2026-12-01T11:02:00+00:00",
- "price": 3652.635,
- "bias": "Neutrale / laterale",
- "score": 0.125,
+ "asof": "2026-12-01T11:27:00+00:00",
+ "price": 3663.368,
+ "bias": "Rialzista",
+ "score": 0.3,
  "close": "2026-12-01T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3630.9,
  "evaluated": false,
  "setups": [
   {
-   "id": "L",
-   "type": "fade",
-   "dir": -1,
-   "role": "range",
-   "zone_lo": 3678.2,
-   "zone_hi": 3689.6,
-   "trigger": null,
-   "entry": 3683.9,
-   "stop": 3705.2,
-   "risk": 21.3,
-   "targets": [
-    {
-     "price": 3657.3,
-     "rr": 1.25,
-     "label": "Pivot P +8",
-     "proj": false
-    },
-    {
-     "price": 3630.2,
-     "rr": 2.52,
-     "label": "Chiusura di ieri +4",
-     "proj": false
-    },
-    {
-     "price": 3608.4,
-     "rr": 3.54,
-     "label": "Minimo di ieri (PDL) +1",
-     "proj": false
-    }
-   ],
-   "rr1": 1.25,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "M",
+   "id": "N",
    "type": "fade",
    "dir": 1,
-   "role": "range",
-   "zone_lo": 3615.9,
-   "zone_hi": 3630.2,
+   "role": "con il trend",
+   "zone_lo": 3646.6,
+   "zone_hi": 3657.3,
    "trigger": null,
-   "entry": 3623.1,
-   "stop": 3600.2,
-   "risk": 22.8,
+   "entry": 3651.9,
+   "stop": 3630.9,
+   "risk": 21.0,
    "targets": [
     {
-     "price": 3646.6,
-     "rr": 1.03,
-     "label": "Pivot P +8",
-     "proj": false
-    },
-    {
      "price": 3678.2,
-     "rr": 2.42,
+     "rr": 1.25,
      "label": "Pivot R1 +3",
      "proj": false
     },
     {
      "price": 3700.0,
-     "rr": 3.37,
+     "rr": 2.29,
      "label": "Massimo di ieri (PDH) +1",
+     "proj": false
+    },
+    {
+     "price": 3800.0,
+     "rr": 7.05,
+     "label": "Soglia psicologica 3800 +1",
      "proj": false
     }
    ],
-   "rr1": 1.03,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.25,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "P",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3700.1,
+   "zone_hi": 3705.3,
+   "trigger": 3705.3,
+   "entry": 3707.9,
+   "stop": 3689.6,
+   "risk": 18.2,
+   "targets": [
+    {
+     "price": 3800.0,
+     "rr": 5.05,
+     "label": "Soglia psicologica 3800 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 5.05,
+   "title": "Rottura rialzista"
   }
  ]
 }
