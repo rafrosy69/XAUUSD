@@ -297,6 +297,43 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-02T08:40:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-02T12:26:00+00:00"
+  },
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3615.9,
+   "zone_hi": 3630.2,
+   "trigger": null,
+   "entry": 3623.1,
+   "stop": 3600.4,
+   "risk": 22.7,
+   "targets": [
+    {
+     "price": 3646.6,
+     "rr": 1.04,
+     "label": "Pivot R1 +5",
+     "proj": false
+    },
+    {
+     "price": 3677.2,
+     "rr": 2.39,
+     "label": "Massimo di ieri (PDH) +1",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 3.4,
+     "label": "Max settimana in corso +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.04,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-02T12:26:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
