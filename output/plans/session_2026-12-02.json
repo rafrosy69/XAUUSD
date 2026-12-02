@@ -320,7 +320,7 @@
     {
      "price": 3677.2,
      "rr": 2.39,
-     "label": "Massimo di ieri (PDH) +2",
+     "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
@@ -611,6 +611,31 @@
    "rr1": 1.23,
    "title": "Rottura rialzista",
    "pub": "2026-12-02T17:53:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-02T18:19:00+00:00"
+  },
+  {
+   "id": "U",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": 3689.6,
+   "entry": 3692.2,
+   "stop": 3674.1,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3750.0,
+     "rr": 3.2,
+     "label": "Pivot R3 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 3.2,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-02T18:19:00+00:00",
    "official": false,
    "withdrawn": null
   }

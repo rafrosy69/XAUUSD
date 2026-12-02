@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-02",
- "asof": "2026-12-02T17:53:00+00:00",
- "price": 3649.335,
+ "asof": "2026-12-02T18:19:00+00:00",
+ "price": 3653.475,
  "bias": "Rialzista",
- "score": 0.275,
+ "score": 0.3,
  "close": "2026-12-02T22:00:00+00:00",
  "invalidation": 3600.4,
  "evaluated": false,
@@ -29,7 +29,7 @@
     {
      "price": 3677.2,
      "rr": 2.39,
-     "label": "Massimo di ieri (PDH) +2",
+     "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
@@ -43,31 +43,25 @@
    "title": "Acquisto su ritracciamento"
   },
   {
-   "id": "T",
+   "id": "U",
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
-   "zone_lo": 3646.6,
-   "zone_hi": 3660.5,
-   "trigger": 3660.5,
-   "entry": 3663.1,
-   "stop": 3645.0,
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": 3689.6,
+   "entry": 3692.2,
+   "stop": 3674.1,
    "risk": 18.1,
    "targets": [
     {
-     "price": 3685.2,
-     "rr": 1.23,
-     "label": "Max sett. scorsa (PWH) +1",
-     "proj": false
-    },
-    {
-     "price": 3700.0,
-     "rr": 2.05,
-     "label": "Max settimana in corso +1",
+     "price": 3750.0,
+     "rr": 3.2,
+     "label": "Pivot R3 +1",
      "proj": false
     }
    ],
-   "rr1": 1.23,
+   "rr1": 3.2,
    "title": "Rottura rialzista"
   }
  ]
