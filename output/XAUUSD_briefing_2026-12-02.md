@@ -1,44 +1,43 @@
 # XAU/USD — Briefing intraday · mercoledì 2 dicembre 2026
 
-_Dati aggiornati alle 09:00 del 02/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 12:11 del 02/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3612,7** (+5,6 $ da ieri) · **Trend: Ribassista** (−0,57) · ATR D1 103 $ · RSI H1 50
+**Prezzo 3627,2** (+20,1 $ da ieri) · **Trend: Neutrale / laterale** (−0,07) · ATR D1 103 $ · RSI H1 55
 
 ## In sintesi
 - **Scenari già pubblicati oggi** (piano ufficiale delle 00:37) — A · Vendita su rimbalzo: in attesa; B · Rottura ribassista: **T1 raggiunto** intorno alle 03:10 (+1,3R).
 - **Come sono finiti gli scenari di ieri (mar 01/12)** — A · Vendita su rimbalzo: **T1 raggiunto** (+1,0R); D · Vendita su rimbalzo (aggiornamento, fuori registro): **stop** (−1R); R · Acquisto su ritracciamento (aggiornamento, fuori registro): **stop** (−1R); scenari B, U e Y non attivati.
-- **Contesto di trend: ribassista** (punteggio −0,57 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 moderatamente ribassista, M15 moderatamente rialzista. Struttura H1: massimi e minimi decrescenti.
+- **Contesto di trend: neutrale / laterale** (punteggio −0,07 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 moderatamente ribassista, H1 moderatamente rialzista, M15 rialzista. Struttura H1: rottura dell'ultimo massimo H1.
 - **Ieri (mar 01/12)**: chiusura a 3607,1 (−0,55%), range 3587,2–3677,2 = 90 $ (87% dell'ATR giornaliero).
-- **Oggi finora**: apertura 3608,3, minimo 3570,6, massimo 3619,3; range 49 $, pari al 45% del range medio giornaliero (ADR20 = 109 $).
-- **Zone chiave** — resistenze: 3615,9–3630,2 · 3646,6–3660,5 · 3677,2. Supporti: 3595,1–3608,3 · 3587,2 · 3570,5–3575,1.
+- **Oggi finora**: apertura 3608,3, minimo 3570,6, massimo 3634,4; range 64 $, pari al 59% del range medio giornaliero (ADR20 = 109 $).
+- **Zone chiave** — resistenze: 3646,6–3660,5 · 3677,2 · 3685,2–3689,6. Supporti: 3600,0–3608,3 · 3587,2 · 3570,5–3575,1.
 - **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
-## Scenari già pubblicati oggi — situazione alle 09:00
-- **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3646,6–3660,5 · stop 3676,0 · T1 3630,2) — **IN ATTESA**. Prezzo d'ingresso 3653,5 non ancora raggiunto (massimo dalla pubblicazione: 3619,3); dista 41 $ dal prezzo attuale.
+## Scenari già pubblicati oggi — situazione alle 12:11
+- **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3646,6–3660,5 · stop 3676,0 · T1 3630,2) — **IN ATTESA**. Prezzo d'ingresso 3653,5 non ancora raggiunto (massimo dalla pubblicazione: 3634,4); dista 26 $ dal prezzo attuale.
 - **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3595,1 · stop 3610,5 · T1 3575,1) — **TARGET 1**. Ingresso alle 01:00 a 3594,9 (chiusura M15 di conferma); rischio 15,6 $/oz. T1 raggiunto intorno alle 03:10: +1,3R.
 - _Il piano ufficiale è quello delle 00:37; esiti secondo le regole meccaniche del registro (uscita a T1, allo stop o a fine seduta, stop mai spostato)._
 
-## Piano operativo (scenari ricalcolati alle 09:00)
-- **A · Vendita su rimbalzo** (SHORT, con il trend): zona 3646,6–3660,5 (centro 3653,5); stop **3676,0** (rischio 22,4 $/oz); T1 3630,2 (1,0R) · T2 3608,3 (2,0R) · T3 3587,2 (3,0R) · raggiungibilità storica 40%.
-- **H · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3595,1 (ingresso ≈ 3592,5); stop **3610,5** (rischio 18,1 $/oz); T1 3575,1 (1,0R) · T2 3502,7 (5,0R) · raggiungibilità storica 71%.
-- **Invalidazione** della lettura ribassista: chiusura H1 sopra 3676,0.
+## Piano operativo (scenari ricalcolati alle 12:11)
+- **A · Vendita su resistenza (range)** (SHORT, range): zona 3646,6–3660,5 (centro 3653,5); stop **3676,0** (rischio 22,4 $/oz); T1 3630,2 (1,0R) · T2 3608,3 (2,0R) · T3 3587,2 (3,0R) · raggiungibilità storica 59%.
+- **J · Acquisto su supporto (range)** (LONG, range): zona 3568,9–3574,0 (centro 3571,4); stop **3553,4** (rischio 18,1 $/oz); T1 3600,0 (1,6R) · T2 3615,9 (2,5R) · T3 3646,6 (4,2R) · raggiungibilità storica 25%.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3700,0–3704,3 | Resistenza | Max settimana in corso, Soglia psicologica 3700 | ★★ | +87,3 $ | 6% |
-| 3685,2–3689,6 | Resistenza | Max sett. scorsa (PWH), Max H4 del 27/11 | ★★ | +72,5 $ | 10% |
-| 3677,2 | Resistenza | Massimo di ieri (PDH), Proiezione ADR (max) | ★★ | +64,5 $ | 13% |
-| 3646,6–3660,5 | Resistenza | Pivot R1, Chiusura sett. scorsa, Apertura settimana | ★★★ | +33,8 $ | 40% |
-| 3642,1 | Resistenza | EMA50 H4 | ★ | +29,3 $ | 47% |
-| 3637,1 | Resistenza | Max H1 del 23/11 | ★ | +24,4 $ | 54% |
-| 3615,9–3630,2 | Resistenza | Pivot P, Apertura mese, Max sessione Asia | ★★★ | +3,1 $ | 94% |
-| **3612,7** | **PREZZO** | | | | |
-| 3595,1–3608,3 | Supporto | Chiusura di ieri, Soglia psicologica 3600, Apertura di oggi | ★★★ | −4,4 $ | 94% |
-| 3587,2 | Supporto | Minimo di ieri (PDL) | ★★ | −25,5 $ | 60% |
-| 3570,5–3575,1 | Supporto | Pivot S1, Min sessione Asia, Max H1 del 25/11 | ★★★ | −37,6 $ | 41% |
-| 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −110,0 $ | 8% |
+| 3700,0–3704,3 | Resistenza | Max settimana in corso, Soglia psicologica 3700 | ★★ | +72,8 $ | 8% |
+| 3685,2–3689,6 | Resistenza | Max sett. scorsa (PWH), Max H4 del 27/11 | ★★ | +58,0 $ | 16% |
+| 3677,2 | Resistenza | Massimo di ieri (PDH), Proiezione ADR (max) | ★★ | +50,0 $ | 22% |
+| 3646,6–3660,5 | Resistenza | Pivot R1, Chiusura sett. scorsa, Apertura settimana | ★★★ | +19,4 $ | 59% |
+| 3641,9 | Resistenza | EMA50 H4 | ★ | +14,7 $ | 71% |
+| 3637,1 | Resistenza | Massimo di oggi, Max H1 del 23/11 | ★ | +9,9 $ | 82% |
+| **3627,2** | **PREZZO** | | | | |
+| 3615,9–3630,2 | Zona attuale | Pivot P, Apertura mese, Max sessione Asia | ★★★ | 0,0 $ | — |
+| 3600,0–3608,3 | Supporto | Chiusura di ieri, Soglia psicologica 3600, Apertura di oggi | ★★★ | −18,9 $ | 65% |
+| 3587,2 | Supporto | Minimo di ieri (PDL) | ★★ | −40,0 $ | 36% |
+| 3570,5–3575,1 | Supporto | Pivot S1, Min sessione Asia, Max H1 del 25/11 | ★★★ | −52,1 $ | 26% |
+| 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −124,5 $ | 4% |
 
 ## Agenda (ora di Roma)
 - _Domani 16:00_ USD · ISM servizi (atteso 54,6, prec. 54,5)
