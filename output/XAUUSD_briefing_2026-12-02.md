@@ -1,8 +1,8 @@
 # XAU/USD — Briefing intraday · mercoledì 2 dicembre 2026
 
-_Dati aggiornati alle 22:15 del 02/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 22:40 del 02/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3660,7** (+53,5 $ da ieri) · **Trend: Rialzista** (+0,30) · ATR D1 103 $ · RSI H1 63
+**Prezzo 3661,1** (+54,0 $ da ieri) · **Trend: Rialzista** (+0,30) · ATR D1 103 $ · RSI H1 64
 
 ## In sintesi
 - **Scenari già pubblicati oggi** (piano ufficiale delle 00:37) — A · Vendita su rimbalzo: **stop** intorno alle 14:40 (−1R); B · Rottura ribassista: **T1 raggiunto** intorno alle 03:10 (+1,3R).
@@ -13,31 +13,31 @@ _Dati aggiornati alle 22:15 del 02/12 (ora di Roma). Prezzi spot, lato bid._
 - **Zone chiave** — resistenze: 3677,2–3689,6 · 3700,0–3704,3. Supporti: 3646,6–3660,5 · 3615,9–3630,2 · 3600,0–3608,3.
 - **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
-## Scenari già pubblicati oggi — situazione alle 22:15
+## Scenari già pubblicati oggi — situazione alle 22:40
 - **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3646,6–3660,5 · stop 3676,0 · T1 3630,2) — **STOP**. Ingresso alle 14:30 a 3653,5 (ordine a centro zona); rischio 22,5 $/oz. Stop colpito intorno alle 14:40: −1R.
 - **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3595,1 · stop 3610,5 · T1 3575,1) — **TARGET 1**. Ingresso alle 01:00 a 3594,9 (chiusura M15 di conferma); rischio 15,6 $/oz. T1 raggiunto intorno alle 03:10: +1,3R.
 - _Il piano ufficiale è quello delle 00:37; esiti secondo le regole meccaniche del registro (uscita a T1, allo stop o a fine seduta, stop mai spostato)._
 
-## Piano operativo (scenari ricalcolati alle 22:15)
+## Piano operativo (scenari ricalcolati alle 22:40)
 - **K · Acquisto su ritracciamento** (LONG, con il trend): zona 3615,9–3630,2 (centro 3623,1); stop **3600,4** (rischio 22,7 $/oz); T1 3646,6 (1,0R) · T2 3677,2 (2,4R) · T3 3700,0 (3,4R) · raggiungibilità storica 1%.
-- **U · Rottura rialzista** (LONG, con il trend · rottura): chiusura M15 sopra 3689,6 (ingresso ≈ 3692,2); stop **3674,1** (rischio 18,1 $/oz); T1 3750,0 (3,2R) · raggiungibilità storica 2%.
+- **U · Rottura rialzista** (LONG, con il trend · rottura): chiusura M15 sopra 3689,6 (ingresso ≈ 3692,2); stop **3674,1** (rischio 18,1 $/oz); T1 3750,0 (3,2R) · raggiungibilità storica 3%.
 - **Invalidazione** della lettura rialzista: chiusura H1 sotto 3600,4.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3700,0–3704,3 | Resistenza | Max settimana in corso, Soglia psicologica 3700 | ★★ | +39,3 $ | 1% |
-| 3677,2–3689,6 | Resistenza | Massimo di ieri (PDH), Max sett. scorsa (PWH), Massimo di oggi | ★★★ | +16,6 $ | 5% |
-| **3660,7** | **PREZZO** | | | | |
-| 3646,6–3660,5 | Supporto | Pivot R1, Chiusura sett. scorsa, Apertura settimana | ★★★ | −0,2 $ | 99% |
-| 3641,0 | Supporto | EMA20 H1 | ★ | −19,7 $ | 5% |
-| 3637,1 | Supporto | Max H1 del 23/11 | ★ | −23,5 $ | 2% |
-| 3615,9–3630,2 | Supporto | Pivot P, Apertura mese, Max sessione Asia | ★★★ | −30,4 $ | 1% |
-| 3600,0–3608,3 | Supporto | Chiusura di ieri, Soglia psicologica 3600, Apertura di oggi | ★★★ | −52,3 $ | 0% |
-| 3587,2 | Supporto | Minimo di ieri (PDL) | ★★ | −73,5 $ | 0% |
-| 3570,5–3575,1 | Supporto | Pivot S1, Min sessione Asia, Proiezione ADR (min) | ★★★ | −85,5 $ | 0% |
-| 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −158,0 $ | 0% |
+| 3700,0–3704,3 | Resistenza | Max settimana in corso, Soglia psicologica 3700 | ★★ | +38,9 $ | 1% |
+| 3677,2–3689,6 | Resistenza | Massimo di ieri (PDH), Max sett. scorsa (PWH), Massimo di oggi | ★★★ | +16,2 $ | 6% |
+| **3661,1** | **PREZZO** | | | | |
+| 3646,6–3660,5 | Supporto | Pivot R1, Chiusura sett. scorsa, Apertura settimana | ★★★ | −0,6 $ | 96% |
+| 3641,0 | Supporto | EMA20 H1 | ★ | −20,1 $ | 4% |
+| 3637,1 | Supporto | Max H1 del 23/11 | ★ | −24,0 $ | 2% |
+| 3615,9–3630,2 | Supporto | Pivot P, Apertura mese, Max sessione Asia | ★★★ | −30,8 $ | 1% |
+| 3600,0–3608,3 | Supporto | Chiusura di ieri, Soglia psicologica 3600, Apertura di oggi | ★★★ | −52,7 $ | 0% |
+| 3587,2 | Supporto | Minimo di ieri (PDL) | ★★ | −73,9 $ | 0% |
+| 3570,5–3575,1 | Supporto | Pivot S1, Min sessione Asia, Proiezione ADR (min) | ★★★ | −85,9 $ | 0% |
+| 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −158,4 $ | 0% |
 
 ## Agenda (ora di Roma)
 - _Domani 16:00_ USD · ISM servizi (atteso 54,6, prec. 54,5)
