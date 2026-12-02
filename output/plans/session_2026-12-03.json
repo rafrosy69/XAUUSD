@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-03",
- "official_asof": "2026-12-02T23:21:00+00:00",
+ "official_asof": "2026-12-02T23:46:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -17,7 +17,7 @@
     {
      "price": 3659.6,
      "rr": 1.1,
-     "label": "Chiusura di ieri +8",
+     "label": "Chiusura di ieri +9",
      "proj": false
     },
     {
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.1,
    "title": "Vendita su resistenza (range)",
-   "pub": "2026-12-02T23:21:00+00:00",
+   "pub": "2026-12-02T23:46:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -54,7 +54,7 @@
     {
      "price": 3646.6,
      "rr": 1.03,
-     "label": "Chiusura di ieri +8",
+     "label": "Chiusura di ieri +9",
      "proj": false
     },
     {
@@ -72,7 +72,7 @@
    ],
    "rr1": 1.03,
    "title": "Acquisto su supporto (range)",
-   "pub": "2026-12-02T23:21:00+00:00",
+   "pub": "2026-12-02T23:46:00+00:00",
    "official": true,
    "withdrawn": null
   }
