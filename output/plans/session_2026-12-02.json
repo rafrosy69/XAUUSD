@@ -507,6 +507,43 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-02T15:23:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-02T17:03:00+00:00"
+  },
+  {
+   "id": "R",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3646.6,
+   "zone_hi": 3660.5,
+   "trigger": null,
+   "entry": 3653.5,
+   "stop": 3676.0,
+   "risk": 22.4,
+   "targets": [
+    {
+     "price": 3630.2,
+     "rr": 1.04,
+     "label": "Pivot P +7",
+     "proj": false
+    },
+    {
+     "price": 3608.3,
+     "rr": 2.01,
+     "label": "Chiusura di ieri +4",
+     "proj": false
+    },
+    {
+     "price": 3587.2,
+     "rr": 2.96,
+     "label": "Minimo di ieri (PDL)",
+     "proj": false
+    }
+   ],
+   "rr1": 1.04,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-02T17:03:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]

@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-02",
- "asof": "2026-12-02T16:38:00+00:00",
- "price": 3642.485,
+ "asof": "2026-12-02T17:03:00+00:00",
+ "price": 3641.385,
  "bias": "Neutrale / laterale",
  "score": -0.075,
  "close": "2026-12-02T22:00:00+00:00",
@@ -9,37 +9,37 @@
  "evaluated": false,
  "setups": [
   {
-   "id": "Q",
+   "id": "R",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3685.4,
-   "zone_hi": 3690.6,
+   "zone_lo": 3646.6,
+   "zone_hi": 3660.5,
    "trigger": null,
-   "entry": 3688.0,
-   "stop": 3706.0,
-   "risk": 18.1,
+   "entry": 3653.5,
+   "stop": 3676.0,
+   "risk": 22.4,
    "targets": [
     {
-     "price": 3660.5,
-     "rr": 1.52,
-     "label": "Pivot R1 +6",
-     "proj": false
-    },
-    {
      "price": 3630.2,
-     "rr": 3.2,
+     "rr": 1.04,
      "label": "Pivot P +7",
      "proj": false
     },
     {
      "price": 3608.3,
-     "rr": 4.41,
+     "rr": 2.01,
      "label": "Chiusura di ieri +4",
+     "proj": false
+    },
+    {
+     "price": 3587.2,
+     "rr": 2.96,
+     "label": "Minimo di ieri (PDL)",
      "proj": false
     }
    ],
-   "rr1": 1.52,
+   "rr1": 1.04,
    "title": "Vendita su resistenza (range)"
   },
   {
