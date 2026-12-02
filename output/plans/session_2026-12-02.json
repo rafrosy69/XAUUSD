@@ -69,6 +69,74 @@
    "pub": "2026-12-01T23:37:00+00:00",
    "official": true,
    "withdrawn": null
+  },
+  {
+   "id": "C",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3595.1,
+   "zone_hi": 3608.3,
+   "trigger": null,
+   "entry": 3601.7,
+   "stop": 3623.8,
+   "risk": 22.1,
+   "targets": [
+    {
+     "price": 3575.1,
+     "rr": 1.2,
+     "label": "Pivot S1 +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 4.48,
+     "label": "Soglia psicologica 3500 +2",
+     "proj": false
+    },
+    {
+     "price": 3426.4,
+     "rr": 7.93,
+     "label": "Min sett. scorsa (PWL)",
+     "proj": false
+    }
+   ],
+   "rr1": 1.2,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-02T00:52:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "D",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3569.6,
+   "zone_hi": 3574.8,
+   "trigger": 3569.6,
+   "entry": 3567.1,
+   "stop": 3585.1,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3514.4,
+     "rr": 2.92,
+     "label": "Min H4 del 20/11 +1",
+     "proj": false
+    },
+    {
+     "price": 3426.4,
+     "rr": 7.79,
+     "label": "Min sett. scorsa (PWL)",
+     "proj": false
+    }
+   ],
+   "rr1": 2.92,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-02T00:52:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
