@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-02",
- "asof": "2026-12-02T09:55:00+00:00",
- "price": 3621.995,
+ "asof": "2026-12-02T10:20:00+00:00",
+ "price": 3623.54,
  "bias": "Neutrale / laterale",
  "score": -0.125,
  "close": "2026-12-02T22:00:00+00:00",
@@ -55,15 +55,15 @@
    "risk": 18.1,
    "targets": [
     {
-     "price": 3595.1,
-     "rr": 1.31,
-     "label": "Chiusura di ieri +6",
+     "price": 3600.0,
+     "rr": 1.58,
+     "label": "Chiusura di ieri +4",
      "proj": false
     },
     {
      "price": 3615.9,
      "rr": 2.46,
-     "label": "Pivot P +7",
+     "label": "Pivot P +8",
      "proj": false
     },
     {
@@ -73,7 +73,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.31,
+   "rr1": 1.58,
    "title": "Acquisto su supporto (range)"
   }
  ]
