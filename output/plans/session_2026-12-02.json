@@ -303,7 +303,7 @@
    "id": "K",
    "type": "fade",
    "dir": 1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3615.9,
    "zone_hi": 3630.2,
    "trigger": null,
@@ -320,7 +320,7 @@
     {
      "price": 3677.2,
      "rr": 2.39,
-     "label": "Massimo di ieri (PDH) +1",
+     "label": "Massimo di ieri (PDH) +2",
      "proj": false
     },
     {
@@ -370,6 +370,37 @@
    "rr1": 1.52,
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-02T13:17:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-02T14:07:00+00:00"
+  },
+  {
+   "id": "M",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3646.6,
+   "zone_hi": 3660.5,
+   "trigger": 3660.5,
+   "entry": 3663.1,
+   "stop": 3645.0,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3685.2,
+     "rr": 1.23,
+     "label": "Max sett. scorsa (PWH) +1",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 2.05,
+     "label": "Max settimana in corso +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.23,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-02T14:07:00+00:00",
    "official": false,
    "withdrawn": null
   }
