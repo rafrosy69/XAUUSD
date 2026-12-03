@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-03",
- "asof": "2026-12-03T13:35:00+00:00",
- "price": 3764.075,
+ "asof": "2026-12-03T14:00:00+00:00",
+ "price": 3749.605,
  "bias": "Rialzista",
- "score": 0.5,
+ "score": 0.4,
  "close": "2026-12-03T22:00:00+00:00",
  "invalidation": 3684.3,
  "evaluated": false,
@@ -43,37 +43,37 @@
    "title": "Acquisto su ritracciamento"
   },
   {
-   "id": "U",
+   "id": "V",
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
-   "zone_lo": 3797.4,
-   "zone_hi": 3802.6,
-   "trigger": 3802.6,
-   "entry": 3805.2,
-   "stop": 3787.0,
+   "zone_lo": 3745.3,
+   "zone_hi": 3750.5,
+   "trigger": 3750.5,
+   "entry": 3753.0,
+   "stop": 3734.9,
    "risk": 18.1,
    "targets": [
     {
-     "price": 3832.1,
-     "rr": 1.49,
-     "label": "Min H4 del 16/11",
+     "price": 3800.0,
+     "rr": 2.59,
+     "label": "Soglia psicologica 3800",
      "proj": false
     },
     {
      "price": 3850.0,
-     "rr": 2.47,
+     "rr": 5.35,
      "label": "Cifra tonda 3850 +1",
      "proj": false
     },
     {
      "price": 3888.8,
-     "rr": 4.61,
+     "rr": 7.49,
      "label": "Soglia psicologica 3900 +2",
      "proj": false
     }
    ],
-   "rr1": 1.49,
+   "rr1": 2.59,
    "title": "Rottura rialzista"
   }
  ]
