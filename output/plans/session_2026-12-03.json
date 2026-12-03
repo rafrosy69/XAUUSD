@@ -555,7 +555,7 @@
     {
      "price": 3745.7,
      "rr": 2.39,
-     "label": "Pivot R2 +3",
+     "label": "Pivot R2 +2",
      "proj": false
     },
     {
@@ -611,6 +611,43 @@
    "rr1": 2.59,
    "title": "Rottura rialzista",
    "pub": "2026-12-03T10:37:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-03T12:44:00+00:00"
+  },
+  {
+   "id": "U",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3797.4,
+   "zone_hi": 3802.6,
+   "trigger": 3802.6,
+   "entry": 3805.2,
+   "stop": 3787.0,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3832.1,
+     "rr": 1.49,
+     "label": "Min H4 del 16/11",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 2.47,
+     "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 4.61,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.49,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-03T12:44:00+00:00",
    "official": false,
    "withdrawn": null
   }
