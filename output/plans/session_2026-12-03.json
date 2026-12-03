@@ -555,13 +555,19 @@
     {
      "price": 3745.7,
      "rr": 2.39,
-     "label": "Pivot R2 +2",
+     "label": "Pivot R2 +3",
      "proj": false
     },
     {
      "price": 3850.0,
      "rr": 8.14,
      "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 10.28,
+     "label": "Soglia psicologica 3900 +2",
      "proj": false
     }
    ],
@@ -593,6 +599,12 @@
      "price": 3850.0,
      "rr": 5.35,
      "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 7.49,
+     "label": "Soglia psicologica 3900 +2",
      "proj": false
     }
    ],
