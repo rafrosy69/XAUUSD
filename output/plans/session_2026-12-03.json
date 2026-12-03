@@ -1,78 +1,78 @@
 {
  "tday": "2026-12-03",
- "official_asof": "2026-12-02T23:46:00+00:00",
+ "official_asof": "2026-12-03T00:12:00+00:00",
  "setups": [
   {
    "id": "A",
    "type": "fade",
    "dir": -1,
-   "role": "range",
-   "zone_lo": 3677.2,
-   "zone_hi": 3689.6,
+   "role": "con il trend",
+   "zone_lo": 3646.6,
+   "zone_hi": 3659.6,
    "trigger": null,
-   "entry": 3683.4,
-   "stop": 3705.1,
-   "risk": 21.7,
+   "entry": 3653.1,
+   "stop": 3675.1,
+   "risk": 22.0,
    "targets": [
     {
-     "price": 3659.6,
-     "rr": 1.1,
-     "label": "Chiusura di ieri +9",
-     "proj": false
-    },
-    {
-     "price": 3637.1,
-     "rr": 2.13,
-     "label": "Pivot P +1",
+     "price": 3630.2,
+     "rr": 1.04,
+     "label": "Apertura mese +4",
      "proj": false
     },
     {
      "price": 3600.3,
-     "rr": 3.82,
+     "rr": 2.39,
      "label": "Pivot S1 +3",
+     "proj": false
+    },
+    {
+     "price": 3575.1,
+     "rr": 3.54,
+     "label": "Minimo di ieri (PDL) +1",
      "proj": false
     }
    ],
-   "rr1": 1.1,
-   "title": "Vendita su resistenza (range)",
-   "pub": "2026-12-02T23:46:00+00:00",
+   "rr1": 1.04,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-03T00:12:00+00:00",
    "official": true,
    "withdrawn": null
   },
   {
    "id": "B",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3615.9,
-   "zone_hi": 3630.2,
-   "trigger": null,
-   "entry": 3623.1,
-   "stop": 3600.3,
-   "risk": 22.7,
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3634.2,
+   "zone_hi": 3639.4,
+   "trigger": 3634.2,
+   "entry": 3631.6,
+   "stop": 3649.7,
+   "risk": 18.1,
    "targets": [
     {
-     "price": 3646.6,
-     "rr": 1.03,
-     "label": "Chiusura di ieri +9",
+     "price": 3607.0,
+     "rr": 1.35,
+     "label": "Max H4 del 26/11",
      "proj": false
     },
     {
-     "price": 3677.2,
-     "rr": 2.38,
-     "label": "Massimo di ieri (PDH) +3",
+     "price": 3575.1,
+     "rr": 3.12,
+     "label": "Minimo di ieri (PDL) +1",
      "proj": false
     },
     {
-     "price": 3700.0,
-     "rr": 3.39,
-     "label": "Pivot R1 +2",
+     "price": 3502.7,
+     "rr": 7.11,
+     "label": "Soglia psicologica 3500 +1",
      "proj": false
     }
    ],
-   "rr1": 1.03,
-   "title": "Acquisto su supporto (range)",
-   "pub": "2026-12-02T23:46:00+00:00",
+   "rr1": 1.35,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-03T00:12:00+00:00",
    "official": true,
    "withdrawn": null
   }
