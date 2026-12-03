@@ -1,80 +1,62 @@
 {
  "tday": "2026-12-03",
- "asof": "2026-12-03T02:42:00+00:00",
- "price": 3664.53,
- "bias": "Neutrale / laterale",
- "score": 0.25,
+ "asof": "2026-12-03T03:08:00+00:00",
+ "price": 3670.735,
+ "bias": "Rialzista",
+ "score": 0.35,
  "close": "2026-12-03T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3631.0,
  "evaluated": false,
  "setups": [
   {
-   "id": "C",
-   "type": "fade",
-   "dir": -1,
-   "role": "range",
-   "zone_lo": 3677.2,
-   "zone_hi": 3689.6,
-   "trigger": null,
-   "entry": 3683.4,
-   "stop": 3705.1,
-   "risk": 21.7,
-   "targets": [
-    {
-     "price": 3659.6,
-     "rr": 1.1,
-     "label": "Chiusura di ieri +8",
-     "proj": false
-    },
-    {
-     "price": 3637.1,
-     "rr": 2.13,
-     "label": "Pivot P +3",
-     "proj": false
-    },
-    {
-     "price": 3600.3,
-     "rr": 3.82,
-     "label": "Pivot S1 +3",
-     "proj": false
-    }
-   ],
-   "rr1": 1.1,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "D",
+   "id": "E",
    "type": "fade",
    "dir": 1,
-   "role": "range",
-   "zone_lo": 3615.9,
-   "zone_hi": 3630.2,
+   "role": "con il trend",
+   "zone_lo": 3646.6,
+   "zone_hi": 3659.6,
    "trigger": null,
-   "entry": 3623.1,
-   "stop": 3600.3,
-   "risk": 22.7,
+   "entry": 3653.1,
+   "stop": 3631.0,
+   "risk": 22.0,
    "targets": [
     {
-     "price": 3646.6,
-     "rr": 1.03,
-     "label": "Chiusura di ieri +8",
-     "proj": false
-    },
-    {
      "price": 3677.2,
-     "rr": 2.38,
-     "label": "Massimo di ieri (PDH) +3",
+     "rr": 1.1,
+     "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
      "price": 3700.0,
-     "rr": 3.39,
+     "rr": 2.13,
      "label": "Pivot R1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.03,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.1,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "F",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3699.8,
+   "zone_hi": 3705.0,
+   "trigger": 3705.0,
+   "entry": 3707.6,
+   "stop": 3689.5,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3745.7,
+     "rr": 2.1,
+     "label": "Pivot R2 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 2.1,
+   "title": "Rottura rialzista"
   }
  ]
 }
