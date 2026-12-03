@@ -545,33 +545,33 @@
    "type": "fade",
    "dir": 1,
    "role": "con il trend",
-   "zone_lo": 3700.0,
-   "zone_hi": 3705.1,
+   "zone_lo": 3699.8,
+   "zone_hi": 3705.0,
    "trigger": null,
-   "entry": 3702.6,
-   "stop": 3684.4,
+   "entry": 3702.4,
+   "stop": 3684.3,
    "risk": 18.1,
    "targets": [
     {
      "price": 3745.7,
-     "rr": 2.38,
+     "rr": 2.39,
      "label": "Pivot R2 +2",
      "proj": false
     },
     {
      "price": 3850.0,
-     "rr": 8.13,
+     "rr": 8.14,
      "label": "Cifra tonda 3850 +1",
      "proj": false
     },
     {
      "price": 3888.8,
-     "rr": 10.27,
+     "rr": 10.28,
      "label": "Soglia psicologica 3900 +2",
      "proj": false
     }
    ],
-   "rr1": 2.38,
+   "rr1": 2.39,
    "title": "Acquisto su ritracciamento",
    "pub": "2026-12-03T10:37:00+00:00",
    "official": false,
@@ -723,7 +723,7 @@
    "title": "Rottura rialzista",
    "pub": "2026-12-03T14:50:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-03T16:31:00+00:00"
   }
  ]
 }
