@@ -1,0 +1,80 @@
+{
+ "tday": "2026-12-04",
+ "official_asof": "2026-12-03T22:00:00+00:00",
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3699.5,
+   "zone_hi": 3704.8,
+   "trigger": null,
+   "entry": 3702.2,
+   "stop": 3683.6,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3733.7,
+     "rr": 1.7,
+     "label": "Chiusura di ieri",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 4.08,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    },
+    {
+     "price": 3795.2,
+     "rr": 5.01,
+     "label": "Pivot R1 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.7,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-03T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3731.1,
+   "zone_hi": 3736.4,
+   "trigger": 3736.4,
+   "entry": 3739.0,
+   "stop": 3720.4,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3760.5,
+     "rr": 1.15,
+     "label": "SMA20 D1",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 2.09,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    },
+    {
+     "price": 3795.2,
+     "rr": 3.02,
+     "label": "Pivot R1 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.15,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-03T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  }
+ ]
+}
