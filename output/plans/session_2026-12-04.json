@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-04",
- "official_asof": "2026-12-03T22:00:00+00:00",
+ "official_asof": "2026-12-03T23:14:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -15,9 +15,9 @@
    "risk": 18.6,
    "targets": [
     {
-     "price": 3733.7,
-     "rr": 1.7,
-     "label": "Chiusura di ieri",
+     "price": 3730.1,
+     "rr": 1.5,
+     "label": "Chiusura di ieri +2",
      "proj": false
     },
     {
@@ -33,9 +33,9 @@
      "proj": false
     }
    ],
-   "rr1": 1.7,
+   "rr1": 1.5,
    "title": "Acquisto su ritracciamento",
-   "pub": "2026-12-03T22:00:00+00:00",
+   "pub": "2026-12-03T23:14:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -44,35 +44,35 @@
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
-   "zone_lo": 3731.1,
-   "zone_hi": 3736.4,
-   "trigger": 3736.4,
-   "entry": 3739.0,
-   "stop": 3720.4,
+   "zone_lo": 3729.5,
+   "zone_hi": 3734.8,
+   "trigger": 3734.8,
+   "entry": 3737.5,
+   "stop": 3718.9,
    "risk": 18.6,
    "targets": [
     {
-     "price": 3760.5,
-     "rr": 1.15,
-     "label": "SMA20 D1",
-     "proj": false
-    },
-    {
      "price": 3778.0,
-     "rr": 2.09,
+     "rr": 2.18,
      "label": "Massimo di ieri (PDH)",
      "proj": false
     },
     {
      "price": 3795.2,
-     "rr": 3.02,
+     "rr": 3.11,
      "label": "Pivot R1 +1",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 6.05,
+     "label": "Pivot R2 +2",
      "proj": false
     }
    ],
-   "rr1": 1.15,
+   "rr1": 2.18,
    "title": "Rottura rialzista",
-   "pub": "2026-12-03T22:00:00+00:00",
+   "pub": "2026-12-03T23:14:00+00:00",
    "official": true,
    "withdrawn": null
   }
