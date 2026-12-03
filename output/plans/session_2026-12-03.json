@@ -371,7 +371,7 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-03T07:44:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-03T08:09:00+00:00"
   },
   {
    "id": "M",
@@ -407,6 +407,80 @@
    "rr1": 1.03,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-03T07:44:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-03T08:09:00+00:00"
+  },
+  {
+   "id": "N",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3677.2,
+   "zone_hi": 3690.2,
+   "trigger": null,
+   "entry": 3683.7,
+   "stop": 3705.7,
+   "risk": 22.0,
+   "targets": [
+    {
+     "price": 3659.6,
+     "rr": 1.1,
+     "label": "Chiusura di ieri +8",
+     "proj": false
+    },
+    {
+     "price": 3637.6,
+     "rr": 2.09,
+     "label": "Pivot P +2",
+     "proj": false
+    },
+    {
+     "price": 3600.3,
+     "rr": 3.79,
+     "label": "Pivot S1 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.1,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-03T08:09:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "P",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3587.2,
+   "zone_hi": 3600.3,
+   "trigger": null,
+   "entry": 3593.8,
+   "stop": 3571.7,
+   "risk": 22.1,
+   "targets": [
+    {
+     "price": 3615.9,
+     "rr": 1.0,
+     "label": "Apertura mese +3",
+     "proj": false
+    },
+    {
+     "price": 3636.6,
+     "rr": 1.94,
+     "label": "Pivot P +2",
+     "proj": false
+    },
+    {
+     "price": 3677.2,
+     "rr": 3.77,
+     "label": "Massimo di ieri (PDH) +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.0,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-03T08:09:00+00:00",
    "official": false,
    "withdrawn": null
   }

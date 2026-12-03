@@ -1,24 +1,24 @@
 {
  "tday": "2026-12-03",
- "asof": "2026-12-03T07:44:00+00:00",
- "price": 3662.175,
+ "asof": "2026-12-03T08:09:00+00:00",
+ "price": 3661.365,
  "bias": "Neutrale / laterale",
- "score": 0.2,
+ "score": 0.15,
  "close": "2026-12-03T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "L",
+   "id": "N",
    "type": "fade",
    "dir": -1,
    "role": "range",
    "zone_lo": 3677.2,
-   "zone_hi": 3689.6,
+   "zone_hi": 3690.2,
    "trigger": null,
-   "entry": 3683.4,
-   "stop": 3705.1,
-   "risk": 21.7,
+   "entry": 3683.7,
+   "stop": 3705.7,
+   "risk": 22.0,
    "targets": [
     {
      "price": 3659.6,
@@ -27,14 +27,14 @@
      "proj": false
     },
     {
-     "price": 3637.1,
-     "rr": 2.13,
-     "label": "Pivot P +3",
+     "price": 3637.6,
+     "rr": 2.09,
+     "label": "Pivot P +2",
      "proj": false
     },
     {
      "price": 3600.3,
-     "rr": 3.82,
+     "rr": 3.79,
      "label": "Pivot S1 +4",
      "proj": false
     }
@@ -43,37 +43,37 @@
    "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "M",
+   "id": "P",
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3615.9,
-   "zone_hi": 3630.2,
+   "zone_lo": 3587.2,
+   "zone_hi": 3600.3,
    "trigger": null,
-   "entry": 3623.1,
-   "stop": 3600.3,
-   "risk": 22.7,
+   "entry": 3593.8,
+   "stop": 3571.7,
+   "risk": 22.1,
    "targets": [
     {
-     "price": 3646.6,
-     "rr": 1.03,
-     "label": "Chiusura di ieri +8",
+     "price": 3615.9,
+     "rr": 1.0,
+     "label": "Apertura mese +3",
+     "proj": false
+    },
+    {
+     "price": 3636.6,
+     "rr": 1.94,
+     "label": "Pivot P +2",
      "proj": false
     },
     {
      "price": 3677.2,
-     "rr": 2.38,
+     "rr": 3.77,
      "label": "Massimo di ieri (PDH) +4",
-     "proj": false
-    },
-    {
-     "price": 3700.0,
-     "rr": 3.39,
-     "label": "Pivot R1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.03,
+   "rr1": 1.0,
    "title": "Acquisto su supporto (range)"
   }
  ]
