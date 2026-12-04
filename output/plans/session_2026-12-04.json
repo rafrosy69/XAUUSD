@@ -1062,6 +1062,43 @@
    "pub": "2026-12-04T18:55:00+00:00",
    "official": false,
    "withdrawn": null
+  },
+  {
+   "id": "AF",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3795.2,
+   "zone_hi": 3800.5,
+   "trigger": 3800.5,
+   "entry": 3803.2,
+   "stop": 3784.6,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3832.1,
+     "rr": 1.56,
+     "label": "Min H4 del 16/11",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 2.52,
+     "label": "Pivot R2 +2",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 4.61,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.56,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-04T19:20:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
