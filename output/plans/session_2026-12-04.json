@@ -692,6 +692,43 @@
    "pub": "2026-12-04T13:32:00+00:00",
    "official": false,
    "withdrawn": null
+  },
+  {
+   "id": "V",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3713.8,
+   "zone_hi": 3719.1,
+   "trigger": 3719.1,
+   "entry": 3721.7,
+   "stop": 3703.1,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3742.7,
+     "rr": 1.13,
+     "label": "SMA20 D1",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 3.02,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    },
+    {
+     "price": 3795.2,
+     "rr": 3.95,
+     "label": "Pivot R1 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.13,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-04T13:57:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
