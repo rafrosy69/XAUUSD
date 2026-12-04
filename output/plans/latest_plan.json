@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-04",
- "asof": "2026-12-04T03:26:00+00:00",
- "price": 3696.645,
+ "asof": "2026-12-04T03:51:00+00:00",
+ "price": 3688.228,
  "bias": "Neutrale / laterale",
- "score": 0.05,
+ "score": -0.175,
  "close": "2026-12-04T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -29,7 +29,7 @@
     {
      "price": 3689.6,
      "rr": 2.29,
-     "label": "Max sett. scorsa (PWH) +4",
+     "label": "Max sett. scorsa (PWH) +5",
      "proj": false
     },
     {
@@ -57,7 +57,7 @@
     {
      "price": 3677.2,
      "rr": 1.19,
-     "label": "Max sett. scorsa (PWH) +4",
+     "label": "Max sett. scorsa (PWH) +5",
      "proj": false
     },
     {
