@@ -28,3 +28,5 @@ seduta,piano_delle,trend,setup,titolo,esito,R,ingresso,uscita
 2026-12-02,00:37,Ribassista forte,B,Rottura ribassista,target 1,1.27,3594.89,3575.1
 2026-12-03,02:02,Ribassista,A,Vendita su rimbalzo,stop,-1.0,3653.1,3675.1
 2026-12-03,02:02,Ribassista,B,Rottura ribassista,non attivato,0.0,,
+2026-12-04,01:29,Rialzista,A,Acquisto su ritracciamento,stop,-1.0,3702.2,3683.6
+2026-12-04,01:29,Rialzista,B,Rottura rialzista,stop,-1.0,3735.575,3718.9
