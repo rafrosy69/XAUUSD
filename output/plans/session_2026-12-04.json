@@ -128,7 +128,7 @@
     {
      "price": 3704.3,
      "rr": 1.5,
-     "label": "Soglia psicologica 3700 +1",
+     "label": "Soglia psicologica 3700 +2",
      "proj": false
     },
     {
@@ -147,6 +147,43 @@
    "rr1": 1.5,
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-04T02:35:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "E",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": null,
+   "entry": 3683.4,
+   "stop": 3661.3,
+   "risk": 22.1,
+   "targets": [
+    {
+     "price": 3716.4,
+     "rr": 1.49,
+     "label": "Pivot P",
+     "proj": false
+    },
+    {
+     "price": 3730.1,
+     "rr": 2.11,
+     "label": "Chiusura di ieri +1",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 4.27,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    }
+   ],
+   "rr1": 1.49,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-04T03:00:00+00:00",
    "official": false,
    "withdrawn": null
   }
