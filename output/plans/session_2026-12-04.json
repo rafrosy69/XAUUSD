@@ -987,6 +987,43 @@
    "title": "Acquisto su ritracciamento",
    "pub": "2026-12-04T17:14:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-04T17:39:00+00:00"
+  },
+  {
+   "id": "AD",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3729.5,
+   "zone_hi": 3734.8,
+   "trigger": null,
+   "entry": 3732.2,
+   "stop": 3713.6,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3750.0,
+     "rr": 0.96,
+     "label": "Max sessione Asia +1",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 2.46,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    },
+    {
+     "price": 3795.2,
+     "rr": 3.39,
+     "label": "Pivot R1 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 0.96,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-04T17:39:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
