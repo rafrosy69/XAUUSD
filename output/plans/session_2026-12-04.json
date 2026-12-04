@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-04",
- "official_asof": "2026-12-03T23:39:00+00:00",
+ "official_asof": "2026-12-04T00:04:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.5,
    "title": "Acquisto su ritracciamento",
-   "pub": "2026-12-03T23:39:00+00:00",
+   "pub": "2026-12-04T00:04:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -44,35 +44,35 @@
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
-   "zone_lo": 3729.5,
-   "zone_hi": 3734.8,
-   "trigger": 3734.8,
-   "entry": 3737.5,
-   "stop": 3718.9,
+   "zone_lo": 3775.3,
+   "zone_hi": 3780.6,
+   "trigger": 3780.6,
+   "entry": 3783.3,
+   "stop": 3764.7,
    "risk": 18.6,
    "targets": [
     {
-     "price": 3778.0,
-     "rr": 2.18,
-     "label": "Massimo di ieri (PDH)",
-     "proj": false
-    },
-    {
-     "price": 3795.2,
-     "rr": 3.11,
-     "label": "Pivot R1 +1",
+     "price": 3832.1,
+     "rr": 2.63,
+     "label": "Min H4 del 16/11 +1",
      "proj": false
     },
     {
      "price": 3850.0,
-     "rr": 6.05,
+     "rr": 3.59,
      "label": "Pivot R2 +2",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 5.68,
+     "label": "Soglia psicologica 3900 +2",
      "proj": false
     }
    ],
-   "rr1": 2.18,
+   "rr1": 2.63,
    "title": "Rottura rialzista",
-   "pub": "2026-12-03T23:39:00+00:00",
+   "pub": "2026-12-04T00:04:00+00:00",
    "official": true,
    "withdrawn": null
   }
