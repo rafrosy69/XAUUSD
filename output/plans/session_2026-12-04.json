@@ -512,7 +512,7 @@
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-04T08:55:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-04T10:11:00+00:00"
   },
   {
    "id": "Q",
@@ -544,6 +544,43 @@
    "pub": "2026-12-04T09:21:00+00:00",
    "official": false,
    "withdrawn": "2026-12-04T09:46:00+00:00"
+  },
+  {
+   "id": "R",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": null,
+   "entry": 3683.4,
+   "stop": 3705.5,
+   "risk": 22.1,
+   "targets": [
+    {
+     "price": 3657.3,
+     "rr": 1.18,
+     "label": "Pivot S1 +6",
+     "proj": false
+    },
+    {
+     "price": 3637.6,
+     "rr": 2.07,
+     "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
+     "rr": 3.45,
+     "label": "Soglia psicologica 3600 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.18,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-04T10:11:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
