@@ -654,7 +654,7 @@
    "title": "Acquisto su ritracciamento",
    "pub": "2026-12-04T13:32:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-04T14:15:00+00:00"
   },
   {
    "id": "U",
@@ -727,6 +727,80 @@
    "rr1": 1.13,
    "title": "Rottura rialzista",
    "pub": "2026-12-04T13:57:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-04T14:15:00+00:00"
+  },
+  {
+   "id": "W",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3699.5,
+   "zone_hi": 3704.8,
+   "trigger": null,
+   "entry": 3702.2,
+   "stop": 3683.6,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3730.1,
+     "rr": 1.5,
+     "label": "Chiusura di ieri +1",
+     "proj": false
+    },
+    {
+     "price": 3750.0,
+     "rr": 2.57,
+     "label": "Max sessione Asia +1",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 4.08,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    }
+   ],
+   "rr1": 1.5,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-04T14:15:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "X",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3729.5,
+   "zone_hi": 3734.8,
+   "trigger": 3734.8,
+   "entry": 3737.5,
+   "stop": 3718.9,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 2.18,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    },
+    {
+     "price": 3795.2,
+     "rr": 3.11,
+     "label": "Pivot R1 +1",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 6.05,
+     "label": "Pivot R2 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 2.18,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-04T14:15:00+00:00",
    "official": false,
    "withdrawn": null
   }

@@ -1,79 +1,79 @@
 {
  "tday": "2026-12-04",
- "asof": "2026-12-04T13:57:00+00:00",
- "price": 3712.945,
+ "asof": "2026-12-04T14:15:00+00:00",
+ "price": 3725.24,
  "bias": "Rialzista",
- "score": 0.35,
+ "score": 0.4,
  "close": "2026-12-04T22:00:00+00:00",
- "invalidation": 3661.3,
+ "invalidation": 3683.6,
  "evaluated": false,
  "setups": [
   {
-   "id": "T",
+   "id": "W",
    "type": "fade",
    "dir": 1,
    "role": "con il trend",
-   "zone_lo": 3677.2,
-   "zone_hi": 3689.6,
+   "zone_lo": 3699.5,
+   "zone_hi": 3704.8,
    "trigger": null,
-   "entry": 3683.4,
-   "stop": 3661.3,
-   "risk": 22.1,
+   "entry": 3702.2,
+   "stop": 3683.6,
+   "risk": 18.6,
    "targets": [
     {
-     "price": 3716.4,
-     "rr": 1.49,
-     "label": "Pivot P",
-     "proj": false
-    },
-    {
      "price": 3730.1,
-     "rr": 2.11,
+     "rr": 1.5,
      "label": "Chiusura di ieri +1",
      "proj": false
     },
     {
      "price": 3750.0,
-     "rr": 3.01,
+     "rr": 2.57,
      "label": "Max sessione Asia +1",
-     "proj": false
-    }
-   ],
-   "rr1": 1.49,
-   "title": "Acquisto su ritracciamento"
-  },
-  {
-   "id": "V",
-   "type": "break",
-   "dir": 1,
-   "role": "con il trend · rottura",
-   "zone_lo": 3713.8,
-   "zone_hi": 3719.1,
-   "trigger": 3719.1,
-   "entry": 3721.7,
-   "stop": 3703.1,
-   "risk": 18.6,
-   "targets": [
-    {
-     "price": 3742.7,
-     "rr": 1.13,
-     "label": "SMA20 D1",
      "proj": false
     },
     {
      "price": 3778.0,
-     "rr": 3.02,
+     "rr": 4.08,
+     "label": "Massimo di ieri (PDH)",
+     "proj": false
+    }
+   ],
+   "rr1": 1.5,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "X",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3729.5,
+   "zone_hi": 3734.8,
+   "trigger": 3734.8,
+   "entry": 3737.5,
+   "stop": 3718.9,
+   "risk": 18.6,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 2.18,
      "label": "Massimo di ieri (PDH)",
      "proj": false
     },
     {
      "price": 3795.2,
-     "rr": 3.95,
+     "rr": 3.11,
      "label": "Pivot R1 +1",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 6.05,
+     "label": "Pivot R2 +2",
      "proj": false
     }
    ],
-   "rr1": 1.13,
+   "rr1": 2.18,
    "title": "Rottura rialzista"
   }
  ]
