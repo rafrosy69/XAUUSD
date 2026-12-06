@@ -12,6 +12,7 @@ _Dati aggiornati alle 23:00 del 04/12 (ora di Roma). Prezzi spot, lato bid._
 - **Mercato chiuso**: riapre lunedì 07/12 alle 00:00 (ora di Roma). Livelli e scenari valgono per la prossima seduta; un'apertura in gap può scavalcarli.
 - **Mercato molto esteso al rialzo**: RSI H1 a 72, prezzo 2,9 ATR orari sopra la EMA20 H1 (3729,0). Un ritracciamento tecnico è plausibile: meglio attendere il prezzo sui supporti che inseguirlo sui massimi.
 - **Zone chiave** — resistenze: 3849,5–3852,3 · 3888,8–3900,0 · 3958,7. Supporti: 3750,0 · 3700,0–3704,3 · 3669,6–3685,2.
+- **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
 ## Piano operativo (scenari condizionali)
 - **A · Acquisto su ritracciamento** (LONG, con il trend): zona 3747,2–3752,8 (centro 3750,0); stop **3730,7** (rischio 19,3 $/oz); T1 3778,0 (1,4R) · T2 3793,0 (2,2R) · T3 3849,5 (5,2R) · raggiungibilità storica 49%.
@@ -34,6 +35,17 @@ _Dati aggiornati alle 23:00 del 04/12 (ora di Roma). Prezzi spot, lato bid._
 | 3700,0–3704,3 | Supporto | Soglia psicologica 3700, Max D1 del 30/11, EMA50 H1 | ★★ | −88,6 $ | 22% |
 | 3669,6–3685,2 | Supporto | Pivot S1, Max H4 del 01/12, Max H4 del 02/12 | ★★★ | −107,8 $ | 14% |
 | 3619,5–3630,5 | Supporto | Minimo di ieri (PDL), Apertura mese, Min H1 del 24/11 | ★★★ | −162,5 $ | 6% |
+
+## Agenda di lun 07/12 e della settimana (ora di Roma)
+- _mer 09/12 20:00_ USD · Decisione sui tassi Fed (atteso 4,25%, prec. 4,00%)
+- _mer 09/12 20:00_ USD · FOMC Economic Projections
+- _mer 09/12 20:00_ USD · Comunicato FOMC
+- _mer 09/12 20:30_ USD · Conferenza stampa FOMC
+- _gio 10/12 14:30_ USD · Inflazione core (CPI) m/m (atteso 0,2%, prec. 0,3%)
+- _gio 10/12 14:30_ USD · Core CPI y/y (atteso 2,9%, prec. 2,6%)
+- _gio 10/12 14:30_ USD · Inflazione (CPI) m/m (atteso −0,1%, prec. 0,4%)
+- _gio 10/12 14:30_ USD · Inflazione (CPI) a/a (atteso 3,7%, prec. 3,7%)
+- _ven 11/12 20:00_ USD · Fed: discorso di Waller
 
 ## Scenari della seduta precedente (ven 04/12): esito finale
 - **A · Acquisto su ritracciamento** (LONG, piano ufficiale: zona 3699,5–3704,8 · stop 3683,6 · T1 3730,1) — **STOP**. Ingresso alle 03:50 a 3702,2 (ordine a centro zona); rischio 18,6 $/oz. Stop colpito intorno alle 05:30: −1R.
