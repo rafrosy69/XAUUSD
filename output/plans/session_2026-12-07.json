@@ -112,6 +112,43 @@
    "pub": "2026-12-06T23:28:00+00:00",
    "official": false,
    "withdrawn": null
+  },
+  {
+   "id": "D",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3793.0,
+   "zone_hi": 3800.0,
+   "trigger": null,
+   "entry": 3796.5,
+   "stop": 3776.4,
+   "risk": 20.1,
+   "targets": [
+    {
+     "price": 3832.1,
+     "rr": 1.77,
+     "label": "Min H4 del 16/11",
+     "proj": false
+    },
+    {
+     "price": 3849.5,
+     "rr": 2.64,
+     "label": "Pivot R1 +2",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 4.6,
+     "label": "Soglia psicologica 3900 +3",
+     "proj": false
+    }
+   ],
+   "rr1": 1.77,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-06T23:53:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
