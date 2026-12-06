@@ -75,6 +75,43 @@
    "pub": "2026-12-06T23:03:00+00:00",
    "official": true,
    "withdrawn": null
+  },
+  {
+   "id": "C",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3829.4,
+   "zone_hi": 3834.9,
+   "trigger": 3834.9,
+   "entry": 3837.7,
+   "stop": 3818.3,
+   "risk": 19.3,
+   "targets": [
+    {
+     "price": 3869.1,
+     "rr": 1.62,
+     "label": "Min D1 del 02/11",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 2.65,
+     "label": "Soglia psicologica 3900 +3",
+     "proj": false
+    },
+    {
+     "price": 3950.0,
+     "rr": 5.81,
+     "label": "Cifra tonda 3950 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.62,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-06T23:28:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
