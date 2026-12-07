@@ -163,9 +163,9 @@
    "risk": 19.3,
    "targets": [
     {
-     "price": 3832.1,
-     "rr": 1.52,
-     "label": "Min H4 del 16/11",
+     "price": 3822.9,
+     "rr": 1.04,
+     "label": "Massimo di oggi",
      "proj": false
     },
     {
@@ -181,7 +181,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.52,
+   "rr1": 1.04,
    "title": "Rottura rialzista",
    "pub": "2026-12-07T01:34:00+00:00",
    "official": false,
