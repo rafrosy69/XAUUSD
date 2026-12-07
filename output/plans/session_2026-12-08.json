@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-08",
- "official_asof": "2026-12-07T23:29:00+00:00",
+ "official_asof": "2026-12-07T23:54:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.27,
    "title": "Acquisto su ritracciamento",
-   "pub": "2026-12-07T23:29:00+00:00",
+   "pub": "2026-12-07T23:54:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -72,7 +72,7 @@
    ],
    "rr1": 1.2,
    "title": "Rottura rialzista",
-   "pub": "2026-12-07T23:29:00+00:00",
+   "pub": "2026-12-07T23:54:00+00:00",
    "official": true,
    "withdrawn": null
   }
