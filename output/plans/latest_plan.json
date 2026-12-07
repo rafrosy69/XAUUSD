@@ -1,45 +1,45 @@
 {
  "tday": "2026-12-07",
- "asof": "2026-12-07T11:42:00+00:00",
- "price": 3772.64,
+ "asof": "2026-12-07T12:07:00+00:00",
+ "price": 3760.165,
  "bias": "Rialzista",
- "score": 0.55,
+ "score": 0.3,
  "close": "2026-12-07T22:00:00+00:00",
- "invalidation": 3732.7,
+ "invalidation": 3682.8,
  "evaluated": false,
  "setups": [
   {
-   "id": "F",
+   "id": "A",
    "type": "fade",
    "dir": 1,
    "role": "con il trend",
-   "zone_lo": 3749.2,
-   "zone_hi": 3754.8,
+   "zone_lo": 3699.4,
+   "zone_hi": 3704.9,
    "trigger": null,
-   "entry": 3752.0,
-   "stop": 3732.7,
+   "entry": 3702.2,
+   "stop": 3682.8,
    "risk": 19.3,
    "targets": [
     {
-     "price": 3778.0,
-     "rr": 1.34,
-     "label": "Max H4 del 03/12",
+     "price": 3729.0,
+     "rr": 1.39,
+     "label": "SMA20 D1",
      "proj": false
     },
     {
      "price": 3793.0,
-     "rr": 2.12,
-     "label": "Massimo di ieri (PDH) +3",
+     "rr": 4.7,
+     "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
      "price": 3849.5,
-     "rr": 5.04,
+     "rr": 7.62,
      "label": "Pivot R1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.34,
+   "rr1": 1.39,
    "title": "Acquisto su ritracciamento"
   },
   {
