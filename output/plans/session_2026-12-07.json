@@ -239,7 +239,7 @@
     {
      "price": 3753.0,
      "rr": 2.16,
-     "label": "Min sessione Asia +1",
+     "label": "Min sessione Asia +2",
      "proj": false
     },
     {
@@ -258,6 +258,43 @@
    "rr1": 2.16,
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-07T12:58:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "H",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3749.1,
+   "zone_hi": 3754.6,
+   "trigger": null,
+   "entry": 3751.9,
+   "stop": 3732.5,
+   "risk": 19.3,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 1.35,
+     "label": "Max H4 del 03/12",
+     "proj": false
+    },
+    {
+     "price": 3793.0,
+     "rr": 2.12,
+     "label": "Massimo di ieri (PDH) +4",
+     "proj": false
+    },
+    {
+     "price": 3849.5,
+     "rr": 5.05,
+     "label": "Pivot R1 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.35,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-07T13:47:00+00:00",
    "official": false,
    "withdrawn": null
   }
