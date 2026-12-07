@@ -1,80 +1,80 @@
 {
  "tday": "2026-12-07",
- "asof": "2026-12-07T14:38:00+00:00",
- "price": 3762.78,
- "bias": "Neutrale / laterale",
- "score": 0.25,
+ "asof": "2026-12-07T15:03:00+00:00",
+ "price": 3779.085,
+ "bias": "Rialzista",
+ "score": 0.5,
  "close": "2026-12-07T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3732.5,
  "evaluated": false,
  "setups": [
   {
-   "id": "G",
-   "type": "fade",
-   "dir": -1,
-   "role": "range",
-   "zone_lo": 3793.0,
-   "zone_hi": 3800.0,
-   "trigger": null,
-   "entry": 3796.5,
-   "stop": 3816.6,
-   "risk": 20.1,
-   "targets": [
-    {
-     "price": 3753.0,
-     "rr": 2.16,
-     "label": "Min sessione Asia +2",
-     "proj": false
-    },
-    {
-     "price": 3704.3,
-     "rr": 4.59,
-     "label": "Soglia psicologica 3700 +1",
-     "proj": false
-    },
-    {
-     "price": 3689.6,
-     "rr": 5.32,
-     "label": "Max H4 del 23/11 +1",
-     "proj": false
-    }
-   ],
-   "rr1": 2.16,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "A",
+   "id": "J",
    "type": "fade",
    "dir": 1,
-   "role": "range",
-   "zone_lo": 3699.4,
-   "zone_hi": 3704.9,
+   "role": "con il trend",
+   "zone_lo": 3749.1,
+   "zone_hi": 3754.6,
    "trigger": null,
-   "entry": 3702.2,
-   "stop": 3682.8,
+   "entry": 3751.9,
+   "stop": 3732.5,
    "risk": 19.3,
    "targets": [
     {
-     "price": 3729.0,
-     "rr": 1.39,
-     "label": "SMA20 D1",
+     "price": 3778.0,
+     "rr": 1.35,
+     "label": "Max H4 del 03/12",
      "proj": false
     },
     {
      "price": 3793.0,
-     "rr": 4.7,
+     "rr": 2.12,
      "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
      "price": 3849.5,
-     "rr": 7.62,
+     "rr": 5.05,
      "label": "Pivot R1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.39,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.35,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "K",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3793.0,
+   "zone_hi": 3800.0,
+   "trigger": 3800.0,
+   "entry": 3802.8,
+   "stop": 3783.4,
+   "risk": 19.3,
+   "targets": [
+    {
+     "price": 3822.9,
+     "rr": 1.04,
+     "label": "Max sessione Asia",
+     "proj": false
+    },
+    {
+     "price": 3849.5,
+     "rr": 2.42,
+     "label": "Pivot R1 +2",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 4.45,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.04,
+   "title": "Rottura rialzista"
   }
  ]
 }
