@@ -1,0 +1,80 @@
+{
+ "tday": "2026-12-08",
+ "official_asof": "2026-12-07T22:00:00+00:00",
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3744.1,
+   "zone_hi": 3753.0,
+   "trigger": null,
+   "entry": 3748.6,
+   "stop": 3727.9,
+   "risk": 20.6,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 1.42,
+     "label": "Chiusura di ieri +4",
+     "proj": false
+    },
+    {
+     "price": 3796.5,
+     "rr": 2.32,
+     "label": "Max sett. scorsa (PWH) +3",
+     "proj": false
+    },
+    {
+     "price": 3819.8,
+     "rr": 3.45,
+     "label": "Massimo di ieri (PDH) +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.42,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-07T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3819.2,
+   "zone_hi": 3824.6,
+   "trigger": 3824.6,
+   "entry": 3827.3,
+   "stop": 3808.4,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3850.0,
+     "rr": 1.2,
+     "label": "Pivot R2 +2",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 3.26,
+     "label": "Soglia psicologica 3900 +3",
+     "proj": false
+    },
+    {
+     "price": 3950.0,
+     "rr": 6.49,
+     "label": "Cifra tonda 3950 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.2,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-07T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  }
+ ]
+}
