@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-08",
- "official_asof": "2026-12-07T22:00:00+00:00",
+ "official_asof": "2026-12-07T23:03:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -15,15 +15,15 @@
    "risk": 20.6,
    "targets": [
     {
-     "price": 3778.0,
-     "rr": 1.42,
-     "label": "Chiusura di ieri +4",
+     "price": 3774.7,
+     "rr": 1.27,
+     "label": "Chiusura di ieri +6",
      "proj": false
     },
     {
-     "price": 3796.5,
-     "rr": 2.32,
-     "label": "Max sett. scorsa (PWH) +3",
+     "price": 3793.0,
+     "rr": 2.15,
+     "label": "Max sett. scorsa (PWH) +4",
      "proj": false
     },
     {
@@ -33,9 +33,9 @@
      "proj": false
     }
    ],
-   "rr1": 1.42,
+   "rr1": 1.27,
    "title": "Acquisto su ritracciamento",
-   "pub": "2026-12-07T22:00:00+00:00",
+   "pub": "2026-12-07T23:03:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -60,19 +60,19 @@
     {
      "price": 3888.8,
      "rr": 3.26,
-     "label": "Soglia psicologica 3900 +3",
+     "label": "Soglia psicologica 3900 +4",
      "proj": false
     },
     {
-     "price": 3950.0,
-     "rr": 6.49,
-     "label": "Cifra tonda 3950 +1",
+     "price": 3941.5,
+     "rr": 6.04,
+     "label": "Min D1 del 30/06 +1",
      "proj": false
     }
    ],
    "rr1": 1.2,
    "title": "Rottura rialzista",
-   "pub": "2026-12-07T22:00:00+00:00",
+   "pub": "2026-12-07T23:03:00+00:00",
    "official": true,
    "withdrawn": null
   }
