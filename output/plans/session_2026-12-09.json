@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-09",
- "official_asof": "2026-12-08T22:00:00+00:00",
+ "official_asof": "2026-12-08T23:08:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -17,13 +17,13 @@
     {
      "price": 3756.9,
      "rr": 0.95,
-     "label": "Minimo di ieri (PDL) +5",
+     "label": "Minimo di ieri (PDL) +7",
      "proj": false
     },
     {
      "price": 3704.3,
      "rr": 3.76,
-     "label": "Soglia psicologica 3700 +2",
+     "label": "Soglia psicologica 3700 +3",
      "proj": false
     },
     {
@@ -35,7 +35,7 @@
    ],
    "rr1": 0.95,
    "title": "Vendita su resistenza (range)",
-   "pub": "2026-12-08T22:00:00+00:00",
+   "pub": "2026-12-08T23:08:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -54,7 +54,7 @@
     {
      "price": 3741.9,
      "rr": 2.11,
-     "label": "Minimo di ieri (PDL) +5",
+     "label": "Minimo di ieri (PDL) +7",
      "proj": false
     },
     {
@@ -72,7 +72,7 @@
    ],
    "rr1": 2.11,
    "title": "Acquisto su supporto (range)",
-   "pub": "2026-12-08T22:00:00+00:00",
+   "pub": "2026-12-08T23:08:00+00:00",
    "official": true,
    "withdrawn": null
   }
