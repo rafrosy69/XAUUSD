@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-08",
- "asof": "2026-12-08T00:44:00+00:00",
- "price": 3769.355,
+ "asof": "2026-12-08T01:09:00+00:00",
+ "price": 3772.39,
  "bias": "Rialzista",
- "score": 0.3,
+ "score": 0.4,
  "close": "2026-12-08T22:00:00+00:00",
  "invalidation": 3727.9,
  "evaluated": false,
