@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-08",
- "asof": "2026-12-08T00:19:00+00:00",
- "price": 3783.075,
+ "asof": "2026-12-08T00:44:00+00:00",
+ "price": 3769.355,
  "bias": "Rialzista",
- "score": 0.55,
+ "score": 0.3,
  "close": "2026-12-08T22:00:00+00:00",
  "invalidation": 3727.9,
  "evaluated": false,
@@ -23,7 +23,7 @@
     {
      "price": 3774.7,
      "rr": 1.27,
-     "label": "Chiusura di ieri +5",
+     "label": "Chiusura di ieri +4",
      "proj": false
     },
     {
@@ -63,7 +63,7 @@
     {
      "price": 3888.8,
      "rr": 3.26,
-     "label": "Soglia psicologica 3900 +4",
+     "label": "Soglia psicologica 3900 +3",
      "proj": false
     },
     {
