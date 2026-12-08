@@ -111,6 +111,80 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-08T12:41:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-08T13:31:00+00:00"
+  },
+  {
+   "id": "D",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3774.7,
+   "zone_hi": 3788.9,
+   "trigger": null,
+   "entry": 3781.8,
+   "stop": 3805.1,
+   "risk": 23.3,
+   "targets": [
+    {
+     "price": 3753.0,
+     "rr": 1.24,
+     "label": "Minimo di ieri (PDL) +3",
+     "proj": false
+    },
+    {
+     "price": 3707.9,
+     "rr": 3.18,
+     "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 3.96,
+     "label": "Max H4 del 01/12 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.24,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-08T13:31:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "E",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3700.0,
+   "zone_hi": 3707.9,
+   "trigger": null,
+   "entry": 3703.9,
+   "stop": 3683.8,
+   "risk": 20.1,
+   "targets": [
+    {
+     "price": 3744.1,
+     "rr": 2.0,
+     "label": "Minimo di ieri (PDL) +3",
+     "proj": false
+    },
+    {
+     "price": 3774.7,
+     "rr": 3.52,
+     "label": "Chiusura di ieri +5",
+     "proj": false
+    },
+    {
+     "price": 3793.0,
+     "rr": 4.42,
+     "label": "Max sett. scorsa (PWH) +5",
+     "proj": false
+    }
+   ],
+   "rr1": 2.0,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-08T13:31:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
