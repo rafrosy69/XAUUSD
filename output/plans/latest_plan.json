@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-08",
- "asof": "2026-12-08T19:46:00+00:00",
- "price": 3768.875,
+ "asof": "2026-12-08T20:12:00+00:00",
+ "price": 3764.445,
  "bias": "Neutrale / laterale",
  "score": 0.2,
  "close": "2026-12-08T22:00:00+00:00",
@@ -9,37 +9,37 @@
  "evaluated": false,
  "setups": [
   {
-   "id": "H",
+   "id": "K",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3819.2,
-   "zone_hi": 3824.6,
+   "zone_lo": 3774.7,
+   "zone_hi": 3788.9,
    "trigger": null,
-   "entry": 3821.9,
-   "stop": 3840.8,
-   "risk": 18.9,
+   "entry": 3781.8,
+   "stop": 3805.1,
+   "risk": 23.3,
    "targets": [
     {
-     "price": 3801.2,
-     "rr": 1.1,
-     "label": "Max sett. scorsa (PWH) +6",
-     "proj": false
-    },
-    {
      "price": 3756.9,
-     "rr": 3.44,
+     "rr": 1.07,
      "label": "Minimo di ieri (PDL) +4",
      "proj": false
     },
     {
      "price": 3707.9,
-     "rr": 6.03,
+     "rr": 3.18,
      "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 3.96,
+     "label": "Max H4 del 01/12 +4",
      "proj": false
     }
    ],
-   "rr1": 1.1,
+   "rr1": 1.07,
    "title": "Vendita su resistenza (range)"
   },
   {
