@@ -75,6 +75,43 @@
    "pub": "2026-12-08T07:38:00+00:00",
    "official": true,
    "withdrawn": null
+  },
+  {
+   "id": "C",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3819.2,
+   "zone_hi": 3824.6,
+   "trigger": null,
+   "entry": 3821.9,
+   "stop": 3840.8,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3800.0,
+     "rr": 1.16,
+     "label": "Max sett. scorsa (PWH) +5",
+     "proj": false
+    },
+    {
+     "price": 3753.0,
+     "rr": 3.64,
+     "label": "Minimo di ieri (PDL) +3",
+     "proj": false
+    },
+    {
+     "price": 3707.9,
+     "rr": 6.03,
+     "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.16,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-08T12:41:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
