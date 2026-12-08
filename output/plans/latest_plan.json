@@ -1,79 +1,79 @@
 {
  "tday": "2026-12-08",
- "asof": "2026-12-08T13:31:00+00:00",
- "price": 3758.825,
+ "asof": "2026-12-08T13:56:00+00:00",
+ "price": 3770.045,
  "bias": "Neutrale / laterale",
- "score": 0.05,
+ "score": 0.1,
  "close": "2026-12-08T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "D",
+   "id": "F",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3774.7,
-   "zone_hi": 3788.9,
+   "zone_lo": 3819.2,
+   "zone_hi": 3824.6,
    "trigger": null,
-   "entry": 3781.8,
-   "stop": 3805.1,
-   "risk": 23.3,
+   "entry": 3821.9,
+   "stop": 3840.8,
+   "risk": 18.9,
    "targets": [
     {
+     "price": 3800.0,
+     "rr": 1.16,
+     "label": "Max sett. scorsa (PWH) +5",
+     "proj": false
+    },
+    {
      "price": 3753.0,
-     "rr": 1.24,
+     "rr": 3.64,
      "label": "Minimo di ieri (PDL) +3",
      "proj": false
     },
     {
      "price": 3707.9,
-     "rr": 3.18,
+     "rr": 6.03,
      "label": "Soglia psicologica 3700 +4",
-     "proj": false
-    },
-    {
-     "price": 3689.6,
-     "rr": 3.96,
-     "label": "Max H4 del 01/12 +4",
      "proj": false
     }
    ],
-   "rr1": 1.24,
+   "rr1": 1.16,
    "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "E",
+   "id": "A",
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3700.0,
-   "zone_hi": 3707.9,
+   "zone_lo": 3744.1,
+   "zone_hi": 3753.0,
    "trigger": null,
-   "entry": 3703.9,
-   "stop": 3683.8,
-   "risk": 20.1,
+   "entry": 3748.6,
+   "stop": 3727.9,
+   "risk": 20.6,
    "targets": [
     {
-     "price": 3744.1,
-     "rr": 2.0,
-     "label": "Minimo di ieri (PDL) +3",
-     "proj": false
-    },
-    {
      "price": 3774.7,
-     "rr": 3.52,
+     "rr": 1.27,
      "label": "Chiusura di ieri +5",
      "proj": false
     },
     {
      "price": 3793.0,
-     "rr": 4.42,
+     "rr": 2.15,
      "label": "Max sett. scorsa (PWH) +5",
+     "proj": false
+    },
+    {
+     "price": 3819.8,
+     "rr": 3.45,
+     "label": "Massimo di ieri (PDH) +1",
      "proj": false
     }
    ],
-   "rr1": 2.0,
+   "rr1": 1.27,
    "title": "Acquisto su supporto (range)"
   }
  ]
