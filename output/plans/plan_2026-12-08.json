@@ -6,7 +6,7 @@
  "score": 0.45,
  "close": "2026-12-08T22:00:00+00:00",
  "invalidation": 3727.9,
- "evaluated": false,
+ "evaluated": true,
  "setups": [
   {
    "id": "A",
@@ -75,6 +75,24 @@
    ],
    "rr1": 1.2,
    "title": "Rottura rialzista"
+  }
+ ],
+ "results": [
+  {
+   "id": "A",
+   "title": "Acquisto su ritracciamento",
+   "status": "non attivato",
+   "R": 0.0,
+   "entry_px": null,
+   "exit_px": null
+  },
+  {
+   "id": "B",
+   "title": "Rottura rialzista",
+   "status": "non attivato",
+   "R": 0.0,
+   "entry_px": null,
+   "exit_px": null
   }
  ]
 }
