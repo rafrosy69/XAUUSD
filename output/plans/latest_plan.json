@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-08",
- "asof": "2026-12-08T18:58:00+00:00",
- "price": 3769.035,
+ "asof": "2026-12-08T19:23:00+00:00",
+ "price": 3769.575,
  "bias": "Neutrale / laterale",
- "score": 0.15,
+ "score": 0.2,
  "close": "2026-12-08T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -21,8 +21,8 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3800.0,
-     "rr": 1.16,
+     "price": 3801.2,
+     "rr": 1.1,
      "label": "Max sett. scorsa (PWH) +6",
      "proj": false
     },
@@ -39,7 +39,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.16,
+   "rr1": 1.1,
    "title": "Vendita su resistenza (range)"
   },
   {
