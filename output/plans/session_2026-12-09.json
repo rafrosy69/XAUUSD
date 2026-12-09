@@ -259,7 +259,7 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-09T06:00:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-09T15:13:00+00:00"
   },
   {
    "id": "H",
@@ -334,6 +334,80 @@
    "pub": "2026-12-09T08:06:00+00:00",
    "official": false,
    "withdrawn": "2026-12-09T08:56:00+00:00"
+  },
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3788.3,
+   "zone_hi": 3801.2,
+   "trigger": null,
+   "entry": 3794.7,
+   "stop": 3772.8,
+   "risk": 22.0,
+   "targets": [
+    {
+     "price": 3817.9,
+     "rr": 1.05,
+     "label": "Max settimana in corso +2",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 2.51,
+     "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 4.28,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.05,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-09T15:13:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "L",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3818.5,
+   "zone_hi": 3823.7,
+   "trigger": 3823.7,
+   "entry": 3826.2,
+   "stop": 3808.1,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3850.0,
+     "rr": 1.31,
+     "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 3.45,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    },
+    {
+     "price": 3970.1,
+     "rr": 7.93,
+     "label": "Min D1 del 23/10 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.31,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-09T15:13:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
