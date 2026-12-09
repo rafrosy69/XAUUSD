@@ -444,7 +444,7 @@
    "title": "Acquisto su ritracciamento",
    "pub": "2026-12-09T15:39:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-09T19:17:00+00:00"
   },
   {
    "id": "N",
@@ -554,6 +554,80 @@
    "rr1": 1.56,
    "title": "Rottura rialzista",
    "pub": "2026-12-09T18:35:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-09T19:17:00+00:00"
+  },
+  {
+   "id": "R",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3736.4,
+   "zone_hi": 3750.0,
+   "trigger": null,
+   "entry": 3743.2,
+   "stop": 3765.5,
+   "risk": 22.4,
+   "targets": [
+    {
+     "price": 3704.3,
+     "rr": 1.74,
+     "label": "Soglia psicologica 3700 +3",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 2.4,
+     "label": "Max H4 del 01/12 +3",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 5.04,
+     "label": "Apertura mese +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.74,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-09T19:17:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "S",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3695.6,
+   "zone_hi": 3704.3,
+   "trigger": 3695.6,
+   "entry": 3693.0,
+   "stop": 3711.1,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3650.0,
+     "rr": 2.37,
+     "label": "Cifra tonda 3650 +1",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 3.45,
+     "label": "Apertura mese +2",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
+     "rr": 4.74,
+     "label": "Soglia psicologica 3600 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 2.37,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-09T19:17:00+00:00",
    "official": false,
    "withdrawn": null
   }
