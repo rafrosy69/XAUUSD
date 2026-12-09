@@ -407,6 +407,43 @@
    "title": "Rottura rialzista",
    "pub": "2026-12-09T15:13:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-09T15:39:00+00:00"
+  },
+  {
+   "id": "M",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3695.6,
+   "zone_hi": 3704.3,
+   "trigger": null,
+   "entry": 3700.0,
+   "stop": 3680.0,
+   "risk": 19.9,
+   "targets": [
+    {
+     "price": 3736.4,
+     "rr": 1.83,
+     "label": "Pivot S1 +4",
+     "proj": false
+    },
+    {
+     "price": 3753.0,
+     "rr": 2.66,
+     "label": "Minimo di ieri (PDL) +4",
+     "proj": false
+    },
+    {
+     "price": 3771.6,
+     "rr": 3.59,
+     "label": "Pivot P +3",
+     "proj": false
+    }
+   ],
+   "rr1": 1.83,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-09T15:39:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
