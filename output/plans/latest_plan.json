@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-09",
- "asof": "2026-12-09T02:30:00+00:00",
- "price": 3747.238,
+ "asof": "2026-12-09T02:55:00+00:00",
+ "price": 3749.735,
  "bias": "Neutrale / laterale",
  "score": -0.125,
  "close": "2026-12-09T22:00:00+00:00",
@@ -23,7 +23,7 @@
     {
      "price": 3756.9,
      "rr": 0.95,
-     "label": "Minimo di ieri (PDL) +7",
+     "label": "Minimo di ieri (PDL) +6",
      "proj": false
     },
     {
@@ -57,7 +57,7 @@
     {
      "price": 3741.9,
      "rr": 2.11,
-     "label": "Minimo di ieri (PDL) +7",
+     "label": "Minimo di ieri (PDL) +6",
      "proj": false
     },
     {
