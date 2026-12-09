@@ -1,80 +1,80 @@
 {
  "tday": "2026-12-09",
- "asof": "2026-12-09T19:17:00+00:00",
- "price": 3718.135,
- "bias": "Ribassista",
- "score": -0.575,
+ "asof": "2026-12-09T19:42:00+00:00",
+ "price": 3756.81,
+ "bias": "Neutrale / laterale",
+ "score": -0.075,
  "close": "2026-12-09T22:00:00+00:00",
- "invalidation": 3765.5,
+ "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "R",
+   "id": "T",
    "type": "fade",
    "dir": -1,
-   "role": "con il trend",
-   "zone_lo": 3736.4,
-   "zone_hi": 3750.0,
+   "role": "range",
+   "zone_lo": 3818.5,
+   "zone_hi": 3823.7,
    "trigger": null,
-   "entry": 3743.2,
-   "stop": 3765.5,
-   "risk": 22.4,
-   "targets": [
-    {
-     "price": 3704.3,
-     "rr": 1.74,
-     "label": "Soglia psicologica 3700 +3",
-     "proj": false
-    },
-    {
-     "price": 3689.6,
-     "rr": 2.4,
-     "label": "Max H4 del 01/12 +3",
-     "proj": false
-    },
-    {
-     "price": 3630.5,
-     "rr": 5.04,
-     "label": "Apertura mese +2",
-     "proj": false
-    }
-   ],
-   "rr1": 1.74,
-   "title": "Vendita su rimbalzo"
-  },
-  {
-   "id": "S",
-   "type": "break",
-   "dir": -1,
-   "role": "con il trend · rottura",
-   "zone_lo": 3695.6,
-   "zone_hi": 3704.3,
-   "trigger": 3695.6,
-   "entry": 3693.0,
-   "stop": 3711.1,
+   "entry": 3821.1,
+   "stop": 3839.2,
    "risk": 18.1,
    "targets": [
     {
-     "price": 3650.0,
-     "rr": 2.37,
-     "label": "Cifra tonda 3650 +1",
+     "price": 3801.2,
+     "rr": 1.1,
+     "label": "Massimo di ieri (PDH) +8",
      "proj": false
     },
     {
-     "price": 3630.5,
-     "rr": 3.45,
-     "label": "Apertura mese +2",
+     "price": 3784.3,
+     "rr": 2.03,
+     "label": "Pivot P +4",
      "proj": false
     },
     {
-     "price": 3607.0,
-     "rr": 4.74,
-     "label": "Soglia psicologica 3600 +1",
+     "price": 3758.7,
+     "rr": 3.44,
+     "label": "Minimo di ieri (PDL) +4",
      "proj": false
     }
    ],
-   "rr1": 2.37,
-   "title": "Rottura ribassista"
+   "rr1": 1.1,
+   "title": "Vendita su resistenza (range)"
+  },
+  {
+   "id": "U",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3695.6,
+   "zone_hi": 3704.3,
+   "trigger": null,
+   "entry": 3700.0,
+   "stop": 3680.0,
+   "risk": 19.9,
+   "targets": [
+    {
+     "price": 3736.4,
+     "rr": 1.83,
+     "label": "Pivot S1 +4",
+     "proj": false
+    },
+    {
+     "price": 3753.0,
+     "rr": 2.66,
+     "label": "Minimo di ieri (PDL) +4",
+     "proj": false
+    },
+    {
+     "price": 3771.6,
+     "rr": 3.59,
+     "label": "Pivot P +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.83,
+   "title": "Acquisto su supporto (range)"
   }
  ]
 }
