@@ -148,6 +148,43 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-09T01:14:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-09T03:20:00+00:00"
+  },
+  {
+   "id": "E",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3741.9,
+   "zone_hi": 3756.9,
+   "trigger": null,
+   "entry": 3749.4,
+   "stop": 3726.4,
+   "risk": 23.0,
+   "targets": [
+    {
+     "price": 3771.6,
+     "rr": 0.96,
+     "label": "Pivot P +2",
+     "proj": false
+    },
+    {
+     "price": 3788.3,
+     "rr": 1.69,
+     "label": "Massimo di ieri (PDH) +8",
+     "proj": false
+    },
+    {
+     "price": 3817.9,
+     "rr": 2.97,
+     "label": "Max settimana in corso +1",
+     "proj": false
+    }
+   ],
+   "rr1": 0.96,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-09T03:20:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
