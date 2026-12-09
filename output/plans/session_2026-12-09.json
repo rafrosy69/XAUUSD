@@ -228,7 +228,7 @@
    "id": "G",
    "type": "fade",
    "dir": 1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3695.6,
    "zone_hi": 3704.3,
    "trigger": null,
@@ -333,7 +333,7 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-09T08:06:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-09T08:56:00+00:00"
   }
  ]
 }
