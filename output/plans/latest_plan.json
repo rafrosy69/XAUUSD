@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-10",
- "asof": "2026-12-09T23:04:00+00:00",
- "price": 3822.058,
+ "asof": "2026-12-09T23:29:00+00:00",
+ "price": 3828.55,
  "bias": "Rialzista forte",
  "score": 0.65,
  "close": "2026-12-10T22:00:00+00:00",
@@ -47,33 +47,33 @@
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
-   "zone_lo": 3816.7,
-   "zone_hi": 3822.9,
-   "trigger": 3822.9,
-   "entry": 3825.6,
-   "stop": 3807.1,
+   "zone_lo": 3850.1,
+   "zone_hi": 3855.4,
+   "trigger": 3855.4,
+   "entry": 3858.0,
+   "stop": 3839.5,
    "risk": 18.5,
    "targets": [
     {
-     "price": 3850.0,
-     "rr": 1.32,
-     "label": "Massimo di ieri (PDH) +2",
-     "proj": false
-    },
-    {
      "price": 3884.6,
-     "rr": 3.19,
+     "rr": 1.44,
      "label": "Pivot R1 +3",
      "proj": false
     },
     {
-     "price": 3923.0,
-     "rr": 5.25,
-     "label": "Max H4 del 13/11 +1",
+     "price": 3937.6,
+     "rr": 4.29,
+     "label": "Pivot R2 +1",
+     "proj": false
+    },
+    {
+     "price": 3970.1,
+     "rr": 6.04,
+     "label": "Min D1 del 23/10 +1",
      "proj": false
     }
    ],
-   "rr1": 1.32,
+   "rr1": 1.44,
    "title": "Rottura rialzista"
   }
  ]
