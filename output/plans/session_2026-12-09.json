@@ -666,13 +666,13 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-09T19:42:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-09T20:07:00+00:00"
   },
   {
    "id": "U",
    "type": "fade",
    "dir": 1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3695.6,
    "zone_hi": 3704.3,
    "trigger": null,
@@ -681,9 +681,9 @@
    "risk": 19.9,
    "targets": [
     {
-     "price": 3736.4,
-     "rr": 1.83,
-     "label": "Pivot S1 +4",
+     "price": 3725.2,
+     "rr": 1.27,
+     "label": "Pivot S2 +2",
      "proj": false
     },
     {
@@ -699,9 +699,40 @@
      "proj": false
     }
    ],
-   "rr1": 1.83,
+   "rr1": 1.27,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-09T19:42:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "V",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3816.7,
+   "zone_hi": 3822.9,
+   "trigger": 3822.9,
+   "entry": 3825.5,
+   "stop": 3807.4,
+   "risk": 18.1,
+   "targets": [
+    {
+     "price": 3850.0,
+     "rr": 1.35,
+     "label": "Cifra tonda 3850 +1",
+     "proj": false
+    },
+    {
+     "price": 3888.8,
+     "rr": 3.49,
+     "label": "Soglia psicologica 3900 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.35,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-09T20:07:00+00:00",
    "official": false,
    "withdrawn": null
   }
