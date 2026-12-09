@@ -1,0 +1,80 @@
+{
+ "tday": "2026-12-10",
+ "official_asof": "2026-12-09T22:00:00+00:00",
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3795.3,
+   "zone_hi": 3801.2,
+   "trigger": null,
+   "entry": 3798.2,
+   "stop": 3779.4,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3816.7,
+     "rr": 0.98,
+     "label": "Max H4 del 07/12 +1",
+     "proj": false
+    },
+    {
+     "price": 3831.7,
+     "rr": 1.78,
+     "label": "Chiusura di ieri +1",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 2.75,
+     "label": "Massimo di ieri (PDH) +2",
+     "proj": false
+    }
+   ],
+   "rr1": 0.98,
+   "title": "Acquisto su ritracciamento",
+   "pub": "2026-12-09T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3850.1,
+   "zone_hi": 3855.4,
+   "trigger": 3855.4,
+   "entry": 3858.0,
+   "stop": 3839.5,
+   "risk": 18.5,
+   "targets": [
+    {
+     "price": 3884.6,
+     "rr": 1.44,
+     "label": "Pivot R1 +3",
+     "proj": false
+    },
+    {
+     "price": 3937.6,
+     "rr": 4.29,
+     "label": "Pivot R2 +1",
+     "proj": false
+    },
+    {
+     "price": 3970.1,
+     "rr": 6.04,
+     "label": "Min D1 del 23/10 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.44,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-09T22:00:00+00:00",
+   "official": true,
+   "withdrawn": null
+  }
+ ]
+}

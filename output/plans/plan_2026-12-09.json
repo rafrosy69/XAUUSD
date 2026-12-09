@@ -6,7 +6,7 @@
  "score": 0.5,
  "close": "2026-12-09T22:00:00+00:00",
  "invalidation": 3726.4,
- "evaluated": false,
+ "evaluated": true,
  "setups": [
   {
    "id": "A",
@@ -75,6 +75,24 @@
    ],
    "rr1": 1.56,
    "title": "Rottura rialzista"
+  }
+ ],
+ "results": [
+  {
+   "id": "A",
+   "title": "Acquisto su ritracciamento",
+   "status": "target 1",
+   "R": 0.97,
+   "entry_px": 3749.4,
+   "exit_px": 3771.6
+  },
+  {
+   "id": "B",
+   "title": "Rottura rialzista",
+   "status": "stop",
+   "R": -1.0,
+   "entry_px": 3808.445,
+   "exit_px": 3785.6
   }
  ]
 }
