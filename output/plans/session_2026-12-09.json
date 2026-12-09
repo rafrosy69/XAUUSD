@@ -245,13 +245,13 @@
     {
      "price": 3753.0,
      "rr": 2.66,
-     "label": "Minimo di ieri (PDL) +5",
+     "label": "Minimo di ieri (PDL) +4",
      "proj": false
     },
     {
      "price": 3771.6,
      "rr": 3.59,
-     "label": "Pivot P +2",
+     "label": "Pivot P +3",
      "proj": false
     }
    ],
