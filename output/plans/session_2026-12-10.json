@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-10",
- "official_asof": "2026-12-09T23:29:00+00:00",
+ "official_asof": "2026-12-09T23:55:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 0.98,
    "title": "Acquisto su ritracciamento",
-   "pub": "2026-12-09T23:29:00+00:00",
+   "pub": "2026-12-09T23:55:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -58,21 +58,21 @@
      "proj": false
     },
     {
-     "price": 3937.6,
-     "rr": 4.29,
-     "label": "Pivot R2 +1",
+     "price": 3923.0,
+     "rr": 3.5,
+     "label": "Max H4 del 13/11 +2",
      "proj": false
     },
     {
-     "price": 3970.1,
-     "rr": 6.04,
-     "label": "Min D1 del 23/10 +1",
+     "price": 3937.6,
+     "rr": 4.29,
+     "label": "Pivot R2 +1",
      "proj": false
     }
    ],
    "rr1": 1.44,
    "title": "Rottura rialzista",
-   "pub": "2026-12-09T23:29:00+00:00",
+   "pub": "2026-12-09T23:55:00+00:00",
    "official": true,
    "withdrawn": null
   }
