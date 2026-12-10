@@ -376,7 +376,7 @@
    "id": "L",
    "type": "fade",
    "dir": -1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3778.0,
    "zone_hi": 3793.0,
    "trigger": null,
@@ -406,6 +406,43 @@
    "rr1": 1.22,
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-10T14:58:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "M",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3747.3,
+   "zone_hi": 3756.9,
+   "trigger": 3747.3,
+   "entry": 3744.6,
+   "stop": 3763.2,
+   "risk": 18.5,
+   "targets": [
+    {
+     "price": 3717.7,
+     "rr": 1.45,
+     "label": "Minimo di ieri (PDL)",
+     "proj": false
+    },
+    {
+     "price": 3704.3,
+     "rr": 2.17,
+     "label": "Soglia psicologica 3700 +2",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 2.97,
+     "label": "Max H4 del 01/12 +3",
+     "proj": false
+    }
+   ],
+   "rr1": 1.45,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-10T15:23:00+00:00",
    "official": false,
    "withdrawn": null
   }
