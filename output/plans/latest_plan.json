@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-10",
- "asof": "2026-12-10T07:52:00+00:00",
- "price": 3771.115,
+ "asof": "2026-12-10T08:14:00+00:00",
+ "price": 3759.81,
  "bias": "Neutrale / laterale",
- "score": -0.025,
+ "score": -0.225,
  "close": "2026-12-10T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -43,37 +43,37 @@
    "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "B",
+   "id": "C",
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3747.3,
-   "zone_hi": 3756.9,
+   "zone_lo": 3715.0,
+   "zone_hi": 3720.3,
    "trigger": null,
-   "entry": 3752.1,
-   "stop": 3731.4,
-   "risk": 20.7,
+   "entry": 3717.7,
+   "stop": 3699.2,
+   "risk": 18.5,
    "targets": [
     {
+     "price": 3736.4,
+     "rr": 1.01,
+     "label": "Min H4 del 09/12",
+     "proj": false
+    },
+    {
      "price": 3778.0,
-     "rr": 1.25,
+     "rr": 3.25,
      "label": "Chiusura sett. scorsa +5",
      "proj": false
     },
     {
      "price": 3795.3,
-     "rr": 2.09,
+     "rr": 4.18,
      "label": "Pivot P +5",
-     "proj": false
-    },
-    {
-     "price": 3831.7,
-     "rr": 3.85,
-     "label": "Chiusura di ieri +2",
      "proj": false
     }
    ],
-   "rr1": 1.25,
+   "rr1": 1.01,
    "title": "Acquisto su supporto (range)"
   }
  ]
