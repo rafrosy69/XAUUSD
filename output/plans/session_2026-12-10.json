@@ -185,6 +185,43 @@
    "title": "Rottura rialzista",
    "pub": "2026-12-10T11:12:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-10T12:52:00+00:00"
+  },
+  {
+   "id": "F",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3795.3,
+   "zone_hi": 3801.2,
+   "trigger": null,
+   "entry": 3798.2,
+   "stop": 3817.1,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3756.9,
+     "rr": 2.19,
+     "label": "Pivot S1 +6",
+     "proj": false
+    },
+    {
+     "price": 3717.7,
+     "rr": 4.27,
+     "label": "Minimo di ieri (PDL)",
+     "proj": false
+    },
+    {
+     "price": 3704.3,
+     "rr": 4.98,
+     "label": "Soglia psicologica 3700 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 2.19,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-10T12:52:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
