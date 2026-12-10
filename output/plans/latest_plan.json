@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-10",
- "asof": "2026-12-10T01:35:00+00:00",
- "price": 3783.145,
+ "asof": "2026-12-10T02:00:00+00:00",
+ "price": 3760.95,
  "bias": "Neutrale / laterale",
- "score": 0.25,
+ "score": -0.125,
  "close": "2026-12-10T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -13,33 +13,33 @@
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3795.3,
-   "zone_hi": 3801.2,
+   "zone_lo": 3778.0,
+   "zone_hi": 3793.0,
    "trigger": null,
-   "entry": 3798.2,
-   "stop": 3817.1,
-   "risk": 18.9,
+   "entry": 3785.5,
+   "stop": 3808.9,
+   "risk": 23.4,
    "targets": [
     {
      "price": 3756.9,
-     "rr": 2.19,
-     "label": "Pivot S1 +5",
+     "rr": 1.22,
+     "label": "Pivot S1 +6",
      "proj": false
     },
     {
      "price": 3717.7,
-     "rr": 4.27,
+     "rr": 2.9,
      "label": "Minimo di ieri (PDL)",
      "proj": false
     },
     {
      "price": 3704.3,
-     "rr": 4.98,
+     "rr": 3.47,
      "label": "Soglia psicologica 3700 +2",
      "proj": false
     }
    ],
-   "rr1": 2.19,
+   "rr1": 1.22,
    "title": "Vendita su resistenza (range)"
   },
   {
@@ -47,33 +47,33 @@
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3747.3,
-   "zone_hi": 3756.9,
+   "zone_lo": 3715.0,
+   "zone_hi": 3720.3,
    "trigger": null,
-   "entry": 3752.1,
-   "stop": 3731.4,
-   "risk": 20.7,
+   "entry": 3717.7,
+   "stop": 3699.2,
+   "risk": 18.5,
    "targets": [
     {
+     "price": 3736.4,
+     "rr": 1.01,
+     "label": "Min H4 del 09/12",
+     "proj": false
+    },
+    {
      "price": 3778.0,
-     "rr": 1.25,
+     "rr": 3.25,
      "label": "Chiusura sett. scorsa +5",
      "proj": false
     },
     {
      "price": 3795.3,
-     "rr": 2.09,
-     "label": "Pivot P +6",
-     "proj": false
-    },
-    {
-     "price": 3831.7,
-     "rr": 3.85,
-     "label": "Chiusura di ieri +2",
+     "rr": 4.18,
+     "label": "Pivot P +5",
      "proj": false
     }
    ],
-   "rr1": 1.25,
+   "rr1": 1.01,
    "title": "Acquisto su supporto (range)"
   }
  ]
