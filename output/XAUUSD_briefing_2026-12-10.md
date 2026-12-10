@@ -1,40 +1,40 @@
 # XAU/USD — Briefing intraday · giovedì 10 dicembre 2026
 
-_Dati aggiornati alle 02:10 del 10/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 05:31 del 10/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3802,9** (−28,8 $ da ieri) · **Trend: Rialzista** (+0,45) · ATR D1 106 $ · RSI H1 54
+**Prezzo 3785,8** (−45,9 $ da ieri) · **Trend: Neutrale / laterale** (+0,15) · ATR D1 106 $ · RSI H1 50
 
 ## In sintesi
 - **Come sono finiti gli scenari di ieri (mer 09/12)** — A · Acquisto su ritracciamento: **T1 raggiunto** (+1,0R); B · Rottura rialzista: **stop** (−1R); C · Vendita su resistenza (range) (aggiornamento, fuori registro): **T1 raggiunto** (+1,0R); K · Acquisto su ritracciamento (aggiornamento, fuori registro): **stop** (−1R); R · Vendita su rimbalzo (aggiornamento, fuori registro): **stop** (−1R); scenari AA e AB non attivati.
-- **Contesto di trend: rialzista** (punteggio +0,45 su una scala da −1 a +1). Per timeframe: D1 moderatamente ribassista, H4 rialzista, H1 rialzista, M15 moderatamente rialzista. Struttura H1: struttura mista.
+- **Contesto di trend: neutrale / laterale** (punteggio +0,15 su una scala da −1 a +1). Per timeframe: D1 moderatamente ribassista, H4 rialzista, H1 moderatamente rialzista, M15 ribassista. Struttura H1: struttura mista.
 - **Ieri (mer 09/12)**: chiusura a 3831,7 (+1,94%), range 3717,7–3854,1 = 136 $ (129% dell'ATR giornaliero).
-- **Oggi finora**: apertura 3832,3, minimo 3801,6, massimo 3842,6; range 41 $, pari al 37% del range medio giornaliero (ADR20 = 111 $).
-- **Zone chiave** — resistenze: 3831,7–3832,3 · 3850,0–3854,1 · 3884,6–3900,0. Supporti: 3795,3–3801,2 · 3778,0–3793,0 · 3747,3–3756,9.
+- **Oggi finora**: apertura 3832,3, minimo 3753,9, massimo 3842,6; range 89 $, pari al 80% del range medio giornaliero (ADR20 = 111 $).
+- **Zone chiave** — resistenze: 3795,3–3801,2 · 3831,7–3832,3 · 3850,0–3854,1. Supporti: 3747,3–3756,9 · 3717,7 · 3700,0–3704,3.
 - **Eventi da presidiare (ora di Roma)**: 14:30 Inflazione core (CPI) m/m; 14:30 Core CPI y/y; 14:30 Inflazione (CPI) m/m; 14:30 Inflazione (CPI) a/a.
 
 ## Piano operativo (scenari condizionali)
-- **A · Acquisto su ritracciamento** (LONG, con il trend): zona 3747,3–3756,9 (centro 3752,1); stop **3731,4** (rischio 20,7 $/oz); T1 3778,0 (1,2R) · T2 3795,3 (2,1R) · T3 3831,7 (3,9R) · raggiungibilità storica 46%.
-- **B · Rottura rialzista** (LONG, con il trend · rottura): chiusura M15 sopra 3822,9 (ingresso ≈ 3825,6); stop **3807,1** (rischio 18,5 $/oz); T1 3850,0 (1,3R) · T2 3884,6 (3,2R) · T3 3923,0 (5,2R) · raggiungibilità storica 70%.
-- **Invalidazione** della lettura rialzista: chiusura H1 sotto 3731,4.
+- **A · Vendita su resistenza (range)** (SHORT, range): zona 3829,4–3834,7 (centro 3832,0); stop **3850,6** (rischio 18,5 $/oz); T1 3801,2 (1,7R) · T2 3756,9 (4,0R) · T3 3717,7 (6,2R) · raggiungibilità storica 36%.
+- **B · Acquisto su supporto (range)** (LONG, range): zona 3747,3–3756,9 (centro 3752,1); stop **3731,4** (rischio 20,7 $/oz); T1 3778,0 (1,2R) · T2 3795,3 (2,1R) · T3 3831,7 (3,9R) · raggiungibilità storica 56%.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3937,6–3941,5 | Resistenza | Pivot R2, Min D1 del 30/06 | ★★ | +134,7 $ | 4% |
-| 3923,0 | Resistenza | Max H4 del 13/11, SMA50 D1 | ★★ | +120,1 $ | 6% |
-| 3884,6–3900,0 | Resistenza | Pivot R1, Soglia psicologica 3900, Max H4 del 16/11 | ★★★ | +81,8 $ | 15% |
-| 3850,0–3854,1 | Resistenza | Massimo di ieri (PDH), Cifra tonda 3850, Min H4 del 12/11 | ★★★ | +47,1 $ | 39% |
-| 3842,6 | Resistenza | Massimo di oggi | ★ | +39,8 $ | 48% |
-| 3831,7–3832,3 | Resistenza | Chiusura di ieri, Apertura di oggi, Min H4 del 16/11 | ★★ | +28,8 $ | 59% |
-| 3816,7–3822,9 | Resistenza | Max H4 del 07/12, Max H1 del 09/12 | ★ | +13,8 $ | 77% |
-| **3802,9** | **PREZZO** | | | | |
-| 3795,3–3801,2 | Supporto | Pivot P, Max sett. scorsa (PWH), Apertura settimana | ★★★ | −1,7 $ | 98% |
-| 3778,0–3793,0 | Supporto | Chiusura sett. scorsa, Max H4 del 03/12, EMA50 H1 | ★★ | −9,9 $ | 84% |
-| 3747,3–3756,9 | Supporto | Pivot S1, Cifra tonda 3750, Min H4 del 07/12 | ★★★ | −46,0 $ | 46% |
-| 3717,7 | Supporto | Minimo di ieri (PDL) | ★★ | −85,2 $ | 20% |
-| 3700,0–3704,3 | Supporto | Soglia psicologica 3700, Max D1 del 30/11, SMA20 D1 | ★★★ | −98,6 $ | 16% |
-| 3677,2–3689,6 | Supporto | Max H4 del 01/12, Max H4 del 02/12, Max H4 del 27/11 | ★★ | −113,3 $ | 12% |
+| 3937,6–3941,5 | Resistenza | Pivot R2, Min D1 del 30/06 | ★★ | +151,8 $ | 2% |
+| 3923,0 | Resistenza | Max H4 del 13/11, SMA50 D1 | ★★ | +137,2 $ | 2% |
+| 3884,6–3900,0 | Resistenza | Pivot R1, Soglia psicologica 3900, Max H4 del 16/11 | ★★★ | +98,8 $ | 6% |
+| 3850,0–3854,1 | Resistenza | Massimo di ieri (PDH), Cifra tonda 3850, Min H4 del 12/11 | ★★★ | +64,2 $ | 21% |
+| 3831,7–3832,3 | Resistenza | Chiusura di ieri, Apertura di oggi, Min H4 del 16/11 | ★★ | +45,9 $ | 34% |
+| 3816,7–3822,9 | Resistenza | Max H4 del 07/12, Max H1 del 09/12 | ★ | +30,9 $ | 52% |
+| 3795,3–3801,2 | Resistenza | Pivot P, Max sett. scorsa (PWH), Apertura settimana | ★★★ | +9,4 $ | 82% |
+| **3785,8** | **PREZZO** | | | | |
+| 3778,0–3793,0 | Zona attuale | Chiusura sett. scorsa, Max H4 del 03/12, EMA50 H1 | ★★ | 0,0 $ | — |
+| 3747,3–3756,9 | Supporto | Pivot S1, Minimo di oggi, Cifra tonda 3750 | ★★★ | −28,9 $ | 56% |
+| 3736,4 | Supporto | Min H4 del 09/12 | ★ | −49,5 $ | 38% |
+| 3717,7 | Supporto | Minimo di ieri (PDL) | ★★ | −68,1 $ | 26% |
+| 3700,0–3704,3 | Supporto | Soglia psicologica 3700, Max D1 del 30/11, SMA20 D1 | ★★★ | −81,5 $ | 19% |
+| 3677,2–3689,6 | Supporto | Max H4 del 01/12, Max H4 del 02/12, Max H4 del 27/11 | ★★ | −96,2 $ | 14% |
+| 3620,0–3630,5 | Supporto | Apertura mese, Min H4 del 04/12, Max H1 del 01/12 | ★★ | −155,3 $ | 3% |
 
 ## Agenda (ora di Roma)
 - **14:30** USD · Inflazione core (CPI) m/m (atteso 0,2%, prec. 0,3%)
