@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-10",
- "asof": "2026-12-10T13:17:00+00:00",
- "price": 3790.795,
+ "asof": "2026-12-10T13:43:00+00:00",
+ "price": 3787.205,
  "bias": "Rialzista",
  "score": 0.5,
  "close": "2026-12-10T22:00:00+00:00",
@@ -43,7 +43,7 @@
    "title": "Acquisto su ritracciamento"
   },
   {
-   "id": "G",
+   "id": "H",
    "type": "break",
    "dir": 1,
    "role": "con il trend · rottura",
