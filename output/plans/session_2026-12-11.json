@@ -401,6 +401,43 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-11T12:54:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-11T13:19:00+00:00"
+  },
+  {
+   "id": "M",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3747.3,
+   "zone_hi": 3756.9,
+   "trigger": null,
+   "entry": 3752.1,
+   "stop": 3773.4,
+   "risk": 21.3,
+   "targets": [
+    {
+     "price": 3717.7,
+     "rr": 1.61,
+     "label": "Min H4 del 09/12",
+     "proj": false
+    },
+    {
+     "price": 3704.3,
+     "rr": 2.24,
+     "label": "Soglia psicologica 3700 +2",
+     "proj": false
+    },
+    {
+     "price": 3685.2,
+     "rr": 3.14,
+     "label": "Minimo di ieri (PDL) +6",
+     "proj": false
+    }
+   ],
+   "rr1": 1.61,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-11T13:19:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
