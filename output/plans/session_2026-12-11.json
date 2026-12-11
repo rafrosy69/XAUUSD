@@ -623,7 +623,7 @@
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-11T16:15:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-11T21:49:00+00:00"
   },
   {
    "id": "T",
@@ -735,6 +735,43 @@
    "pub": "2026-12-11T19:43:00+00:00",
    "official": false,
    "withdrawn": "2026-12-11T20:08:00+00:00"
+  },
+  {
+   "id": "W",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3778.0,
+   "zone_hi": 3793.0,
+   "trigger": null,
+   "entry": 3785.5,
+   "stop": 3809.5,
+   "risk": 24.0,
+   "targets": [
+    {
+     "price": 3750.0,
+     "rr": 1.48,
+     "label": "Pivot P +5",
+     "proj": false
+    },
+    {
+     "price": 3704.3,
+     "rr": 3.38,
+     "label": "Soglia psicologica 3700 +2",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 4.0,
+     "label": "Max H4 del 23/11 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.48,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-11T21:49:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
