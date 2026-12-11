@@ -609,7 +609,7 @@
     {
      "price": 3704.3,
      "rr": 1.63,
-     "label": "Soglia psicologica 3700 +3",
+     "label": "Soglia psicologica 3700 +2",
      "proj": false
     },
     {
@@ -660,7 +660,7 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-11T16:40:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-11T17:05:00+00:00"
   }
  ]
 }
