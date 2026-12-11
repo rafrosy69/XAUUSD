@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-11",
- "asof": "2026-12-11T02:50:00+00:00",
- "price": 3648.235,
+ "asof": "2026-12-11T03:15:00+00:00",
+ "price": 3646.175,
  "bias": "Ribassista forte",
  "score": -0.85,
  "close": "2026-12-11T22:00:00+00:00",
@@ -23,7 +23,7 @@
     {
      "price": 3650.0,
      "rr": 1.13,
-     "label": "Minimo di oggi +2",
+     "label": "Cifra tonda 3650 +1",
      "proj": false
     },
     {
