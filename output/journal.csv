@@ -38,3 +38,5 @@ seduta,piano_delle,trend,setup,titolo,esito,R,ingresso,uscita
 2026-12-09,01:49,Rialzista,B,Rottura rialzista,stop,-1.0,3808.445,3785.6
 2026-12-10,08:52,Neutrale / laterale,A,Vendita su resistenza (range),stop,-1.0,3785.5,3808.9
 2026-12-10,08:52,Neutrale / laterale,B,Acquisto su supporto (range),stop,-1.0,3752.1,3731.4
+2026-12-11,08:01,Ribassista forte,A,Vendita su rimbalzo,stop,-1.0,3677.4,3701.7
+2026-12-11,08:01,Ribassista forte,B,Rottura ribassista,non attivato,0.0,,

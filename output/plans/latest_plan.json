@@ -1,46 +1,80 @@
 {
- "tday": "2026-12-11",
- "asof": "2026-12-11T21:49:00+00:00",
- "price": 3729.405,
- "bias": "Neutrale / laterale",
- "score": 0.225,
- "close": "2026-12-11T22:00:00+00:00",
- "invalidation": null,
+ "tday": "2026-12-14",
+ "asof": "2026-12-11T22:00:00+00:00",
+ "price": 3730.255,
+ "bias": "Rialzista",
+ "score": 0.275,
+ "close": "2026-12-14T22:00:00+00:00",
+ "invalidation": 3683.6,
  "evaluated": false,
  "setups": [
   {
-   "id": "W",
+   "id": "A",
    "type": "fade",
-   "dir": -1,
-   "role": "range",
-   "zone_lo": 3778.0,
-   "zone_hi": 3793.0,
+   "dir": 1,
+   "role": "con il trend",
+   "zone_lo": 3700.0,
+   "zone_hi": 3705.4,
    "trigger": null,
-   "entry": 3785.5,
-   "stop": 3809.5,
-   "risk": 24.0,
+   "entry": 3702.7,
+   "stop": 3683.6,
+   "risk": 19.1,
    "targets": [
     {
-     "price": 3750.0,
-     "rr": 1.48,
-     "label": "Pivot P +5",
+     "price": 3730.3,
+     "rr": 1.44,
+     "label": "Massimo di ieri (PDH) +2",
      "proj": false
     },
     {
-     "price": 3704.3,
-     "rr": 3.38,
-     "label": "Soglia psicologica 3700 +2",
+     "price": 3747.3,
+     "rr": 2.33,
+     "label": "Cifra tonda 3750 +4",
      "proj": false
     },
     {
-     "price": 3689.6,
-     "rr": 4.0,
-     "label": "Max H4 del 23/11 +1",
+     "price": 3778.0,
+     "rr": 3.94,
+     "label": "Max H4 del 03/12 +2",
      "proj": false
     }
    ],
-   "rr1": 1.48,
-   "title": "Vendita su resistenza (range)"
+   "rr1": 1.44,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3730.3,
+   "zone_hi": 3740.0,
+   "trigger": 3740.0,
+   "entry": 3742.8,
+   "stop": 3723.7,
+   "risk": 19.1,
+   "targets": [
+    {
+     "price": 3766.5,
+     "rr": 1.24,
+     "label": "Pivot R1",
+     "proj": false
+    },
+    {
+     "price": 3795.3,
+     "rr": 2.75,
+     "label": "Soglia psicologica 3800 +4",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 5.62,
+     "label": "Max sett. scorsa (PWH) +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.24,
+   "title": "Rottura rialzista"
   }
  ]
 }
