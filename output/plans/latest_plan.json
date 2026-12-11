@@ -1,45 +1,45 @@
 {
  "tday": "2026-12-11",
- "asof": "2026-12-11T15:50:00+00:00",
- "price": 3694.465,
- "bias": "Ribassista forte",
- "score": -0.65,
+ "asof": "2026-12-11T16:15:00+00:00",
+ "price": 3705.335,
+ "bias": "Ribassista",
+ "score": -0.525,
  "close": "2026-12-11T22:00:00+00:00",
- "invalidation": 3755.2,
+ "invalidation": 3766.5,
  "evaluated": false,
  "setups": [
   {
-   "id": "N",
+   "id": "S",
    "type": "fade",
    "dir": -1,
    "role": "con il trend",
-   "zone_lo": 3733.3,
-   "zone_hi": 3738.8,
+   "zone_lo": 3735.7,
+   "zone_hi": 3750.0,
    "trigger": null,
-   "entry": 3736.0,
-   "stop": 3755.2,
-   "risk": 19.2,
+   "entry": 3742.9,
+   "stop": 3766.5,
+   "risk": 23.6,
    "targets": [
     {
      "price": 3717.7,
-     "rr": 0.95,
+     "rr": 1.07,
      "label": "Min H4 del 09/12",
      "proj": false
     },
     {
      "price": 3704.3,
-     "rr": 1.65,
+     "rr": 1.63,
      "label": "Soglia psicologica 3700 +3",
      "proj": false
     },
     {
      "price": 3689.6,
-     "rr": 2.41,
+     "rr": 2.26,
      "label": "Max H4 del 23/11 +1",
      "proj": false
     }
    ],
-   "rr1": 0.95,
+   "rr1": 1.07,
    "title": "Vendita su rimbalzo"
   },
   {
