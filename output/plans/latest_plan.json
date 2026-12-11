@@ -1,73 +1,79 @@
 {
  "tday": "2026-12-11",
- "asof": "2026-12-11T07:01:00+00:00",
- "price": 3662.755,
+ "asof": "2026-12-11T07:27:00+00:00",
+ "price": 3679.095,
  "bias": "Ribassista forte",
- "score": -0.75,
+ "score": -0.65,
  "close": "2026-12-11T22:00:00+00:00",
- "invalidation": 3701.7,
+ "invalidation": 3736.9,
  "evaluated": false,
  "setups": [
   {
-   "id": "A",
+   "id": "C",
    "type": "fade",
    "dir": -1,
    "role": "con il trend",
-   "zone_lo": 3669.6,
-   "zone_hi": 3685.2,
+   "zone_lo": 3714.9,
+   "zone_hi": 3720.4,
    "trigger": null,
-   "entry": 3677.4,
-   "stop": 3701.7,
-   "risk": 24.3,
+   "entry": 3717.7,
+   "stop": 3736.9,
+   "risk": 19.2,
    "targets": [
     {
-     "price": 3650.0,
-     "rr": 1.13,
-     "label": "Cifra tonda 3650 +1",
+     "price": 3689.6,
+     "rr": 1.46,
+     "label": "Massimo di oggi +1",
      "proj": false
     },
     {
      "price": 3630.5,
-     "rr": 1.93,
+     "rr": 4.53,
      "label": "Pivot S1 +3",
      "proj": false
     },
     {
      "price": 3607.0,
-     "rr": 2.9,
+     "rr": 5.75,
      "label": "Soglia psicologica 3600 +1",
      "proj": false
     }
    ],
-   "rr1": 1.13,
+   "rr1": 1.46,
    "title": "Vendita su rimbalzo"
   },
   {
-   "id": "B",
+   "id": "D",
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3620.0,
-   "zone_hi": 3630.5,
-   "trigger": 3620.0,
-   "entry": 3617.2,
-   "stop": 3636.5,
+   "zone_lo": 3669.6,
+   "zone_hi": 3685.2,
+   "trigger": 3669.6,
+   "entry": 3666.9,
+   "stop": 3686.1,
    "risk": 19.2,
    "targets": [
     {
-     "price": 3587.2,
-     "rr": 1.56,
-     "label": "Min H4 del 01/12",
+     "price": 3630.5,
+     "rr": 1.89,
+     "label": "Pivot S1 +3",
      "proj": false
     },
     {
-     "price": 3502.7,
-     "rr": 5.96,
-     "label": "Soglia psicologica 3500 +1",
+     "price": 3607.0,
+     "rr": 3.11,
+     "label": "Soglia psicologica 3600 +1",
+     "proj": false
+    },
+    {
+     "price": 3574.5,
+     "rr": 4.81,
+     "label": "Min sett. scorsa (PWL) +1",
      "proj": false
     }
    ],
-   "rr1": 1.56,
+   "rr1": 1.89,
    "title": "Rottura ribassista"
   }
  ]
