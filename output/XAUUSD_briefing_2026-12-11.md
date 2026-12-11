@@ -1,49 +1,50 @@
 # XAU/USD — Briefing intraday · venerdì 11 dicembre 2026
 
-_Dati aggiornati alle 09:42 del 11/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 13:03 del 11/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3709,7** (+26,6 $ da ieri) · **Trend: Ribassista** (−0,28) · ATR D1 110 $ · RSI H1 50
+**Prezzo 3731,1** (+48,0 $ da ieri) · **Trend: Neutrale / laterale** (+0,23) · ATR D1 110 $ · RSI H1 56
 
 ## In sintesi
 - **Scenari già pubblicati oggi** (piano ufficiale delle 08:01) — A · Vendita su rimbalzo: **stop** intorno alle 08:55 (−1R); B · Rottura ribassista: in attesa.
 - **Come sono finiti gli scenari di ieri (gio 10/12)** — A · Vendita su resistenza (range): **stop** (−1R); B · Acquisto su supporto (range): **stop** (−1R); G · Rottura rialzista (aggiornamento, fuori registro): **stop** (−1R); M · Rottura ribassista (aggiornamento, fuori registro): **T1 raggiunto** (+0,6R); scenario L non attivato.
-- **Contesto di trend: ribassista** (punteggio −0,28 su una scala da −1 a +1). Per timeframe: D1 moderatamente ribassista, H4 moderatamente ribassista, H1 moderatamente ribassista, M15 moderatamente rialzista. Struttura H1: rottura dell'ultimo minimo H1 (massimi decrescenti).
+- **Contesto di trend: neutrale / laterale** (punteggio +0,23 su una scala da −1 a +1). Per timeframe: D1 moderatamente ribassista, H4 moderatamente rialzista, H1 moderatamente rialzista, M15 rialzista. Struttura H1: massimi e minimi decrescenti.
 - **Ieri (gio 10/12)**: chiusura a 3683,2 (−3,88%), range 3681,4–3842,6 = 161 $ (147% dell'ATR giornaliero).
-- **Oggi finora**: apertura 3682,7, minimo 3641,2, massimo 3715,3; range 74 $, pari al 67% del range medio giornaliero (ADR20 = 111 $).
+- **Oggi finora**: apertura 3682,7, minimo 3641,2, massimo 3740,0; range 99 $, pari al 89% del range medio giornaliero (ADR20 = 111 $).
 - **Zone chiave** — resistenze: 3735,7–3736,4 · 3747,3–3756,9 · 3778,0–3793,0. Supporti: 3700,0–3704,3 · 3689,6 · 3669,6–3685,2.
 - **Eventi da presidiare (ora di Roma)**: 20:00 Fed: discorso di Waller.
 
-## Scenari già pubblicati oggi — situazione alle 09:42
+## Scenari già pubblicati oggi — situazione alle 13:03
 - **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3669,6–3685,2 · stop 3701,7 · T1 3650,0) — **STOP**. Ingresso alle 08:25 a 3677,4 (ordine a centro zona); rischio 24,3 $/oz. Stop colpito intorno alle 08:55: −1R.
-- **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3620,0 · stop 3636,5 · T1 3587,2) — **IN ATTESA**. Nessuna chiusura M15 sotto 3620,0 finora; il livello dista 90 $ dal prezzo attuale.
+- **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3620,0 · stop 3636,5 · T1 3587,2) — **IN ATTESA**. Nessuna chiusura M15 sotto 3620,0 finora; il livello dista 111 $ dal prezzo attuale.
 - _Il piano ufficiale è quello delle 08:01; esiti secondo le regole meccaniche del registro (uscita a T1, allo stop o a fine seduta, stop mai spostato)._
 
-## Piano operativo (scenari ricalcolati alle 09:42)
-- **E · Vendita su rimbalzo** (SHORT, con il trend): zona 3733,3–3738,8 (centro 3736,0); stop **3755,2** (rischio 19,2 $/oz); T1 3717,7 (0,9R) · T2 3704,3 (1,6R) · T3 3689,6 (2,4R) · raggiungibilità storica 59%.
-- **F · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3686,8 (ingresso ≈ 3684,1); stop **3703,3** (rischio 19,2 $/oz); T1 3650,0 (1,8R) · T2 3630,5 (2,8R) · T3 3607,0 (4,0R) · raggiungibilità storica 65%.
-- **Invalidazione** della lettura ribassista: chiusura H1 sopra 3755,2.
+## Piano operativo (scenari ricalcolati alle 13:03)
+- **K · Vendita su resistenza (range)** (SHORT, range): zona 3747,3–3756,9 (centro 3752,1); stop **3773,4** (rischio 21,3 $/oz); T1 3717,7 (1,6R) · T2 3704,3 (2,2R) · T3 3689,6 (2,9R) · raggiungibilità storica 67%.
+- **H · Acquisto su supporto (range)** (LONG, range): zona 3699,5–3705,0 (centro 3702,3); stop **3683,1** (rischio 19,2 $/oz); T1 3735,7 (1,7R) · T2 3778,0 (3,9R) · T3 3795,3 (4,8R) · raggiungibilità storica 57%.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3842,6–3854,1 | Resistenza | Massimo di ieri (PDH), Max settimana in corso, Cifra tonda 3850 | ★★★ | +132,9 $ | 3% |
-| 3795,3–3801,2 | Resistenza | Max sett. scorsa (PWH), Apertura settimana, Soglia psicologica 3800 | ★★★ | +85,5 $ | 8% |
-| 3778,0–3793,0 | Resistenza | Pivot R1, Chiusura sett. scorsa, Max H4 del 03/12 | ★★★ | +68,2 $ | 14% |
-| 3747,3–3756,9 | Resistenza | Cifra tonda 3750, Min H4 del 07/12, Proiezione ADR (max) | ★★ | +37,5 $ | 38% |
-| 3735,7–3736,4 | Resistenza | Pivot P, Min H4 del 09/12 | ★★ | +26,0 $ | 54% |
-| 3730,7 | Resistenza | EMA50 H1 | ★ | +21,0 $ | 62% |
-| 3724,7 | Resistenza | EMA200 H1 | ★ | +15,0 $ | 72% |
-| 3722,6 | Resistenza | EMA50 H4 | ★ | +12,9 $ | 75% |
-| 3717,7 | Resistenza | Massimo di oggi, Min H4 del 09/12 | ★ | +8,0 $ | 84% |
-| **3709,7** | **PREZZO** | | | | |
-| 3700,0–3704,3 | Supporto | Soglia psicologica 3700, Max sessione Asia, Max D1 del 30/11 | ★★★ | −5,4 $ | 93% |
-| 3689,6 | Supporto | Max H4 del 23/11, SMA20 D1 | ★★ | −20,1 $ | 69% |
-| 3669,6–3685,2 | Supporto | Minimo di ieri (PDL), Chiusura di ieri, Apertura di oggi | ★★★ | −24,5 $ | 64% |
-| 3637,6–3650,0 | Supporto | Min sessione Asia, Cifra tonda 3650, Min H1 del 03/12 | ★★ | −59,7 $ | 26% |
-| 3620,0–3630,5 | Supporto | Pivot S1, Apertura mese, Min H4 del 04/12 | ★★★ | −79,2 $ | 18% |
-| 3600,0–3607,0 | Supporto | Soglia psicologica 3600, Max H4 del 26/11, Proiezione ADR (min) | ★★ | −102,7 $ | 10% |
-| 3570,6–3574,5 | Supporto | Min sett. scorsa (PWL), Pivot S2 | ★★ | −135,3 $ | 5% |
+| 3888,8–3900,0 | Resistenza | Soglia psicologica 3900, Pivot R2, Max H4 del 16/11 | ★★★ | +157,7 $ | 1% |
+| 3842,6–3854,1 | Resistenza | Massimo di ieri (PDH), Max settimana in corso, Cifra tonda 3850 | ★★★ | +111,5 $ | 4% |
+| 3795,3–3801,2 | Resistenza | Max sett. scorsa (PWH), Apertura settimana, Soglia psicologica 3800 | ★★★ | +64,1 $ | 13% |
+| 3778,0–3793,0 | Resistenza | Pivot R1, Chiusura sett. scorsa, Max H4 del 03/12 | ★★★ | +46,8 $ | 26% |
+| 3747,3–3756,9 | Resistenza | Cifra tonda 3750, Min H4 del 07/12, Proiezione ADR (max) | ★★ | +16,1 $ | 67% |
+| 3735,7–3736,4 | Resistenza | Pivot P, Massimo di oggi, Min H4 del 09/12 | ★★ | +4,6 $ | 92% |
+| **3731,1** | **PREZZO** | | | | |
+| 3730,9 | Supporto | EMA50 H1 | ★ | −0,2 $ | 100% |
+| 3725,0 | Supporto | EMA200 H1 | ★ | −6,1 $ | 88% |
+| 3723,7 | Supporto | EMA50 H4 | ★ | −7,4 $ | 86% |
+| 3717,7 | Supporto | Min H4 del 09/12 | ★ | −13,4 $ | 76% |
+| 3709,2 | Supporto | EMA20 H1 | ★ | −21,9 $ | 64% |
+| 3700,0–3704,3 | Supporto | Soglia psicologica 3700, Max sessione Asia, Max D1 del 30/11 | ★★★ | −26,8 $ | 56% |
+| 3689,6 | Supporto | Max H4 del 23/11, SMA20 D1 | ★★ | −41,5 $ | 38% |
+| 3669,6–3685,2 | Supporto | Minimo di ieri (PDL), Chiusura di ieri, Apertura di oggi | ★★★ | −45,9 $ | 34% |
+| 3637,6–3650,0 | Supporto | Min sessione Asia, Cifra tonda 3650, Min H1 del 03/12 | ★★★ | −81,1 $ | 14% |
+| 3620,0–3630,5 | Supporto | Pivot S1, Apertura mese, Min H4 del 04/12 | ★★★ | −100,6 $ | 9% |
+| 3600,0–3607,0 | Supporto | Soglia psicologica 3600, Max H4 del 26/11 | ★★ | −124,1 $ | 4% |
+| 3570,6–3574,5 | Supporto | Min sett. scorsa (PWL), Pivot S2 | ★★ | −156,7 $ | 2% |
 
 ## Agenda (ora di Roma)
 - **20:00** USD · Fed: discorso di Waller

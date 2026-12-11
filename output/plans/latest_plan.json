@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-11",
- "asof": "2026-12-11T11:38:00+00:00",
- "price": 3734.715,
+ "asof": "2026-12-11T12:03:00+00:00",
+ "price": 3731.125,
  "bias": "Neutrale / laterale",
  "score": 0.225,
  "close": "2026-12-11T22:00:00+00:00",
@@ -29,7 +29,7 @@
     {
      "price": 3704.3,
      "rr": 2.24,
-     "label": "Soglia psicologica 3700 +3",
+     "label": "Soglia psicologica 3700 +2",
      "proj": false
     },
     {
