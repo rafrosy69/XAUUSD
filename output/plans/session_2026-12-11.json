@@ -592,7 +592,7 @@
    "id": "S",
    "type": "fade",
    "dir": -1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3735.7,
    "zone_hi": 3750.0,
    "trigger": null,
@@ -698,6 +698,43 @@
    "pub": "2026-12-11T17:30:00+00:00",
    "official": false,
    "withdrawn": "2026-12-11T17:56:00+00:00"
+  },
+  {
+   "id": "V",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3686.8,
+   "zone_hi": 3692.3,
+   "trigger": 3686.8,
+   "entry": 3684.1,
+   "stop": 3703.3,
+   "risk": 19.2,
+   "targets": [
+    {
+     "price": 3650.0,
+     "rr": 1.77,
+     "label": "Min sessione Asia +3",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 2.79,
+     "label": "Pivot S1 +4",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
+     "rr": 4.01,
+     "label": "Soglia psicologica 3600 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.77,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-11T19:43:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
