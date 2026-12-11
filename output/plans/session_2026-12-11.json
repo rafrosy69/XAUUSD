@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-11",
- "official_asof": "2026-12-11T01:58:00+00:00",
+ "official_asof": "2026-12-11T02:25:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -17,7 +17,7 @@
     {
      "price": 3650.0,
      "rr": 1.13,
-     "label": "Cifra tonda 3650 +1",
+     "label": "Minimo di oggi +2",
      "proj": false
     },
     {
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.13,
    "title": "Vendita su rimbalzo",
-   "pub": "2026-12-11T01:58:00+00:00",
+   "pub": "2026-12-11T02:25:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -66,7 +66,7 @@
    ],
    "rr1": 1.56,
    "title": "Rottura ribassista",
-   "pub": "2026-12-11T01:58:00+00:00",
+   "pub": "2026-12-11T02:25:00+00:00",
    "official": true,
    "withdrawn": null
   }
