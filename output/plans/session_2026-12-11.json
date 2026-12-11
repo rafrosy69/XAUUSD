@@ -1,0 +1,74 @@
+{
+ "tday": "2026-12-11",
+ "official_asof": "2026-12-11T01:58:00+00:00",
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3669.6,
+   "zone_hi": 3685.2,
+   "trigger": null,
+   "entry": 3677.4,
+   "stop": 3701.7,
+   "risk": 24.3,
+   "targets": [
+    {
+     "price": 3650.0,
+     "rr": 1.13,
+     "label": "Cifra tonda 3650 +1",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 1.93,
+     "label": "Pivot S1 +3",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
+     "rr": 2.9,
+     "label": "Soglia psicologica 3600 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.13,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-11T01:58:00+00:00",
+   "official": true,
+   "withdrawn": null
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3620.0,
+   "zone_hi": 3630.5,
+   "trigger": 3620.0,
+   "entry": 3617.2,
+   "stop": 3636.5,
+   "risk": 19.2,
+   "targets": [
+    {
+     "price": 3587.2,
+     "rr": 1.56,
+     "label": "Min H4 del 01/12",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 5.96,
+     "label": "Soglia psicologica 3500 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.56,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-11T01:58:00+00:00",
+   "official": true,
+   "withdrawn": null
+  }
+ ]
+}

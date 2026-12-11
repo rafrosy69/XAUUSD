@@ -1,79 +1,73 @@
 {
- "tday": "2026-12-10",
- "asof": "2026-12-10T15:23:00+00:00",
- "price": 3753.895,
- "bias": "Ribassista",
- "score": -0.275,
- "close": "2026-12-10T22:00:00+00:00",
- "invalidation": 3808.9,
+ "tday": "2026-12-11",
+ "asof": "2026-12-11T01:58:00+00:00",
+ "price": 3661.5,
+ "bias": "Ribassista forte",
+ "score": -0.85,
+ "close": "2026-12-11T22:00:00+00:00",
+ "invalidation": 3701.7,
  "evaluated": false,
  "setups": [
   {
-   "id": "L",
+   "id": "A",
    "type": "fade",
    "dir": -1,
    "role": "con il trend",
-   "zone_lo": 3778.0,
-   "zone_hi": 3793.0,
+   "zone_lo": 3669.6,
+   "zone_hi": 3685.2,
    "trigger": null,
-   "entry": 3785.5,
-   "stop": 3808.9,
-   "risk": 23.4,
+   "entry": 3677.4,
+   "stop": 3701.7,
+   "risk": 24.3,
    "targets": [
     {
-     "price": 3756.9,
-     "rr": 1.22,
-     "label": "Pivot S1 +6",
+     "price": 3650.0,
+     "rr": 1.13,
+     "label": "Cifra tonda 3650 +1",
      "proj": false
     },
     {
-     "price": 3717.7,
+     "price": 3630.5,
+     "rr": 1.93,
+     "label": "Pivot S1 +3",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
      "rr": 2.9,
-     "label": "Minimo di ieri (PDL)",
-     "proj": false
-    },
-    {
-     "price": 3704.3,
-     "rr": 3.47,
-     "label": "Soglia psicologica 3700 +2",
+     "label": "Soglia psicologica 3600 +1",
      "proj": false
     }
    ],
-   "rr1": 1.22,
+   "rr1": 1.13,
    "title": "Vendita su rimbalzo"
   },
   {
-   "id": "M",
+   "id": "B",
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3747.3,
-   "zone_hi": 3756.9,
-   "trigger": 3747.3,
-   "entry": 3744.6,
-   "stop": 3763.2,
-   "risk": 18.5,
+   "zone_lo": 3620.0,
+   "zone_hi": 3630.5,
+   "trigger": 3620.0,
+   "entry": 3617.2,
+   "stop": 3636.5,
+   "risk": 19.2,
    "targets": [
     {
-     "price": 3717.7,
-     "rr": 1.45,
-     "label": "Minimo di ieri (PDL)",
+     "price": 3587.2,
+     "rr": 1.56,
+     "label": "Min H4 del 01/12",
      "proj": false
     },
     {
-     "price": 3704.3,
-     "rr": 2.17,
-     "label": "Soglia psicologica 3700 +2",
-     "proj": false
-    },
-    {
-     "price": 3689.6,
-     "rr": 2.97,
-     "label": "Max H4 del 01/12 +3",
+     "price": 3502.7,
+     "rr": 5.96,
+     "label": "Soglia psicologica 3500 +1",
      "proj": false
     }
    ],
-   "rr1": 1.45,
+   "rr1": 1.56,
    "title": "Rottura ribassista"
   }
  ]

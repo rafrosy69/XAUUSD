@@ -6,7 +6,7 @@
  "score": -0.025,
  "close": "2026-12-10T22:00:00+00:00",
  "invalidation": null,
- "evaluated": false,
+ "evaluated": true,
  "setups": [
   {
    "id": "A",
@@ -75,6 +75,24 @@
    ],
    "rr1": 1.25,
    "title": "Acquisto su supporto (range)"
+  }
+ ],
+ "results": [
+  {
+   "id": "A",
+   "title": "Vendita su resistenza (range)",
+   "status": "stop",
+   "R": -1.0,
+   "entry_px": 3785.5,
+   "exit_px": 3808.9
+  },
+  {
+   "id": "B",
+   "title": "Acquisto su supporto (range)",
+   "status": "stop",
+   "R": -1.0,
+   "entry_px": 3752.1,
+   "exit_px": 3731.4
   }
  ]
 }
