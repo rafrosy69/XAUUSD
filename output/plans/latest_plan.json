@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-11",
- "asof": "2026-12-11T20:08:00+00:00",
- "price": 3718.445,
+ "asof": "2026-12-11T20:34:00+00:00",
+ "price": 3723.045,
  "bias": "Neutrale / laterale",
  "score": -0.125,
  "close": "2026-12-11T22:00:00+00:00",
@@ -33,9 +33,9 @@
      "proj": false
     },
     {
-     "price": 3689.6,
-     "rr": 2.26,
-     "label": "Max H4 del 23/11 +1",
+     "price": 3685.2,
+     "rr": 2.44,
+     "label": "Minimo di ieri (PDL) +6",
      "proj": false
     }
    ],
