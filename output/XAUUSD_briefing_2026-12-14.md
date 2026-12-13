@@ -11,6 +11,7 @@ _Dati aggiornati alle 23:00 del 11/12 (ora di Roma). Prezzi spot, lato bid._
 - **Settimana chiusa a 3730,3: −1,65%** rispetto ai 3793,0 del venerdì precedente; massimo 3854,1, minimo 3641,2 (escursione di 213 $).
 - **Mercato chiuso**: riapre lunedì 14/12 alle 00:00 (ora di Roma). Livelli e scenari valgono per la prossima seduta; un'apertura in gap può scavalcarli.
 - **Zone chiave** — resistenze: 3747,3–3756,9 · 3778,0–3788,9 · 3795,3–3802,7. Supporti: 3700,0–3704,3 · 3685,2–3689,6 · 3667,6–3679,7.
+- **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
 ## Piano operativo (scenari condizionali)
 - **A · Acquisto su ritracciamento** (LONG, con il trend): zona 3700,0–3705,4 (centro 3702,7); stop **3683,6** (rischio 19,1 $/oz); T1 3730,3 (1,4R) · T2 3747,3 (2,3R) · T3 3778,0 (3,9R) · raggiungibilità storica 64%.
@@ -42,6 +43,15 @@ _Dati aggiornati alle 23:00 del 11/12 (ora di Roma). Prezzi spot, lato bid._
 | 3620,0–3630,5 | Supporto | Apertura mese, Min H4 del 04/12, Max H1 del 01/12 | ★★ | −99,8 $ | 16% |
 | 3600,0–3607,0 | Supporto | Soglia psicologica 3600, Pivot S2, Max H4 del 26/11 | ★★★ | −123,2 $ | 11% |
 | 3568,8–3570,6 | Supporto | Pivot S3, Min D1 del 02/12 | ★★ | −159,6 $ | 6% |
+
+## Agenda di lun 14/12 e della settimana (ora di Roma)
+- _mar 15/12 14:30_ USD · Prezzi alla produzione core (PPI) m/m (atteso 0,2%, prec. 0,3%)
+- _mar 15/12 14:30_ USD · Prezzi alla produzione (PPI) m/m (atteso −0,2%, prec. 0,3%)
+- _mer 16/12 14:30_ USD · Vendite al dettaglio core m/m (atteso −0,1%, prec. 0,6%)
+- _mer 16/12 14:30_ USD · Vendite al dettaglio m/m (atteso 0,0%, prec. 0,2%)
+- _gio 17/12 14:30_ USD · Indice Philadelphia Fed (atteso 11,8, prec. 6,3)
+- _ven 18/12 16:00_ USD · Fiducia consumatori Univ. Michigan (finale) (atteso 55,8, prec. 55,7)
+- _ven 18/12 16:00_ USD · Aspettative d'inflazione Univ. Michigan (finale) (prec. 3,5%)
 
 ## Scenari della seduta precedente (ven 11/12): esito finale
 - **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3669,6–3685,2 · stop 3701,7 · T1 3650,0) — **STOP**. Ingresso alle 08:25 a 3677,4 (ordine a centro zona); rischio 24,3 $/oz. Stop colpito intorno alle 08:55: −1R.
