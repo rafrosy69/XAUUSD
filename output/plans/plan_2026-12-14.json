@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-14",
- "asof": "2026-12-11T22:00:00+00:00",
- "price": 3730.255,
+ "asof": "2026-12-13T23:11:00+00:00",
+ "price": 3729.77,
  "bias": "Rialzista",
  "score": 0.275,
  "close": "2026-12-14T22:00:00+00:00",
@@ -23,7 +23,7 @@
     {
      "price": 3730.3,
      "rr": 1.44,
-     "label": "Massimo di ieri (PDH) +2",
+     "label": "Massimo di ieri (PDH) +4",
      "proj": false
     },
     {
