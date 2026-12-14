@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-14",
- "asof": "2026-12-14T11:55:00+00:00",
- "price": 3689.365,
- "bias": "Ribassista forte",
- "score": -0.65,
+ "asof": "2026-12-14T12:20:00+00:00",
+ "price": 3699.745,
+ "bias": "Ribassista",
+ "score": -0.475,
  "close": "2026-12-14T22:00:00+00:00",
  "invalidation": 3756.4,
  "evaluated": false,
@@ -23,7 +23,7 @@
     {
      "price": 3704.3,
      "rr": 1.45,
-     "label": "Pivot P +4",
+     "label": "Pivot P +3",
      "proj": false
     },
     {
