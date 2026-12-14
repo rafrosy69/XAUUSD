@@ -222,6 +222,43 @@
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-14T08:49:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-14T08:58:00+00:00"
+  },
+  {
+   "id": "G",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3730.3,
+   "zone_hi": 3740.0,
+   "trigger": null,
+   "entry": 3735.1,
+   "stop": 3756.4,
+   "risk": 21.3,
+   "targets": [
+    {
+     "price": 3704.3,
+     "rr": 1.45,
+     "label": "Pivot P +3",
+     "proj": false
+    },
+    {
+     "price": 3679.7,
+     "rr": 2.61,
+     "label": "Pivot S1 +4",
+     "proj": false
+    },
+    {
+     "price": 3641.2,
+     "rr": 4.42,
+     "label": "Minimo di ieri (PDL) +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.45,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-14T08:58:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
