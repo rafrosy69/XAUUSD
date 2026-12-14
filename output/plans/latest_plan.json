@@ -1,80 +1,80 @@
 {
  "tday": "2026-12-14",
- "asof": "2026-12-14T01:16:00+00:00",
- "price": 3729.278,
- "bias": "Neutrale / laterale",
- "score": 0.125,
+ "asof": "2026-12-14T01:42:00+00:00",
+ "price": 3718.235,
+ "bias": "Ribassista",
+ "score": -0.325,
  "close": "2026-12-14T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3756.4,
  "evaluated": false,
  "setups": [
   {
-   "id": "C",
+   "id": "D",
    "type": "fade",
    "dir": -1,
-   "role": "range",
-   "zone_lo": 3778.0,
-   "zone_hi": 3788.9,
+   "role": "con il trend",
+   "zone_lo": 3730.3,
+   "zone_hi": 3740.0,
    "trigger": null,
-   "entry": 3783.4,
-   "stop": 3805.3,
-   "risk": 21.8,
+   "entry": 3735.1,
+   "stop": 3756.4,
+   "risk": 21.3,
    "targets": [
     {
-     "price": 3756.9,
-     "rr": 1.22,
-     "label": "Massimo di oggi +5",
-     "proj": false
-    },
-    {
-     "price": 3740.0,
-     "rr": 1.99,
-     "label": "Massimo di ieri (PDH) +4",
-     "proj": false
-    },
-    {
      "price": 3704.3,
-     "rr": 3.62,
+     "rr": 1.45,
      "label": "Pivot P +2",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 2.14,
+     "label": "Max H4 del 27/11 +2",
+     "proj": false
+    },
+    {
+     "price": 3641.2,
+     "rr": 4.42,
+     "label": "Minimo di ieri (PDL) +4",
      "proj": false
     }
    ],
-   "rr1": 1.22,
-   "title": "Vendita su resistenza (range)"
+   "rr1": 1.45,
+   "title": "Vendita su rimbalzo"
   },
   {
-   "id": "A",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3700.0,
-   "zone_hi": 3705.4,
-   "trigger": null,
-   "entry": 3702.7,
-   "stop": 3683.6,
+   "id": "E",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3667.6,
+   "zone_hi": 3679.7,
+   "trigger": 3667.6,
+   "entry": 3664.9,
+   "stop": 3684.0,
    "risk": 19.1,
    "targets": [
     {
-     "price": 3730.3,
-     "rr": 1.44,
-     "label": "Massimo di ieri (PDH) +5",
+     "price": 3641.2,
+     "rr": 1.24,
+     "label": "Minimo di ieri (PDL) +4",
      "proj": false
     },
     {
-     "price": 3747.3,
-     "rr": 2.33,
-     "label": "Cifra tonda 3750 +4",
+     "price": 3607.0,
+     "rr": 3.03,
+     "label": "Soglia psicologica 3600 +2",
      "proj": false
     },
     {
-     "price": 3778.0,
-     "rr": 3.94,
-     "label": "Max H4 del 03/12 +2",
+     "price": 3570.6,
+     "rr": 4.94,
+     "label": "Pivot S3 +1",
      "proj": false
     }
    ],
-   "rr1": 1.44,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.24,
+   "title": "Rottura ribassista"
   }
  ]
 }
