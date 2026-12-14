@@ -185,7 +185,7 @@
    "title": "Rottura ribassista",
    "pub": "2026-12-14T01:42:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-14T12:45:00+00:00"
   },
   {
    "id": "F",
@@ -302,7 +302,7 @@
    "id": "J",
    "type": "fade",
    "dir": -1,
-   "role": "con il trend",
+   "role": "range",
    "zone_lo": 3730.3,
    "zone_hi": 3740.0,
    "trigger": null,
@@ -313,7 +313,7 @@
     {
      "price": 3704.3,
      "rr": 1.45,
-     "label": "Pivot P +3",
+     "label": "Pivot P +4",
      "proj": false
     },
     {
@@ -332,6 +332,43 @@
    "rr1": 1.45,
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-14T11:55:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3667.6,
+   "zone_hi": 3679.7,
+   "trigger": null,
+   "entry": 3673.7,
+   "stop": 3651.3,
+   "risk": 22.4,
+   "targets": [
+    {
+     "price": 3699.9,
+     "rr": 1.17,
+     "label": "Pivot P +4",
+     "proj": false
+    },
+    {
+     "price": 3717.7,
+     "rr": 1.96,
+     "label": "Min H4 del 09/12 +2",
+     "proj": false
+    },
+    {
+     "price": 3747.3,
+     "rr": 3.28,
+     "label": "Max sessione Asia +5",
+     "proj": false
+    }
+   ],
+   "rr1": 1.17,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-14T12:45:00+00:00",
    "official": false,
    "withdrawn": null
   }
