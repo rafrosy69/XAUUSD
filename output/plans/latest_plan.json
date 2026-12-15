@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T10:28:00+00:00",
- "price": 3704.385,
+ "asof": "2026-12-15T10:53:00+00:00",
+ "price": 3702.435,
  "bias": "Neutrale / laterale",
  "score": -0.125,
  "close": "2026-12-15T22:00:00+00:00",
@@ -55,8 +55,8 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3673.1,
-     "rr": 1.08,
+     "price": 3673.0,
+     "rr": 1.07,
      "label": "SMA20 D1",
      "proj": false
     },
@@ -73,7 +73,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.08,
+   "rr1": 1.07,
    "title": "Acquisto su supporto (range)"
   }
  ]

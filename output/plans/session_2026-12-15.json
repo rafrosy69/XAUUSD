@@ -416,8 +416,8 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3673.1,
-     "rr": 1.08,
+     "price": 3673.0,
+     "rr": 1.07,
      "label": "SMA20 D1",
      "proj": false
     },
@@ -434,7 +434,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.08,
+   "rr1": 1.07,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-15T10:03:00+00:00",
    "official": false,
