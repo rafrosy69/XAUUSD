@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T04:36:00+00:00",
- "price": 3697.766,
+ "asof": "2026-12-15T05:01:00+00:00",
+ "price": 3704.585,
  "bias": "Neutrale / laterale",
- "score": -0.225,
+ "score": -0.125,
  "close": "2026-12-15T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -57,7 +57,7 @@
     {
      "price": 3717.7,
      "rr": 1.53,
-     "label": "Pivot R1 +4",
+     "label": "Pivot R1 +5",
      "proj": false
     },
     {
