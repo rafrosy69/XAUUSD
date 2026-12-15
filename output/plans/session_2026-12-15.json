@@ -491,7 +491,7 @@
    "targets": [
     {
      "price": 3673.2,
-     "rr": 1.09,
+     "rr": 1.08,
      "label": "SMA20 D1",
      "proj": false
     },
@@ -508,7 +508,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.09,
+   "rr1": 1.08,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-15T12:39:00+00:00",
    "official": false,
