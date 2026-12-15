@@ -1,18 +1,18 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T11:18:00+00:00",
- "price": 3700.535,
- "bias": "Neutrale / laterale",
- "score": -0.175,
+ "asof": "2026-12-15T11:22:00+00:00",
+ "price": 3696.295,
+ "bias": "Ribassista",
+ "score": -0.375,
  "close": "2026-12-15T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3805.1,
  "evaluated": false,
  "setups": [
   {
    "id": "J",
    "type": "fade",
    "dir": -1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3778.0,
    "zone_hi": 3788.9,
    "trigger": null,
@@ -40,41 +40,41 @@
     }
    ],
    "rr1": 1.54,
-   "title": "Vendita su resistenza (range)"
+   "title": "Vendita su rimbalzo"
   },
   {
-   "id": "M",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3650.0,
-   "zone_hi": 3655.4,
-   "trigger": null,
-   "entry": 3652.7,
-   "stop": 3633.8,
+   "id": "N",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": 3677.2,
+   "entry": 3674.5,
+   "stop": 3693.4,
    "risk": 18.9,
    "targets": [
     {
-     "price": 3672.9,
-     "rr": 1.07,
-     "label": "SMA20 D1",
+     "price": 3654.2,
+     "rr": 1.08,
+     "label": "Minimo di ieri (PDL) +2",
      "proj": false
     },
     {
-     "price": 3700.0,
-     "rr": 2.5,
-     "label": "Soglia psicologica 3700 +5",
+     "price": 3641.2,
+     "rr": 1.76,
+     "label": "Min sett. scorsa (PWL)",
      "proj": false
     },
     {
-     "price": 3717.7,
-     "rr": 3.44,
-     "label": "Pivot R1 +3",
+     "price": 3607.0,
+     "rr": 3.57,
+     "label": "Soglia psicologica 3600 +3",
      "proj": false
     }
    ],
-   "rr1": 1.07,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.08,
+   "title": "Rottura ribassista"
   }
  ]
 }
