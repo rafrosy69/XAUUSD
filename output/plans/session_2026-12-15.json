@@ -675,8 +675,8 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3677.2,
-     "rr": 1.3,
+     "price": 3672.2,
+     "rr": 1.03,
      "label": "Pivot P +5",
      "proj": false
     },
@@ -693,7 +693,7 @@
      "proj": false
     }
    ],
-   "rr1": 1.3,
+   "rr1": 1.03,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-15T17:16:00+00:00",
    "official": false,
