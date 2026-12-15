@@ -313,13 +313,13 @@
     {
      "price": 3732.6,
      "rr": 2.35,
-     "label": "Pivot R1 +4",
+     "label": "Pivot R1 +3",
      "proj": false
     },
     {
      "price": 3711.6,
      "rr": 3.31,
-     "label": "Soglia psicologica 3700 +4",
+     "label": "Soglia psicologica 3700 +5",
      "proj": false
     }
    ],
@@ -342,7 +342,7 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3673.0,
+     "price": 3672.9,
      "rr": 1.06,
      "label": "SMA20 D1",
      "proj": false
@@ -350,13 +350,13 @@
     {
      "price": 3700.0,
      "rr": 2.5,
-     "label": "Soglia psicologica 3700 +4",
+     "label": "Soglia psicologica 3700 +5",
      "proj": false
     },
     {
      "price": 3717.7,
      "rr": 3.43,
-     "label": "Pivot R1 +4",
+     "label": "Pivot R1 +3",
      "proj": false
     }
    ],
