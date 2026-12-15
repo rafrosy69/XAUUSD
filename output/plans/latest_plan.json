@@ -1,52 +1,18 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T17:41:00+00:00",
- "price": 3707.965,
- "bias": "Neutrale / laterale",
- "score": -0.025,
+ "asof": "2026-12-15T18:06:00+00:00",
+ "price": 3724.188,
+ "bias": "Rialzista",
+ "score": 0.325,
  "close": "2026-12-15T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3633.8,
  "evaluated": false,
  "setups": [
-  {
-   "id": "J",
-   "type": "fade",
-   "dir": -1,
-   "role": "range",
-   "zone_lo": 3778.0,
-   "zone_hi": 3788.9,
-   "trigger": null,
-   "entry": 3783.4,
-   "stop": 3805.1,
-   "risk": 21.7,
-   "targets": [
-    {
-     "price": 3750.0,
-     "rr": 1.54,
-     "label": "Massimo di ieri (PDH) +5",
-     "proj": false
-    },
-    {
-     "price": 3732.6,
-     "rr": 2.35,
-     "label": "Pivot R1 +3",
-     "proj": false
-    },
-    {
-     "price": 3711.6,
-     "rr": 3.31,
-     "label": "Soglia psicologica 3700 +6",
-     "proj": false
-    }
-   ],
-   "rr1": 1.54,
-   "title": "Vendita su resistenza (range)"
-  },
   {
    "id": "U",
    "type": "fade",
    "dir": 1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3650.0,
    "zone_hi": 3655.4,
    "trigger": null,
@@ -55,9 +21,9 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3673.3,
-     "rr": 1.09,
-     "label": "SMA20 D1",
+     "price": 3677.2,
+     "rr": 1.3,
+     "label": "Pivot P +5",
      "proj": false
     },
     {
@@ -69,12 +35,46 @@
     {
      "price": 3717.7,
      "rr": 3.44,
-     "label": "Pivot R1 +3",
+     "label": "Pivot R1 +4",
      "proj": false
     }
    ],
-   "rr1": 1.09,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.3,
+   "title": "Acquisto su ritracciamento"
+  },
+  {
+   "id": "V",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3736.4,
+   "zone_hi": 3750.0,
+   "trigger": 3750.0,
+   "entry": 3752.7,
+   "stop": 3733.8,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 1.34,
+     "label": "Pivot R2 +3",
+     "proj": false
+    },
+    {
+     "price": 3795.3,
+     "rr": 2.25,
+     "label": "Soglia psicologica 3800 +3",
+     "proj": false
+    },
+    {
+     "price": 3816.2,
+     "rr": 3.36,
+     "label": "Pivot R3 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.34,
+   "title": "Rottura rialzista"
   }
  ]
 }
