@@ -290,6 +290,80 @@
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-15T07:07:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-15T08:22:00+00:00"
+  },
+  {
+   "id": "J",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3778.0,
+   "zone_hi": 3788.9,
+   "trigger": null,
+   "entry": 3783.4,
+   "stop": 3805.1,
+   "risk": 21.7,
+   "targets": [
+    {
+     "price": 3750.0,
+     "rr": 1.54,
+     "label": "Massimo di ieri (PDH) +5",
+     "proj": false
+    },
+    {
+     "price": 3732.6,
+     "rr": 2.35,
+     "label": "Pivot R1 +4",
+     "proj": false
+    },
+    {
+     "price": 3711.6,
+     "rr": 3.31,
+     "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.54,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-15T08:22:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3650.1,
+   "zone_hi": 3655.5,
+   "trigger": null,
+   "entry": 3652.8,
+   "stop": 3633.9,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3673.0,
+     "rr": 1.07,
+     "label": "SMA20 D1",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 2.5,
+     "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    },
+    {
+     "price": 3717.7,
+     "rr": 3.43,
+     "label": "Pivot R1 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.07,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-15T08:22:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]

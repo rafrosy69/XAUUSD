@@ -1,79 +1,79 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T07:57:00+00:00",
- "price": 3708.155,
+ "asof": "2026-12-15T08:22:00+00:00",
+ "price": 3702.605,
  "bias": "Neutrale / laterale",
- "score": 0.025,
+ "score": -0.125,
  "close": "2026-12-15T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "A",
+   "id": "J",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3717.7,
-   "zone_hi": 3732.6,
+   "zone_lo": 3778.0,
+   "zone_hi": 3788.9,
    "trigger": null,
-   "entry": 3725.1,
-   "stop": 3748.8,
-   "risk": 23.6,
+   "entry": 3783.4,
+   "stop": 3805.1,
+   "risk": 21.7,
    "targets": [
     {
-     "price": 3689.6,
-     "rr": 1.5,
-     "label": "Pivot P +6",
-     "proj": false
-    },
-    {
-     "price": 3664.2,
-     "rr": 2.58,
-     "label": "Chiusura di ieri +1",
-     "proj": false
-    },
-    {
-     "price": 3630.5,
-     "rr": 4.0,
-     "label": "Pivot S1 +2",
-     "proj": false
-    }
-   ],
-   "rr1": 1.5,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "H",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3677.2,
-   "zone_hi": 3689.6,
-   "trigger": null,
-   "entry": 3683.4,
-   "stop": 3661.0,
-   "risk": 22.4,
-   "targets": [
-    {
-     "price": 3717.7,
-     "rr": 1.53,
-     "label": "Pivot R1 +4",
-     "proj": false
-    },
-    {
-     "price": 3736.4,
-     "rr": 2.37,
+     "price": 3750.0,
+     "rr": 1.54,
      "label": "Massimo di ieri (PDH) +5",
      "proj": false
     },
     {
-     "price": 3778.0,
-     "rr": 4.22,
-     "label": "Pivot R2 +3",
+     "price": 3732.6,
+     "rr": 2.35,
+     "label": "Pivot R1 +4",
+     "proj": false
+    },
+    {
+     "price": 3711.6,
+     "rr": 3.31,
+     "label": "Soglia psicologica 3700 +4",
      "proj": false
     }
    ],
-   "rr1": 1.53,
+   "rr1": 1.54,
+   "title": "Vendita su resistenza (range)"
+  },
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3650.1,
+   "zone_hi": 3655.5,
+   "trigger": null,
+   "entry": 3652.8,
+   "stop": 3633.9,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3673.0,
+     "rr": 1.07,
+     "label": "SMA20 D1",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 2.5,
+     "label": "Soglia psicologica 3700 +4",
+     "proj": false
+    },
+    {
+     "price": 3717.7,
+     "rr": 3.43,
+     "label": "Pivot R1 +4",
+     "proj": false
+    }
+   ],
+   "rr1": 1.07,
    "title": "Acquisto su supporto (range)"
   }
  ]
