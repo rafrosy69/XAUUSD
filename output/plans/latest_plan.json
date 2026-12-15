@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-15",
- "asof": "2026-12-15T10:53:00+00:00",
- "price": 3702.435,
+ "asof": "2026-12-15T11:18:00+00:00",
+ "price": 3700.535,
  "bias": "Neutrale / laterale",
- "score": -0.125,
+ "score": -0.175,
  "close": "2026-12-15T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -55,7 +55,7 @@
    "risk": 18.9,
    "targets": [
     {
-     "price": 3673.0,
+     "price": 3672.9,
      "rr": 1.07,
      "label": "SMA20 D1",
      "proj": false
