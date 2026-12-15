@@ -253,6 +253,43 @@
    "title": "Rottura ribassista",
    "pub": "2026-12-15T06:17:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-15T07:07:00+00:00"
+  },
+  {
+   "id": "H",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3677.2,
+   "zone_hi": 3689.6,
+   "trigger": null,
+   "entry": 3683.4,
+   "stop": 3661.0,
+   "risk": 22.4,
+   "targets": [
+    {
+     "price": 3717.7,
+     "rr": 1.53,
+     "label": "Pivot R1 +4",
+     "proj": false
+    },
+    {
+     "price": 3736.4,
+     "rr": 2.37,
+     "label": "Massimo di ieri (PDH) +5",
+     "proj": false
+    },
+    {
+     "price": 3778.0,
+     "rr": 4.22,
+     "label": "Pivot R2 +3",
+     "proj": false
+    }
+   ],
+   "rr1": 1.53,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-15T07:07:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
