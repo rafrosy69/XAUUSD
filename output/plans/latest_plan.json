@@ -1,80 +1,74 @@
 {
- "tday": "2026-12-15",
- "asof": "2026-12-15T21:52:00+00:00",
- "price": 3706.145,
- "bias": "Neutrale / laterale",
- "score": -0.125,
- "close": "2026-12-15T22:00:00+00:00",
- "invalidation": null,
+ "tday": "2026-12-16",
+ "asof": "2026-12-15T22:00:00+00:00",
+ "price": 3702.685,
+ "bias": "Ribassista",
+ "score": -0.375,
+ "close": "2026-12-16T22:00:00+00:00",
+ "invalidation": 3755.9,
  "evaluated": false,
  "setups": [
   {
-   "id": "W",
+   "id": "A",
    "type": "fade",
    "dir": -1,
-   "role": "range",
-   "zone_lo": 3778.0,
-   "zone_hi": 3788.9,
+   "role": "con il trend",
+   "zone_lo": 3726.5,
+   "zone_hi": 3740.0,
    "trigger": null,
-   "entry": 3783.4,
-   "stop": 3805.1,
-   "risk": 21.7,
+   "entry": 3733.3,
+   "stop": 3755.9,
+   "risk": 22.6,
    "targets": [
     {
-     "price": 3750.0,
+     "price": 3704.3,
+     "rr": 1.28,
+     "label": "Chiusura di ieri +6",
+     "proj": false
+    },
+    {
+     "price": 3685.2,
+     "rr": 2.13,
+     "label": "Max H4 del 01/12 +4",
+     "proj": false
+    },
+    {
+     "price": 3652.4,
+     "rr": 3.58,
+     "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.28,
+   "title": "Vendita su rimbalzo"
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3672.2,
+   "zone_hi": 3685.2,
+   "trigger": 3672.2,
+   "entry": 3669.6,
+   "stop": 3688.1,
+   "risk": 18.5,
+   "targets": [
+    {
+     "price": 3641.2,
      "rr": 1.54,
-     "label": "Massimo di ieri (PDH) +5",
+     "label": "Min sett. scorsa (PWL)",
      "proj": false
     },
     {
-     "price": 3732.6,
-     "rr": 2.35,
-     "label": "Pivot R1 +4",
-     "proj": false
-    },
-    {
-     "price": 3711.6,
-     "rr": 3.31,
-     "label": "Soglia psicologica 3700 +6",
+     "price": 3607.0,
+     "rr": 3.39,
+     "label": "Soglia psicologica 3600 +1",
      "proj": false
     }
    ],
    "rr1": 1.54,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "U",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3650.0,
-   "zone_hi": 3655.4,
-   "trigger": null,
-   "entry": 3652.7,
-   "stop": 3633.8,
-   "risk": 18.9,
-   "targets": [
-    {
-     "price": 3672.2,
-     "rr": 1.03,
-     "label": "Pivot P +5",
-     "proj": false
-    },
-    {
-     "price": 3700.0,
-     "rr": 2.5,
-     "label": "Soglia psicologica 3700 +6",
-     "proj": false
-    },
-    {
-     "price": 3717.7,
-     "rr": 3.44,
-     "label": "Pivot R1 +4",
-     "proj": false
-    }
-   ],
-   "rr1": 1.03,
-   "title": "Acquisto su supporto (range)"
+   "title": "Rottura ribassista"
   }
  ]
 }
