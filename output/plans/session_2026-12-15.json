@@ -296,7 +296,7 @@
    "id": "J",
    "type": "fade",
    "dir": -1,
-   "role": "con il trend",
+   "role": "range",
    "zone_lo": 3778.0,
    "zone_hi": 3788.9,
    "trigger": null,
@@ -474,6 +474,43 @@
    "rr1": 1.08,
    "title": "Rottura ribassista",
    "pub": "2026-12-15T11:22:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-15T12:39:00+00:00"
+  },
+  {
+   "id": "P",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3650.0,
+   "zone_hi": 3655.4,
+   "trigger": null,
+   "entry": 3652.7,
+   "stop": 3633.8,
+   "risk": 18.9,
+   "targets": [
+    {
+     "price": 3673.2,
+     "rr": 1.09,
+     "label": "SMA20 D1",
+     "proj": false
+    },
+    {
+     "price": 3700.0,
+     "rr": 2.5,
+     "label": "Soglia psicologica 3700 +5",
+     "proj": false
+    },
+    {
+     "price": 3717.7,
+     "rr": 3.44,
+     "label": "Pivot R1 +3",
+     "proj": false
+    }
+   ],
+   "rr1": 1.09,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-15T12:39:00+00:00",
    "official": false,
    "withdrawn": null
   }
