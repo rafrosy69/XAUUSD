@@ -654,7 +654,7 @@
     {
      "price": 3652.4,
      "rr": 1.08,
-     "label": "Minimo di ieri (PDL) +2",
+     "label": "Minimo di ieri (PDL) +1",
      "proj": false
     },
     {
@@ -664,9 +664,9 @@
      "proj": false
     },
     {
-     "price": 3607.0,
-     "rr": 3.03,
-     "label": "Soglia psicologica 3600 +1",
+     "price": 3613.5,
+     "rr": 2.75,
+     "label": "Soglia psicologica 3600 +2",
      "proj": false
     }
    ],
@@ -689,9 +689,9 @@
    "risk": 18.5,
    "targets": [
     {
-     "price": 3607.0,
-     "rr": 2.13,
-     "label": "Soglia psicologica 3600 +1",
+     "price": 3613.5,
+     "rr": 1.79,
+     "label": "Soglia psicologica 3600 +2",
      "proj": false
     },
     {
@@ -701,7 +701,7 @@
      "proj": false
     }
    ],
-   "rr1": 2.13,
+   "rr1": 1.79,
    "title": "Rottura ribassista",
    "pub": "2026-12-16T20:05:00+00:00",
    "official": false,
