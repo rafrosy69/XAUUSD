@@ -6,7 +6,7 @@
  "score": -0.725,
  "close": "2026-12-16T22:00:00+00:00",
  "invalidation": 3755.9,
- "evaluated": false,
+ "evaluated": true,
  "setups": [
   {
    "id": "A",
@@ -69,6 +69,24 @@
    ],
    "rr1": 1.54,
    "title": "Rottura ribassista"
+  }
+ ],
+ "results": [
+  {
+   "id": "A",
+   "title": "Vendita su rimbalzo",
+   "status": "non attivato",
+   "R": 0.0,
+   "entry_px": null,
+   "exit_px": null
+  },
+  {
+   "id": "B",
+   "title": "Rottura ribassista",
+   "status": "stop",
+   "R": -1.0,
+   "entry_px": 3671.475,
+   "exit_px": 3688.1
   }
  ]
 }
