@@ -1,46 +1,47 @@
 # XAU/USD — Briefing intraday · mercoledì 16 dicembre 2026
 
-_Dati aggiornati alle 08:45 del 16/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 12:06 del 16/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3680,6** (−22,1 $ da ieri) · **Trend: Ribassista forte** (−0,78) · ATR D1 106 $ · RSI H1 42
+**Prezzo 3651,1** (−51,6 $ da ieri) · **Trend: Ribassista forte** (−1,00) · ATR D1 106 $ · RSI H1 30
 
 ## In sintesi
-- **Scenari già pubblicati oggi** (piano ufficiale delle 03:03) — A · Vendita su rimbalzo: in attesa; B · Rottura ribassista: **stop** intorno alle 03:55 (−1R).
+- **Scenari già pubblicati oggi** (piano ufficiale delle 03:03) — A · Vendita su rimbalzo: in attesa; B · Rottura ribassista: **stop** intorno alle 03:55 (−1R); D · Rottura ribassista: **posizione aperta** dalle 09:30 a 3669,8, ora +1,1R (punta massima +1,4R), stop 3686,0, T1 3641,2; H · Rottura ribassista: **posizione aperta** dalle 11:30 a 3653,6, ora +0,1R (punta massima +0,2R), stop 3674,4, T1 3630,5.
 - **Come sono finiti gli scenari di ieri (mar 15/12)** — A · Vendita su rimbalzo: chiusa a fine seduta (+0,9R); B · Rottura ribassista: **stop** (−1R); Q · Rottura ribassista (aggiornamento, fuori registro): **stop** (−1R); scenari U e W non attivati.
-- **Contesto di trend: ribassista forte** (punteggio −0,78 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 ribassista, M15 ribassista. Struttura H1: struttura mista.
+- **Contesto di trend: ribassista forte** (punteggio −1,00 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 ribassista, M15 ribassista. Struttura H1: rottura dell'ultimo minimo H1.
 - **Ieri (mar 15/12)**: chiusura a 3702,7 (+1,05%), range 3652,4–3726,5 = 74 $ (70% dell'ATR giornaliero).
-- **Oggi finora**: apertura 3704,1, minimo 3670,2, massimo 3705,8; range 36 $, pari al 31% del range medio giornaliero (ADR20 = 116 $).
-- **Zone chiave** — resistenze: 3689,6–3704,3 · 3711,6–3717,7 · 3726,5–3740,0. Supporti: 3650,0–3652,4 · 3641,2 · 3619,8–3630,5.
+- **Oggi finora**: apertura 3704,1, minimo 3647,7, massimo 3705,8; range 58 $, pari al 50% del range medio giornaliero (ADR20 = 116 $).
+- **Zone chiave** — resistenze: 3670,2–3685,2 · 3689,6–3705,7 · 3726,5–3740,0. Supporti: 3641,2 · 3619,8–3630,5 · 3600,0–3607,0.
 - **Eventi da presidiare (ora di Roma)**: 14:30 Vendite al dettaglio core m/m; 14:30 Vendite al dettaglio m/m.
 
-## Scenari già pubblicati oggi — situazione alle 08:45
-- **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3726,5–3740,0 · stop 3755,9 · T1 3704,3) — **IN ATTESA**. Prezzo d'ingresso 3733,3 non ancora raggiunto (massimo dalla pubblicazione: 3694,4); dista 53 $ dal prezzo attuale.
+## Scenari già pubblicati oggi — situazione alle 12:06
+- **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3726,5–3740,0 · stop 3755,9 · T1 3704,3) — **IN ATTESA**. Prezzo d'ingresso 3733,3 non ancora raggiunto (massimo dalla pubblicazione: 3694,4); dista 82 $ dal prezzo attuale.
 - **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3672,2 · stop 3688,1 · T1 3641,2) — **STOP**. Ingresso alle 03:15 a 3671,5 (chiusura M15 di conferma); rischio 16,6 $/oz. Stop colpito intorno alle 03:55: −1R.
+- **D · Rottura ribassista** (SHORT, aggiornamento delle 08:20 · fuori registro: chiusura M15 sotto 3670,2 · stop 3686,0 · T1 3641,2) — **APERTA**. Ingresso alle 09:30 a 3669,8 (chiusura M15 di conferma); rischio 16,2 $/oz. Miglior prezzo toccato: 3647,7 (+1,4R). Alle 12:06: +1,1R (+18,7 $/oz); mancano 10 $ a T1 e 35 $ allo stop.
+- **H · Rottura ribassista** (SHORT, aggiornamento delle 10:51 · fuori registro: chiusura M15 sotto 3658,6 · stop 3674,4 · T1 3630,5) — **APERTA**. Ingresso alle 11:30 a 3653,6 (chiusura M15 di conferma); rischio 20,8 $/oz. Miglior prezzo toccato: 3649,8 (+0,2R). Alle 12:06: +0,1R (+2,5 $/oz); mancano 21 $ a T1 e 23 $ allo stop.
 - _Il piano ufficiale è quello delle 03:03; esiti secondo le regole meccaniche del registro (uscita a T1, allo stop o a fine seduta, stop mai spostato)._
 
-## Piano operativo (scenari ricalcolati alle 08:45)
-- **A · Vendita su rimbalzo** (SHORT, con il trend): zona 3726,5–3740,0 (centro 3733,3); stop **3755,9** (rischio 22,6 $/oz); T1 3704,3 (1,3R) · T2 3685,2 (2,1R) · T3 3652,4 (3,6R) · raggiungibilità storica 34%.
-- **D · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3670,2 (ingresso ≈ 3667,6); stop **3686,0** (rischio 18,5 $/oz); T1 3641,2 (1,4R) · T2 3607,0 (3,3R) · raggiungibilità storica 85%.
-- **Invalidazione** della lettura ribassista: chiusura H1 sopra 3755,9.
+## Piano operativo (scenari ricalcolati alle 12:06)
+- **F · Vendita su rimbalzo** (SHORT, con il trend): zona 3670,2–3685,2 (centro 3677,7); stop **3701,0** (rischio 23,3 $/oz); T1 3652,4 (1,1R) · T2 3630,5 (2,0R) · T3 3607,0 (3,0R) · raggiungibilità storica 60%.
+- **J · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3649,1 (ingresso ≈ 3646,5); stop **3665,0** (rischio 18,5 $/oz); T1 3607,0 (2,1R) · T2 3502,7 (7,8R) · raggiungibilità storica 96%.
+- **Invalidazione** della lettura ribassista: chiusura H1 sopra 3701,0.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3809,4–3822,9 | Resistenza | Pivot R3, Max H4 del 07/12, Max H1 del 09/12 | ★★ | +128,8 $ | 2% |
-| 3795,3–3801,2 | Resistenza | Soglia psicologica 3800, Max H4 del 08/12, Max H4 del 08/12 | ★★★ | +114,7 $ | 4% |
-| 3778,0–3788,9 | Resistenza | Max H4 del 03/12, Proiezione ADR (max), Max H1 del 09/12 | ★★ | +97,4 $ | 6% |
-| 3747,3–3756,9 | Resistenza | Max settimana in corso, Cifra tonda 3750, Min H4 del 07/12 | ★★★ | +66,7 $ | 17% |
-| 3726,5–3740,0 | Resistenza | Massimo di ieri (PDH), Pivot R1, Chiusura sett. scorsa | ★★★ | +45,9 $ | 34% |
-| 3711,6–3717,7 | Resistenza | Min H4 del 09/12, EMA50 H4, EMA200 H1 | ★★ | +31,0 $ | 49% |
-| 3689,6–3704,3 | Resistenza | Chiusura di ieri, Pivot P, Soglia psicologica 3700 | ★★★ | +9,0 $ | 84% |
-| **3680,6** | **PREZZO** | | | | |
-| 3670,2–3685,2 | Zona attuale | Minimo di oggi, Max H4 del 01/12, Max H4 del 02/12 | ★★★ | 0,0 $ | — |
-| 3661,2 | Supporto | Pivot S1 | ★ | −19,3 $ | 66% |
-| 3650,0–3652,4 | Supporto | Minimo di ieri (PDL), Cifra tonda 3650 | ★★ | −28,2 $ | 55% |
-| 3641,2 | Supporto | Min sett. scorsa (PWL) | ★★ | −39,4 $ | 38% |
-| 3619,8–3630,5 | Supporto | Apertura mese, Pivot S2, Min H4 del 04/12 | ★★ | −50,1 $ | 30% |
-| 3600,0–3607,0 | Supporto | Soglia psicologica 3600, Max H4 del 26/11 | ★★ | −73,5 $ | 19% |
+| 3795,3–3801,2 | Resistenza | Soglia psicologica 3800, Max H4 del 08/12, Max H4 del 08/12 | ★★★ | +144,2 $ | 2% |
+| 3778,0–3788,9 | Resistenza | Max H4 del 03/12, Max H1 del 09/12, Max H1 del 07/12 | ★★ | +126,8 $ | 2% |
+| 3747,3–3756,9 | Resistenza | Max settimana in corso, Cifra tonda 3750, Min H4 del 07/12 | ★★★ | +96,2 $ | 5% |
+| 3726,5–3740,0 | Resistenza | Massimo di ieri (PDH), Pivot R1, Chiusura sett. scorsa | ★★★ | +75,4 $ | 8% |
+| 3689,6–3705,7 | Resistenza | Chiusura di ieri, Pivot P, Soglia psicologica 3700 | ★★★ | +38,5 $ | 33% |
+| 3670,2–3685,2 | Resistenza | Min sessione Asia, Max H4 del 01/12, Max H4 del 02/12 | ★★★ | +19,1 $ | 60% |
+| 3661,2 | Resistenza | Pivot S1 | ★ | +10,1 $ | 82% |
+| 3650,0–3652,4 | Zona attuale | Minimo di ieri (PDL), Minimo di oggi, Cifra tonda 3650 | ★★ | 0,0 $ | — |
+| **3651,1** | **PREZZO** | | | | |
+| 3641,2 | Supporto | Min sett. scorsa (PWL) | ★★ | −9,9 $ | 83% |
+| 3619,8–3630,5 | Supporto | Apertura mese, Pivot S2, Min H4 del 04/12 | ★★ | −20,6 $ | 64% |
+| 3600,0–3607,0 | Supporto | Soglia psicologica 3600, Max H4 del 26/11 | ★★ | −44,1 $ | 32% |
+| 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −148,4 $ | 3% |
 
 ## Agenda (ora di Roma)
 - **14:30** USD · Vendite al dettaglio core m/m (atteso −0,1%, prec. 0,6%)
