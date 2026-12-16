@@ -371,6 +371,43 @@
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-16T13:37:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-16T14:02:00+00:00"
+  },
+  {
+   "id": "M",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3670.2,
+   "zone_hi": 3685.2,
+   "trigger": null,
+   "entry": 3677.7,
+   "stop": 3701.0,
+   "risk": 23.3,
+   "targets": [
+    {
+     "price": 3652.4,
+     "rr": 1.08,
+     "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 2.02,
+     "label": "Apertura mese +3",
+     "proj": false
+    },
+    {
+     "price": 3607.0,
+     "rr": 3.03,
+     "label": "Soglia psicologica 3600 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.08,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-16T14:02:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
