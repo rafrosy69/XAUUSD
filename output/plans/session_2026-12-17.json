@@ -205,6 +205,80 @@
    "pub": "2026-12-17T13:51:00+00:00",
    "official": false,
    "withdrawn": "2026-12-17T15:57:00+00:00"
+  },
+  {
+   "id": "G",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3726.5,
+   "zone_hi": 3740.0,
+   "trigger": null,
+   "entry": 3733.3,
+   "stop": 3755.7,
+   "risk": 22.5,
+   "targets": [
+    {
+     "price": 3711.6,
+     "rr": 0.96,
+     "label": "Massimo di ieri (PDH) +7",
+     "proj": false
+    },
+    {
+     "price": 3689.6,
+     "rr": 1.94,
+     "label": "Max sessione Asia +1",
+     "proj": false
+    },
+    {
+     "price": 3658.5,
+     "rr": 3.33,
+     "label": "Chiusura di ieri +5",
+     "proj": false
+    }
+   ],
+   "rr1": 0.96,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-17T17:20:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "H",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3670.2,
+   "zone_hi": 3685.2,
+   "trigger": null,
+   "entry": 3677.7,
+   "stop": 3654.5,
+   "risk": 23.2,
+   "targets": [
+    {
+     "price": 3700.0,
+     "rr": 0.96,
+     "label": "Massimo di ieri (PDH) +7",
+     "proj": false
+    },
+    {
+     "price": 3726.5,
+     "rr": 2.1,
+     "label": "Chiusura sett. scorsa +4",
+     "proj": false
+    },
+    {
+     "price": 3747.3,
+     "rr": 3.0,
+     "label": "Max settimana in corso +6",
+     "proj": false
+    }
+   ],
+   "rr1": 0.96,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-17T17:20:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
