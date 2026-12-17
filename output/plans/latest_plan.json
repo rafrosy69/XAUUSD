@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-17",
- "asof": "2026-12-17T19:51:00+00:00",
- "price": 3711.135,
+ "asof": "2026-12-17T20:16:00+00:00",
+ "price": 3708.145,
  "bias": "Rialzista",
- "score": 0.425,
+ "score": 0.375,
  "close": "2026-12-17T22:00:00+00:00",
  "invalidation": 3654.5,
  "evaluated": false,
@@ -28,7 +28,7 @@
     },
     {
      "price": 3726.5,
-     "rr": 2.1,
+     "rr": 2.11,
      "label": "Chiusura sett. scorsa +4",
      "proj": false
     },
