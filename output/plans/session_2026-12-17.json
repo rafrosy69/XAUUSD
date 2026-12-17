@@ -241,13 +241,13 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-17T17:20:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-17T17:45:00+00:00"
   },
   {
    "id": "H",
    "type": "fade",
    "dir": 1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3670.2,
    "zone_hi": 3685.2,
    "trigger": null,
@@ -277,6 +277,43 @@
    "rr1": 0.96,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-17T17:20:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "J",
+   "type": "break",
+   "dir": 1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3747.3,
+   "zone_hi": 3756.9,
+   "trigger": 3756.9,
+   "entry": 3759.5,
+   "stop": 3741.2,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3778.0,
+     "rr": 1.01,
+     "label": "Max H4 del 03/12 +2",
+     "proj": false
+    },
+    {
+     "price": 3795.3,
+     "rr": 1.95,
+     "label": "Soglia psicologica 3800 +4",
+     "proj": false
+    },
+    {
+     "price": 3850.0,
+     "rr": 4.94,
+     "label": "Max sett. scorsa (PWH) +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.01,
+   "title": "Rottura rialzista",
+   "pub": "2026-12-17T17:45:00+00:00",
    "official": false,
    "withdrawn": null
   }
