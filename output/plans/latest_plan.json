@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-18",
  "asof": "2026-12-17T22:00:00+00:00",
- "price": 3694.565,
+ "price": 3693.355,
  "bias": "Neutrale / laterale",
  "score": 0.025,
  "close": "2026-12-18T22:00:00+00:00",
@@ -27,9 +27,9 @@
      "proj": false
     },
     {
-     "price": 3704.3,
-     "rr": 2.38,
-     "label": "Chiusura di ieri +6",
+     "price": 3700.0,
+     "rr": 2.59,
+     "label": "Chiusura di ieri +5",
      "proj": false
     },
     {
@@ -47,12 +47,12 @@
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3622.5,
+   "zone_lo": 3622.1,
    "zone_hi": 3630.5,
    "trigger": null,
-   "entry": 3626.5,
-   "stop": 3607.2,
-   "risk": 19.3,
+   "entry": 3626.3,
+   "stop": 3606.8,
+   "risk": 19.5,
    "targets": [
     {
      "price": 3650.0,
@@ -62,14 +62,14 @@
     },
     {
      "price": 3670.2,
-     "rr": 2.27,
+     "rr": 2.26,
      "label": "Max H4 del 01/12 +7",
      "proj": false
     },
     {
-     "price": 3688.8,
-     "rr": 3.24,
-     "label": "Chiusura di ieri +6",
+     "price": 3688.4,
+     "rr": 3.19,
+     "label": "Chiusura di ieri +5",
      "proj": false
     }
    ],
