@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-17",
- "asof": "2026-12-17T18:11:00+00:00",
- "price": 3713.415,
+ "asof": "2026-12-17T18:36:00+00:00",
+ "price": 3707.915,
  "bias": "Rialzista",
- "score": 0.5,
+ "score": 0.425,
  "close": "2026-12-17T22:00:00+00:00",
  "invalidation": 3654.5,
  "evaluated": false,
@@ -23,7 +23,7 @@
     {
      "price": 3700.0,
      "rr": 0.96,
-     "label": "Massimo di ieri (PDH) +7",
+     "label": "Massimo di ieri (PDH) +6",
      "proj": false
     },
     {
