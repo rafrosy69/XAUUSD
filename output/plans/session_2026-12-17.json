@@ -137,6 +137,43 @@
    "pub": "2026-12-17T10:29:00+00:00",
    "official": false,
    "withdrawn": "2026-12-17T11:46:00+00:00"
+  },
+  {
+   "id": "E",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3670.2,
+   "zone_hi": 3685.2,
+   "trigger": null,
+   "entry": 3677.7,
+   "stop": 3654.5,
+   "risk": 23.2,
+   "targets": [
+    {
+     "price": 3700.0,
+     "rr": 0.96,
+     "label": "Massimo di ieri (PDH) +6",
+     "proj": false
+    },
+    {
+     "price": 3726.5,
+     "rr": 2.1,
+     "label": "Chiusura sett. scorsa +4",
+     "proj": false
+    },
+    {
+     "price": 3747.3,
+     "rr": 3.0,
+     "label": "Max settimana in corso +6",
+     "proj": false
+    }
+   ],
+   "rr1": 0.96,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-17T13:01:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
