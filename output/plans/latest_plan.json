@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-17",
- "asof": "2026-12-17T15:07:00+00:00",
- "price": 3663.868,
+ "asof": "2026-12-17T15:32:00+00:00",
+ "price": 3668.955,
  "bias": "Ribassista forte",
  "score": -0.775,
  "close": "2026-12-17T22:00:00+00:00",
@@ -64,12 +64,6 @@
      "price": 3570.6,
      "rr": 4.19,
      "label": "Pivot S2 +1",
-     "proj": false
-    },
-    {
-     "price": 3502.7,
-     "rr": 7.9,
-     "label": "Soglia psicologica 3500 +1",
      "proj": false
     }
    ],
