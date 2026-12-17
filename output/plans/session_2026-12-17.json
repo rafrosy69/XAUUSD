@@ -174,6 +174,37 @@
    "pub": "2026-12-17T13:01:00+00:00",
    "official": false,
    "withdrawn": "2026-12-17T13:26:00+00:00"
+  },
+  {
+   "id": "F",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3650.0,
+   "zone_hi": 3658.5,
+   "trigger": 3650.0,
+   "entry": 3647.4,
+   "stop": 3665.7,
+   "risk": 18.3,
+   "targets": [
+    {
+     "price": 3613.5,
+     "rr": 1.85,
+     "label": "Minimo di ieri (PDL) +3",
+     "proj": false
+    },
+    {
+     "price": 3570.6,
+     "rr": 4.19,
+     "label": "Pivot S2 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.85,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-17T13:51:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
