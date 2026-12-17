@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-18",
- "asof": "2026-12-17T23:17:00+00:00",
- "price": 3693.89,
+ "asof": "2026-12-17T23:40:00+00:00",
+ "price": 3691.195,
  "bias": "Neutrale / laterale",
- "score": 0.025,
+ "score": -0.025,
  "close": "2026-12-18T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -29,7 +29,7 @@
     {
      "price": 3700.0,
      "rr": 2.59,
-     "label": "Chiusura di ieri +7",
+     "label": "Chiusura di ieri +8",
      "proj": false
     },
     {
@@ -69,7 +69,7 @@
     {
      "price": 3688.4,
      "rr": 3.19,
-     "label": "Chiusura di ieri +7",
+     "label": "Chiusura di ieri +8",
      "proj": false
     }
    ],
