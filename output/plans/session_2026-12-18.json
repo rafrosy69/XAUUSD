@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-18",
- "official_asof": "2026-12-18T00:07:00+00:00",
+ "official_asof": "2026-12-18T00:33:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -23,19 +23,19 @@
     {
      "price": 3700.0,
      "rr": 2.59,
-     "label": "Chiusura di ieri +8",
+     "label": "Chiusura di ieri +7",
      "proj": false
     },
     {
      "price": 3685.2,
      "rr": 3.33,
-     "label": "Max H4 del 01/12 +7",
+     "label": "Minimo di oggi +8",
      "proj": false
     }
    ],
    "rr1": 1.27,
    "title": "Vendita su resistenza (range)",
-   "pub": "2026-12-18T00:07:00+00:00",
+   "pub": "2026-12-18T00:33:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -60,19 +60,19 @@
     {
      "price": 3670.2,
      "rr": 2.26,
-     "label": "Max H4 del 01/12 +7",
+     "label": "Minimo di oggi +8",
      "proj": false
     },
     {
      "price": 3688.4,
      "rr": 3.19,
-     "label": "Chiusura di ieri +8",
+     "label": "Chiusura di ieri +7",
      "proj": false
     }
    ],
    "rr1": 1.22,
    "title": "Acquisto su supporto (range)",
-   "pub": "2026-12-18T00:07:00+00:00",
+   "pub": "2026-12-18T00:33:00+00:00",
    "official": true,
    "withdrawn": null
   }
