@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-18",
- "asof": "2026-12-18T14:14:00+00:00",
- "price": 3636.915,
+ "asof": "2026-12-18T14:39:00+00:00",
+ "price": 3634.145,
  "bias": "Ribassista forte",
  "score": -1.0,
  "close": "2026-12-18T22:00:00+00:00",
@@ -23,7 +23,7 @@
     {
      "price": 3630.5,
      "rr": 1.2,
-     "label": "Apertura mese +2",
+     "label": "Apertura mese +3",
      "proj": false
     },
     {
