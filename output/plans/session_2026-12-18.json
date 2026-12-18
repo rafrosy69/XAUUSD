@@ -229,7 +229,7 @@
    "title": "Rottura ribassista",
    "pub": "2026-12-18T14:14:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-18T16:20:00+00:00"
   },
   {
    "id": "H",
@@ -297,7 +297,7 @@
    "title": "Vendita su rimbalzo",
    "pub": "2026-12-18T15:29:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-18T16:20:00+00:00"
   }
  ]
 }
