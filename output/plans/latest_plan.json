@@ -1,80 +1,74 @@
 {
  "tday": "2026-12-18",
- "asof": "2026-12-18T02:14:00+00:00",
- "price": 3698.66,
- "bias": "Rialzista",
- "score": 0.325,
+ "asof": "2026-12-18T02:39:00+00:00",
+ "price": 3679.865,
+ "bias": "Ribassista forte",
+ "score": -0.675,
  "close": "2026-12-18T22:00:00+00:00",
- "invalidation": 3606.8,
+ "invalidation": 3772.2,
  "evaluated": false,
  "setups": [
   {
    "id": "A",
    "type": "fade",
-   "dir": 1,
+   "dir": -1,
    "role": "con il trend",
-   "zone_lo": 3622.1,
-   "zone_hi": 3630.5,
+   "zone_lo": 3747.3,
+   "zone_hi": 3756.9,
    "trigger": null,
-   "entry": 3626.3,
-   "stop": 3606.8,
-   "risk": 19.5,
+   "entry": 3752.1,
+   "stop": 3772.2,
+   "risk": 20.1,
    "targets": [
     {
-     "price": 3650.0,
-     "rr": 1.22,
-     "label": "Minimo di ieri (PDL) +4",
+     "price": 3726.5,
+     "rr": 1.27,
+     "label": "Massimo di ieri (PDH) +5",
      "proj": false
     },
     {
-     "price": 3670.2,
-     "rr": 2.26,
-     "label": "Minimo di oggi +7",
-     "proj": false
-    },
-    {
-     "price": 3688.4,
-     "rr": 3.19,
+     "price": 3700.0,
+     "rr": 2.59,
      "label": "Chiusura di ieri +7",
+     "proj": false
+    },
+    {
+     "price": 3685.2,
+     "rr": 3.33,
+     "label": "Minimo di oggi +7",
      "proj": false
     }
    ],
-   "rr1": 1.22,
-   "title": "Acquisto su ritracciamento"
+   "rr1": 1.27,
+   "title": "Vendita su rimbalzo"
   },
   {
    "id": "B",
    "type": "break",
-   "dir": 1,
+   "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3711.6,
-   "zone_hi": 3726.5,
-   "trigger": 3726.5,
-   "entry": 3729.0,
-   "stop": 3711.2,
+   "zone_lo": 3650.0,
+   "zone_hi": 3660.9,
+   "trigger": 3650.0,
+   "entry": 3647.5,
+   "stop": 3665.3,
    "risk": 17.8,
    "targets": [
     {
-     "price": 3747.3,
-     "rr": 1.02,
-     "label": "Max settimana in corso +6",
+     "price": 3630.5,
+     "rr": 0.95,
+     "label": "Apertura mese +2",
      "proj": false
     },
     {
-     "price": 3778.0,
-     "rr": 2.74,
-     "label": "Pivot R3 +3",
-     "proj": false
-    },
-    {
-     "price": 3795.3,
-     "rr": 3.71,
-     "label": "Soglia psicologica 3800 +4",
+     "price": 3613.5,
+     "rr": 1.91,
+     "label": "Min settimana in corso +3",
      "proj": false
     }
    ],
-   "rr1": 1.02,
-   "title": "Rottura rialzista"
+   "rr1": 0.95,
+   "title": "Rottura ribassista"
   }
  ]
 }
