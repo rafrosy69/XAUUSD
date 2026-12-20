@@ -11,6 +11,7 @@ _Dati aggiornati alle 23:00 del 18/12 (ora di Roma). Prezzi spot, lato bid._
 - **Settimana chiusa a 3657,1: −1,96%** rispetto ai 3730,3 del venerdì precedente; massimo 3747,4, minimo 3613,5 (escursione di 134 $).
 - **Mercato chiuso**: riapre lunedì 21/12 alle 00:00 (ora di Roma). Livelli e scenari valgono per la prossima seduta; un'apertura in gap può scavalcarli.
 - **Zone chiave** — resistenze: 3665,6–3679,7 · 3685,2–3689,5 · 3700,0–3704,3. Supporti: 3619,0–3630,5 · 3600,0–3613,5 · 3580,8–3587,2.
+- **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
 ## Piano operativo (scenari condizionali)
 - **A · Vendita su rimbalzo** (SHORT, con il trend): zona 3700,1–3705,1 (centro 3702,6); stop **3720,2** (rischio 17,6 $/oz); T1 3679,7 (1,3R) · T2 3660,9 (2,4R) · T3 3630,5 (4,1R) · raggiungibilità storica 46%.
@@ -35,6 +36,12 @@ _Dati aggiornati alle 23:00 del 18/12 (ora di Roma). Prezzi spot, lato bid._
 | 3600,0–3613,5 | Supporto | Min sett. scorsa (PWL), Soglia psicologica 3600, Max H4 del 26/11 | ★★★ | −43,6 $ | 44% |
 | 3580,8–3587,2 | Supporto | Pivot S2, Min H4 del 01/12 | ★★ | −69,9 $ | 27% |
 | 3500,0–3502,7 | Supporto | Soglia psicologica 3500, Min D1 del 20/11 | ★★ | −154,4 $ | 5% |
+
+## Agenda di lun 21/12 e della settimana (ora di Roma)
+- _mar 22/12 16:00_ USD · Fiducia dei consumatori (Conference Board) (atteso 101,6, prec. 103,3)
+- _mer 23/12 14:30_ USD · Indice PCE core m/m (atteso 0,2%, prec. 0,3%)
+- _mer 23/12 14:30_ USD · Final GDP q/q (atteso 4,3%, prec. 4,3%)
+- _mer 23/12 14:30_ USD · Final GDP Price Index q/q (atteso 1,9%, prec. 1,9%)
 
 ## Scenari della seduta precedente (ven 18/12): esito finale
 - **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3747,3–3756,9 · stop 3772,2 · T1 3726,5) — **NON ATTIVATO**. Nessun ingresso entro il termine delle 21:00: scaduto senza operazioni.
