@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-21",
- "asof": "2026-12-21T04:16:00+00:00",
- "price": 3655.005,
- "bias": "Ribassista forte",
- "score": -0.875,
+ "asof": "2026-12-21T04:41:00+00:00",
+ "price": 3663.175,
+ "bias": "Ribassista",
+ "score": -0.475,
  "close": "2026-12-21T22:00:00+00:00",
  "invalidation": 3720.2,
  "evaluated": false,
