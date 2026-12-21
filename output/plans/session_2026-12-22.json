@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-22",
- "official_asof": "2026-12-21T23:07:00+00:00",
+ "official_asof": "2026-12-21T23:32:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.37,
    "title": "Vendita su rimbalzo",
-   "pub": "2026-12-21T23:07:00+00:00",
+   "pub": "2026-12-21T23:32:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -66,7 +66,7 @@
    ],
    "rr1": 1.96,
    "title": "Rottura ribassista",
-   "pub": "2026-12-21T23:07:00+00:00",
+   "pub": "2026-12-21T23:32:00+00:00",
    "official": true,
    "withdrawn": null
   }
