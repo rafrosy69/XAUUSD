@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-22",
- "asof": "2026-12-22T17:55:00+00:00",
- "price": 3588.565,
+ "asof": "2026-12-22T18:21:00+00:00",
+ "price": 3589.565,
  "bias": "Ribassista forte",
  "score": -0.9,
  "close": "2026-12-22T22:00:00+00:00",
@@ -27,6 +27,12 @@
      "proj": false
     },
     {
+     "price": 3570.6,
+     "rr": 2.09,
+     "label": "Pivot S2 +2",
+     "proj": false
+    },
+    {
      "price": 3502.7,
      "rr": 5.51,
      "label": "Soglia psicologica 3500 +1",
@@ -37,25 +43,25 @@
    "title": "Vendita su rimbalzo"
   },
   {
-   "id": "R",
+   "id": "S",
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3586.0,
-   "zone_hi": 3590.9,
-   "trigger": 3586.0,
-   "entry": 3583.5,
-   "stop": 3600.8,
+   "zone_lo": 3561.8,
+   "zone_hi": 3570.6,
+   "trigger": 3561.8,
+   "entry": 3559.3,
+   "stop": 3576.7,
    "risk": 17.3,
    "targets": [
     {
      "price": 3514.4,
-     "rr": 3.99,
+     "rr": 2.6,
      "label": "Pivot S3 +1",
      "proj": false
     }
    ],
-   "rr1": 3.99,
+   "rr1": 2.6,
    "title": "Rottura ribassista"
   }
  ]
