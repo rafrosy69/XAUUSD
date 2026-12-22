@@ -324,6 +324,68 @@
    "pub": "2026-12-22T13:42:00+00:00",
    "official": false,
    "withdrawn": null
+  },
+  {
+   "id": "M",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3699.7,
+   "zone_hi": 3704.6,
+   "trigger": null,
+   "entry": 3702.2,
+   "stop": 3719.5,
+   "risk": 17.3,
+   "targets": [
+    {
+     "price": 3685.2,
+     "rr": 0.98,
+     "label": "Max H4 del 01/12 +5",
+     "proj": false
+    },
+    {
+     "price": 3670.2,
+     "rr": 1.84,
+     "label": "Pivot R1 +6",
+     "proj": false
+    },
+    {
+     "price": 3652.4,
+     "rr": 2.87,
+     "label": "Pivot P +4",
+     "proj": false
+    }
+   ],
+   "rr1": 0.98,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-22T14:58:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "N",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3586.0,
+   "zone_hi": 3590.9,
+   "trigger": 3586.0,
+   "entry": 3583.5,
+   "stop": 3600.8,
+   "risk": 17.3,
+   "targets": [
+    {
+     "price": 3514.4,
+     "rr": 3.99,
+     "label": "Pivot S3 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 3.99,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-22T14:58:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
