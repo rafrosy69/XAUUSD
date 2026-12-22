@@ -385,6 +385,62 @@
    "title": "Rottura ribassista",
    "pub": "2026-12-22T14:58:00+00:00",
    "official": false,
+   "withdrawn": "2026-12-22T17:29:00+00:00"
+  },
+  {
+   "id": "P",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3607.0,
+   "zone_hi": 3617.1,
+   "trigger": null,
+   "entry": 3612.1,
+   "stop": 3631.9,
+   "risk": 19.9,
+   "targets": [
+    {
+     "price": 3589.5,
+     "rr": 1.14,
+     "label": "Pivot S1 +2",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 5.51,
+     "label": "Soglia psicologica 3500 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.14,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-22T17:29:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "Q",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3568.1,
+   "zone_hi": 3573.1,
+   "trigger": 3568.1,
+   "entry": 3565.7,
+   "stop": 3583.0,
+   "risk": 17.3,
+   "targets": [
+    {
+     "price": 3514.4,
+     "rr": 2.96,
+     "label": "Pivot S3 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 2.96,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-22T17:29:00+00:00",
+   "official": false,
    "withdrawn": null
   }
  ]
