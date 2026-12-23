@@ -162,6 +162,37 @@
    "pub": "2026-12-23T06:40:00+00:00",
    "official": false,
    "withdrawn": null
+  },
+  {
+   "id": "F",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3598.7,
+   "zone_hi": 3613.5,
+   "trigger": 3598.7,
+   "entry": 3596.3,
+   "stop": 3613.2,
+   "risk": 16.9,
+   "targets": [
+    {
+     "price": 3570.6,
+     "rr": 1.52,
+     "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    },
+    {
+     "price": 3505.7,
+     "rr": 5.37,
+     "label": "Soglia psicologica 3500 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.52,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-23T09:35:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
