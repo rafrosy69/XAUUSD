@@ -1,0 +1,51 @@
+# XAU/USD — Briefing intraday · mercoledì 23 dicembre 2026
+
+_Dati aggiornati alle 02:05 del 23/12 (ora di Roma). Prezzi spot, lato bid._
+
+**Prezzo 3603,2** (+4,4 $ da ieri) · **Trend: Ribassista** (−0,45) · ATR D1 96 $ · RSI H1 49
+
+## In sintesi
+- **Come sono finiti gli scenari di ieri (mar 22/12)** — B · Rottura ribassista: **T1 raggiunto** (+1,9R); G · Rottura ribassista (aggiornamento, fuori registro): **stop** (−1R); L · Vendita su rimbalzo (aggiornamento, fuori registro): **T1 raggiunto** (+1,1R); scenari A, S e T non attivati.
+- **Contesto di trend: ribassista** (punteggio −0,45 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 moderatamente ribassista, M15 rialzista. Struttura H1: massimi e minimi decrescenti.
+- **Ieri (mar 22/12)**: chiusura a 3598,7 (−0,51%), range 3567,7–3629,7 = 62 $ (64% dell'ATR giornaliero).
+- **Oggi finora**: apertura 3601,4, minimo 3599,3, massimo 3610,0; range 11 $, pari al 11% del range medio giornaliero (ADR20 = 101 $).
+- **Zone chiave** — resistenze: 3621,7–3630,5 · 3641,2–3655,6 · 3657,1–3660,9. Supporti: 3567,7–3570,6 · 3500,0–3505,7.
+- **Eventi da presidiare (ora di Roma)**: 14:30 Indice PCE core m/m; 14:30 Final GDP q/q; 14:30 Final GDP Price Index q/q.
+
+## Piano operativo (scenari condizionali)
+- **A · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3598,7 (ingresso ≈ 3596,3); stop **3613,2** (rischio 16,9 $/oz); T1 3570,6 (1,5R) · T2 3505,7 (5,4R) · raggiungibilità storica 91%.
+
+## Livelli chiave
+
+| Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
+|---|---|---|---|---|---|
+| 3747,3–3750,0 | Resistenza | Max sett. scorsa (PWH), Cifra tonda 3750, Min H4 del 07/12 | ★★★ | +144,1 $ | 3% |
+| 3700,0–3704,3 | Resistenza | Soglia psicologica 3700, Max D1 del 30/11, Proiezione ADR (max) | ★★ | +96,8 $ | 8% |
+| 3685,2–3691,8 | Resistenza | Max settimana in corso, Pivot R3, Max H4 del 27/11 | ★★★ | +82,0 $ | 12% |
+| 3670,2–3679,7 | Resistenza | Max H4 del 01/12, Max H4 del 02/12, SMA20 D1 | ★★★ | +67,1 $ | 17% |
+| 3657,1–3660,9 | Resistenza | Chiusura sett. scorsa, Pivot R2, Min H4 del 17/12 | ★★★ | +53,9 $ | 28% |
+| 3641,2–3655,6 | Resistenza | Apertura settimana, Cifra tonda 3650, Min D1 del 11/12 | ★★★ | +38,0 $ | 43% |
+| 3621,7–3630,5 | Resistenza | Massimo di ieri (PDH), Apertura mese, Min H4 del 18/12 | ★★★ | +18,5 $ | 67% |
+| 3598,7–3613,5 | Zona attuale | Pivot P, Min sett. scorsa (PWL), Soglia psicologica 3600 | ★★★ | 0,0 $ | — |
+| **3603,2** | **PREZZO** | | | | |
+| 3587,2 | Supporto | Min H4 del 01/12 | ★ | −16,0 $ | 72% |
+| 3567,7–3570,6 | Supporto | Minimo di ieri (PDL), Min D1 del 02/12 | ★★★ | −32,5 $ | 53% |
+| 3500,0–3505,7 | Supporto | Soglia psicologica 3500, Pivot S3, Min D1 del 20/11 | ★★★ | −97,5 $ | 14% |
+
+## Agenda (ora di Roma)
+- **14:30** USD · Indice PCE core m/m (atteso 0,2%, prec. 0,3%)
+- **14:30** USD · Final GDP q/q (atteso 4,3%, prec. 4,3%)
+- **14:30** USD · Final GDP Price Index q/q (atteso 1,9%, prec. 1,9%)
+
+## Scenari della seduta precedente (mar 22/12): esito finale
+- **A · Vendita su rimbalzo** (SHORT, piano ufficiale: zona 3639,7–3652,4 · stop 3667,3 · T1 3617,1) — **NON ATTIVATO**. Nessun ingresso entro il termine delle 21:00: scaduto senza operazioni.
+- **B · Rottura ribassista** (SHORT, piano ufficiale: chiusura M15 sotto 3607,0 · stop 3621,9 · T1 3570,6) — **TARGET 1**. Ingresso alle 05:15 a 3604,2 (chiusura M15 di conferma); rischio 17,7 $/oz. T1 raggiunto intorno alle 14:00: +1,9R.
+- **G · Rottura ribassista** (SHORT, aggiornamento delle 07:40 · fuori registro: chiusura M15 sotto 3586,0 · stop 3600,8 · T1 3514,4) — **STOP**. Ingresso alle 11:15 a 3585,6 (chiusura M15 di conferma); rischio 15,2 $/oz. Stop colpito intorno alle 15:40: −1R. Prima dello stop il prezzo era arrivato a 3567,7 (+1,2R).
+- **L · Vendita su rimbalzo** (SHORT, aggiornamento delle 14:42 · fuori registro: zona 3607,0–3617,1 · stop 3631,9 · T1 3589,5) — **TARGET 1**. Ingresso alle 15:45 a 3612,1 (ordine a centro zona); rischio 19,8 $/oz. T1 raggiunto intorno alle 18:25: +1,1R.
+- **S · Rottura ribassista** (SHORT, aggiornamento delle 19:21 · fuori registro: chiusura M15 sotto 3561,8 · stop 3576,7 · T1 3514,4) — **NON ATTIVATO**. Nessun ingresso entro il termine delle 21:00: scaduto senza operazioni.
+- **T · Vendita su rimbalzo** (SHORT, aggiornamento delle 20:12 · fuori registro: zona 3607,0–3621,7 · stop 3636,5 · T1 3589,5) — **NON ATTIVATO**. Nessun ingresso entro il termine delle 21:00: scaduto senza operazioni.
+
+## Verifica delle regole
+Replica meccanica su 250 sedute: 221 operazioni attivate, 38% in utile, 58% in stop, risultato medio −0,10R (±0,08), prima dei costi. Il trend delle 08:00 ha anticipato la direzione della seduta nel 49% dei casi. Gli scenari sono una mappa a rischio definito, non un sistema con vantaggio statistico dimostrato.
+
+_Analisi informativa automatica, non consulenza finanziaria. Il trading con leva comporta un rischio elevato di perdita._
