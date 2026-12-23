@@ -6,7 +6,7 @@
  "score": -0.45,
  "close": "2026-12-23T22:00:00+00:00",
  "invalidation": null,
- "evaluated": false,
+ "evaluated": true,
  "setups": [
   {
    "id": "A",
@@ -35,6 +35,16 @@
    ],
    "rr1": 1.52,
    "title": "Rottura ribassista"
+  }
+ ],
+ "results": [
+  {
+   "id": "A",
+   "title": "Rottura ribassista",
+   "status": "stop",
+   "R": -1.0,
+   "entry_px": 3598.455,
+   "exit_px": 3613.2
   }
  ]
 }
