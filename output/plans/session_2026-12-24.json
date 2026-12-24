@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-24",
- "official_asof": "2026-12-24T03:38:00+00:00",
+ "official_asof": "2026-12-24T04:03:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.04,
    "title": "Vendita su resistenza (range)",
-   "pub": "2026-12-24T03:38:00+00:00",
+   "pub": "2026-12-24T04:03:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -72,7 +72,7 @@
    ],
    "rr1": 1.91,
    "title": "Acquisto su supporto (range)",
-   "pub": "2026-12-24T03:38:00+00:00",
+   "pub": "2026-12-24T04:03:00+00:00",
    "official": true,
    "withdrawn": null
   }
