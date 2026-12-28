@@ -1,13 +1,47 @@
 {
  "tday": "2026-12-28",
- "asof": "2026-12-28T13:18:00+00:00",
- "price": 3590.338,
+ "asof": "2026-12-28T13:43:00+00:00",
+ "price": 3593.649,
  "bias": "Ribassista forte",
  "score": -0.85,
  "close": "2026-12-28T22:00:00+00:00",
  "invalidation": 3627.1,
  "evaluated": false,
  "setups": [
+  {
+   "id": "K",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3606.5,
+   "zone_hi": 3613.5,
+   "trigger": null,
+   "entry": 3610.0,
+   "stop": 3627.1,
+   "risk": 17.1,
+   "targets": [
+    {
+     "price": 3587.2,
+     "rr": 1.33,
+     "label": "Pivot S2 +4",
+     "proj": false
+    },
+    {
+     "price": 3570.6,
+     "rr": 2.29,
+     "label": "Min sett. scorsa (PWL) +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 6.26,
+     "label": "Soglia psicologica 3500 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.33,
+   "title": "Vendita su rimbalzo"
+  },
   {
    "id": "J",
    "type": "break",
