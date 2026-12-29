@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-29",
- "asof": "2026-12-28T23:37:00+00:00",
- "price": 3603.085,
+ "asof": "2026-12-29T00:03:00+00:00",
+ "price": 3605.475,
  "bias": "Ribassista",
- "score": -0.5,
+ "score": -0.325,
  "close": "2026-12-29T22:00:00+00:00",
  "invalidation": 3643.8,
  "evaluated": false,
@@ -23,7 +23,7 @@
     {
      "price": 3607.0,
      "rr": 1.07,
-     "label": "Pivot P +5",
+     "label": "Pivot P +4",
      "proj": false
     },
     {
@@ -57,7 +57,7 @@
     {
      "price": 3514.4,
      "rr": 3.22,
-     "label": "Min H4 del 20/11",
+     "label": "Min H4 del 20/11 +1",
      "proj": false
     }
    ],
