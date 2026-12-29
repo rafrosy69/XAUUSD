@@ -1,42 +1,43 @@
 # XAU/USD — Briefing intraday · martedì 29 dicembre 2026
 
-_Dati aggiornati alle 12:12 del 29/12 (ora di Roma). Prezzi spot, lato bid._
+_Dati aggiornati alle 15:32 del 29/12 (ora di Roma). Prezzi spot, lato bid._
 
-**Prezzo 3595,3** (+2,2 $ da ieri) · **Trend: Ribassista forte** (−0,75) · ATR D1 89 $ · RSI H1 43
+**Prezzo 3586,5** (−6,6 $ da ieri) · **Trend: Ribassista forte** (−0,90) · ATR D1 89 $ · RSI H1 37
 
 ## In sintesi
 - **Scenari già pubblicati oggi** (piano ufficiale delle 08:57) — A · Vendita su resistenza (range): in attesa.
 - **Come sono finiti gli scenari di ieri (lun 28/12)** — B · Rottura ribassista: **stop** (−1R); C · Vendita su rimbalzo (aggiornamento, fuori registro): **T1 raggiunto** (+1,3R); E · Rottura ribassista (aggiornamento, fuori registro): **T1 raggiunto** (+1,0R); H · Rottura ribassista (aggiornamento, fuori registro): chiusa a fine seduta (0,0R); scenari A, J e K non attivati.
-- **Contesto di trend: ribassista forte** (punteggio −0,75 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 ribassista, M15 moderatamente ribassista. Struttura H1: struttura mista.
+- **Contesto di trend: ribassista forte** (punteggio −0,90 su una scala da −1 a +1). Per timeframe: D1 ribassista, H4 ribassista, H1 ribassista, M15 ribassista. Struttura H1: massimi e minimi decrescenti.
 - **Ieri (lun 28/12)**: chiusura a 3593,1 (−1,17%), range 3581,5–3643,2 = 62 $ (69% dell'ATR giornaliero).
-- **Oggi finora**: apertura 3589,7, minimo 3584,1, massimo 3623,9; range 40 $, pari al 43% del range medio giornaliero (ADR20 = 92 $).
-- **Zone chiave** — resistenze: 3600,0–3607,0 · 3621,2–3630,5 · 3635,7–3643,8. Supporti: 3581,5–3593,1 · 3567,7–3570,6 · 3500,0–3506,9.
+- **Oggi finora**: apertura 3589,7, minimo 3583,4, massimo 3623,9; range 41 $, pari al 44% del range medio giornaliero (ADR20 = 92 $).
+- **Zone chiave** — resistenze: 3600,0–3607,0 · 3621,2–3630,5 · 3635,7–3643,8. Supporti: 3567,7–3570,6 · 3500,0–3506,9.
 - **Agenda**: nessun evento USA di rilievo nelle prossime ore della seduta.
 
-## Scenari già pubblicati oggi — situazione alle 12:12
-- **A · Vendita su resistenza (range)** (SHORT, piano ufficiale: zona 3621,7–3630,5 · stop 3643,8 · T1 3607,0) — **IN ATTESA**. Prezzo d'ingresso 3626,1 non ancora raggiunto (massimo dalla pubblicazione: 3623,9); dista 31 $ dal prezzo attuale.
+## Scenari già pubblicati oggi — situazione alle 15:32
+- **A · Vendita su resistenza (range)** (SHORT, piano ufficiale: zona 3621,7–3630,5 · stop 3643,8 · T1 3607,0) — **IN ATTESA**. Prezzo d'ingresso 3626,1 non ancora raggiunto (massimo dalla pubblicazione: 3623,9); dista 40 $ dal prezzo attuale.
 - _Il piano ufficiale è quello delle 08:57; esiti secondo le regole meccaniche del registro (uscita a T1, allo stop o a fine seduta, stop mai spostato)._
 
-## Piano operativo (scenari ricalcolati alle 12:12)
-- **D · Vendita su rimbalzo** (SHORT, con il trend): zona 3621,2–3630,5 (centro 3625,8); stop **3643,8** (rischio 18,0 $/oz); T1 3607,0 (1,0R) · T2 3593,1 (1,8R) · T3 3570,6 (3,1R) · raggiungibilità storica 42%.
-- **E · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3566,6 (ingresso ≈ 3564,4); stop **3580,0** (rischio 15,6 $/oz); T1 3514,4 (3,2R) · raggiungibilità storica 44%.
+## Piano operativo (scenari ricalcolati alle 15:32)
+- **D · Vendita su rimbalzo** (SHORT, con il trend): zona 3621,2–3630,5 (centro 3625,8); stop **3643,8** (rischio 18,0 $/oz); T1 3607,0 (1,0R) · T2 3593,1 (1,8R) · T3 3570,6 (3,1R) · raggiungibilità storica 22%.
+- **E · Rottura ribassista** (SHORT, con il trend · rottura): chiusura M15 sotto 3566,6 (ingresso ≈ 3564,4); stop **3580,0** (rischio 15,6 $/oz); T1 3514,4 (3,2R) · raggiungibilità storica 55%.
 - **Invalidazione** della lettura ribassista: chiusura H1 sopra 3643,8.
 
 ## Livelli chiave
 
 | Zona | Tipo | Cosa c'è | Forza | Distanza | Tocco oggi |
 |---|---|---|---|---|---|
-| 3700,0–3704,3 | Resistenza | Soglia psicologica 3700, Max D1 del 30/11 | ★★ | +104,7 $ | 2% |
-| 3677,2–3690,0 | Resistenza | Max sett. scorsa (PWH), Max H4 del 01/12, Max H4 del 02/12 | ★★★ | +82,0 $ | 4% |
-| 3650,0–3652,4 | Resistenza | Cifra tonda 3650, Min H4 del 15/12 | ★★ | +54,7 $ | 12% |
-| 3635,7–3643,8 | Resistenza | Massimo di ieri (PDH), Chiusura sett. scorsa, Apertura settimana | ★★★ | +40,5 $ | 22% |
-| 3621,2–3630,5 | Resistenza | Pivot R1, Apertura mese, Max sessione Asia | ★★★ | +25,9 $ | 42% |
-| 3613,5 | Resistenza | Min D1 del 16/12 | ★ | +18,2 $ | 55% |
-| 3600,0–3607,0 | Resistenza | Pivot P, Soglia psicologica 3600, Max H4 del 26/11 | ★★★ | +4,7 $ | 90% |
-| **3595,3** | **PREZZO** | | | | |
-| 3581,5–3593,1 | Supporto | Minimo di ieri (PDL), Chiusura di ieri, Min sessione Asia | ★★★ | −2,2 $ | 96% |
-| 3567,7–3570,6 | Supporto | Pivot S1, Min sett. scorsa (PWL), Min D1 del 02/12 | ★★★ | −24,6 $ | 48% |
-| 3500,0–3506,9 | Supporto | Soglia psicologica 3500, Pivot S3, Min D1 del 20/11 | ★★★ | −88,4 $ | 6% |
+| 3700,0–3704,3 | Resistenza | Soglia psicologica 3700, Max D1 del 30/11 | ★★ | +113,5 $ | 1% |
+| 3677,2–3690,0 | Resistenza | Max sett. scorsa (PWH), Max H4 del 01/12, Max H4 del 02/12 | ★★★ | +90,7 $ | 2% |
+| 3650,0–3652,4 | Resistenza | Cifra tonda 3650, Min H4 del 15/12 | ★★ | +63,5 $ | 5% |
+| 3635,7–3643,8 | Resistenza | Massimo di ieri (PDH), Chiusura sett. scorsa, Apertura settimana | ★★★ | +49,2 $ | 10% |
+| 3621,2–3630,5 | Resistenza | Pivot R1, Apertura mese, Max sessione Asia | ★★★ | +34,7 $ | 22% |
+| 3613,5 | Resistenza | Min D1 del 16/12 | ★ | +27,0 $ | 33% |
+| 3600,0–3607,0 | Resistenza | Pivot P, Soglia psicologica 3600, Max H4 del 26/11 | ★★★ | +13,5 $ | 61% |
+| 3581,5–3593,1 | Zona attuale | Minimo di ieri (PDL), Chiusura di ieri, Min sessione Asia | ★★★ | 0,0 $ | — |
+| **3586,5** | **PREZZO** | | | | |
+| 3567,7–3570,6 | Supporto | Pivot S1, Min sett. scorsa (PWL), Min D1 del 02/12 | ★★★ | −15,8 $ | 62% |
+| 3544,2–3550,0 | Supporto | Pivot S2, Cifra tonda 3550 | ★ | −36,5 $ | 26% |
+| 3500,0–3506,9 | Supporto | Soglia psicologica 3500, Pivot S3, Min D1 del 20/11 | ★★★ | −79,6 $ | 7% |
 
 ## Agenda (ora di Roma)
 - _Domani 20:00_ USD · Verbali FOMC
