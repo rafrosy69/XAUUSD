@@ -1,61 +1,79 @@
 {
- "tday": "2026-12-29",
- "asof": "2026-12-29T21:50:00+00:00",
- "price": 3541.475,
+ "tday": "2026-12-30",
+ "asof": "2026-12-29T22:00:00+00:00",
+ "price": 3541.915,
  "bias": "Ribassista forte",
  "score": -0.9,
- "close": "2026-12-29T22:00:00+00:00",
- "invalidation": 3584.4,
+ "close": "2026-12-30T22:00:00+00:00",
+ "invalidation": 3584.3,
  "evaluated": false,
  "setups": [
   {
-   "id": "G",
+   "id": "A",
    "type": "fade",
    "dir": -1,
    "role": "con il trend",
    "zone_lo": 3566.6,
-   "zone_hi": 3571.1,
+   "zone_hi": 3571.0,
    "trigger": null,
    "entry": 3568.8,
-   "stop": 3584.4,
-   "risk": 15.6,
+   "stop": 3584.3,
+   "risk": 15.5,
    "targets": [
     {
-     "price": 3550.0,
-     "rr": 1.21,
-     "label": "Pivot S2 +1",
+     "price": 3541.9,
+     "rr": 1.73,
+     "label": "Minimo di ieri (PDL) +1",
      "proj": false
     },
     {
-     "price": 3506.9,
-     "rr": 3.98,
-     "label": "Soglia psicologica 3500 +2",
+     "price": 3514.4,
+     "rr": 3.51,
+     "label": "Pivot S1 +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 4.26,
+     "label": "Soglia psicologica 3500 +1",
      "proj": false
     }
    ],
-   "rr1": 1.21,
+   "rr1": 1.73,
    "title": "Vendita su rimbalzo"
   },
   {
-   "id": "H",
+   "id": "B",
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3500.0,
-   "zone_hi": 3506.9,
-   "trigger": 3500.0,
-   "entry": 3497.8,
-   "stop": 3513.3,
-   "risk": 15.6,
+   "zone_lo": 3537.3,
+   "zone_hi": 3541.9,
+   "trigger": 3537.3,
+   "entry": 3535.1,
+   "stop": 3550.6,
+   "risk": 15.5,
    "targets": [
     {
+     "price": 3514.4,
+     "rr": 1.33,
+     "label": "Pivot S1 +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 2.09,
+     "label": "Soglia psicologica 3500 +1",
+     "proj": false
+    },
+    {
      "price": 3426.4,
-     "rr": 4.59,
-     "label": "Min mese scorso",
+     "rr": 7.0,
+     "label": "Min mese scorso +1",
      "proj": false
     }
    ],
-   "rr1": 4.59,
+   "rr1": 1.33,
    "title": "Rottura ribassista"
   }
  ]
