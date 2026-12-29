@@ -1,80 +1,68 @@
 {
  "tday": "2026-12-29",
- "asof": "2026-12-29T09:06:00+00:00",
- "price": 3616.215,
- "bias": "Neutrale / laterale",
- "score": -0.025,
+ "asof": "2026-12-29T09:31:00+00:00",
+ "price": 3613.185,
+ "bias": "Ribassista",
+ "score": -0.275,
  "close": "2026-12-29T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3643.8,
  "evaluated": false,
  "setups": [
   {
-   "id": "B",
+   "id": "D",
    "type": "fade",
    "dir": -1,
-   "role": "range",
-   "zone_lo": 3677.2,
-   "zone_hi": 3690.0,
+   "role": "con il trend",
+   "zone_lo": 3621.2,
+   "zone_hi": 3630.5,
    "trigger": null,
-   "entry": 3683.6,
-   "stop": 3703.3,
-   "risk": 19.7,
+   "entry": 3625.8,
+   "stop": 3643.8,
+   "risk": 18.0,
    "targets": [
     {
-     "price": 3660.9,
-     "rr": 1.15,
-     "label": "Min H4 del 17/12",
+     "price": 3607.0,
+     "rr": 1.04,
+     "label": "Pivot P +3",
      "proj": false
     },
     {
-     "price": 3643.8,
-     "rr": 2.02,
-     "label": "Massimo di ieri (PDH) +6",
+     "price": 3593.1,
+     "rr": 1.82,
+     "label": "Minimo di ieri (PDL) +5",
      "proj": false
     },
     {
-     "price": 3630.5,
-     "rr": 2.69,
-     "label": "Pivot R1 +6",
+     "price": 3570.6,
+     "rr": 3.07,
+     "label": "Pivot S1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.15,
-   "title": "Vendita su resistenza (range)"
+   "rr1": 1.04,
+   "title": "Vendita su rimbalzo"
   },
   {
-   "id": "C",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3600.0,
-   "zone_hi": 3607.0,
-   "trigger": null,
-   "entry": 3603.5,
-   "stop": 3586.7,
-   "risk": 16.9,
+   "id": "E",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3566.6,
+   "zone_hi": 3571.1,
+   "trigger": 3566.6,
+   "entry": 3564.4,
+   "stop": 3580.0,
+   "risk": 15.6,
    "targets": [
     {
-     "price": 3621.2,
-     "rr": 1.05,
-     "label": "Pivot R1 +6",
-     "proj": false
-    },
-    {
-     "price": 3635.7,
-     "rr": 1.91,
-     "label": "Massimo di ieri (PDH) +6",
-     "proj": false
-    },
-    {
-     "price": 3650.0,
-     "rr": 2.76,
-     "label": "Cifra tonda 3650 +1",
+     "price": 3514.4,
+     "rr": 3.22,
+     "label": "Min H4 del 20/11",
      "proj": false
     }
    ],
-   "rr1": 1.05,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 3.22,
+   "title": "Rottura ribassista"
   }
  ]
 }
