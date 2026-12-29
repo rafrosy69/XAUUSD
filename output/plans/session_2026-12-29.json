@@ -38,6 +38,80 @@
    "pub": "2026-12-29T07:57:00+00:00",
    "official": true,
    "withdrawn": null
+  },
+  {
+   "id": "B",
+   "type": "fade",
+   "dir": -1,
+   "role": "range",
+   "zone_lo": 3677.2,
+   "zone_hi": 3690.0,
+   "trigger": null,
+   "entry": 3683.6,
+   "stop": 3703.3,
+   "risk": 19.7,
+   "targets": [
+    {
+     "price": 3660.9,
+     "rr": 1.15,
+     "label": "Min H4 del 17/12",
+     "proj": false
+    },
+    {
+     "price": 3643.8,
+     "rr": 2.02,
+     "label": "Massimo di ieri (PDH) +6",
+     "proj": false
+    },
+    {
+     "price": 3630.5,
+     "rr": 2.69,
+     "label": "Pivot R1 +5",
+     "proj": false
+    }
+   ],
+   "rr1": 1.15,
+   "title": "Vendita su resistenza (range)",
+   "pub": "2026-12-29T08:15:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "C",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3600.0,
+   "zone_hi": 3607.0,
+   "trigger": null,
+   "entry": 3603.5,
+   "stop": 3586.7,
+   "risk": 16.9,
+   "targets": [
+    {
+     "price": 3621.2,
+     "rr": 1.05,
+     "label": "Pivot R1 +5",
+     "proj": false
+    },
+    {
+     "price": 3635.7,
+     "rr": 1.91,
+     "label": "Massimo di ieri (PDH) +6",
+     "proj": false
+    },
+    {
+     "price": 3650.0,
+     "rr": 2.76,
+     "label": "Cifra tonda 3650 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.05,
+   "title": "Acquisto su supporto (range)",
+   "pub": "2026-12-29T08:15:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
