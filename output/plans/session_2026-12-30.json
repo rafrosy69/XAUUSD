@@ -75,6 +75,43 @@
    "pub": "2026-12-30T07:41:00+00:00",
    "official": true,
    "withdrawn": null
+  },
+  {
+   "id": "C",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3567.7,
+   "zone_hi": 3572.6,
+   "trigger": null,
+   "entry": 3570.1,
+   "stop": 3585.9,
+   "risk": 15.8,
+   "targets": [
+    {
+     "price": 3550.0,
+     "rr": 1.28,
+     "label": "Minimo di ieri (PDL) +3",
+     "proj": false
+    },
+    {
+     "price": 3514.4,
+     "rr": 3.54,
+     "label": "Pivot S1 +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 4.28,
+     "label": "Soglia psicologica 3500 +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.28,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-30T08:32:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
