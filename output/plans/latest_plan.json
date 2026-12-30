@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-30",
- "asof": "2026-12-30T05:10:00+00:00",
- "price": 3561.525,
+ "asof": "2026-12-30T05:35:00+00:00",
+ "price": 3565.417,
  "bias": "Ribassista forte",
- "score": -0.8,
+ "score": -0.65,
  "close": "2026-12-30T22:00:00+00:00",
  "invalidation": 3614.7,
  "evaluated": false,
@@ -23,7 +23,7 @@
     {
      "price": 3570.6,
      "rr": 1.84,
-     "label": "Min sett. scorsa (PWL) +1",
+     "label": "Min sett. scorsa (PWL) +2",
      "proj": false
     },
     {
