@@ -1,0 +1,68 @@
+{
+ "tday": "2026-12-31",
+ "asof": "2026-12-30T22:00:00+00:00",
+ "price": 3524.945,
+ "bias": "Ribassista forte",
+ "score": -1.0,
+ "close": "2026-12-31T22:00:00+00:00",
+ "invalidation": 3585.6,
+ "evaluated": false,
+ "setups": [
+  {
+   "id": "A",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3567.7,
+   "zone_hi": 3572.6,
+   "trigger": null,
+   "entry": 3570.1,
+   "stop": 3585.6,
+   "risk": 15.4,
+   "targets": [
+    {
+     "price": 3537.0,
+     "rr": 2.15,
+     "label": "Pivot P +1",
+     "proj": false
+    },
+    {
+     "price": 3514.4,
+     "rr": 3.61,
+     "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 4.37,
+     "label": "Pivot S1 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 2.15,
+   "title": "Vendita su rimbalzo"
+  },
+  {
+   "id": "B",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3524.9,
+   "zone_hi": 3530.5,
+   "trigger": 3524.9,
+   "entry": 3522.8,
+   "stop": 3537.9,
+   "risk": 15.2,
+   "targets": [
+    {
+     "price": 3502.7,
+     "rr": 1.33,
+     "label": "Pivot S1 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.33,
+   "title": "Rottura ribassista"
+  }
+ ]
+}
