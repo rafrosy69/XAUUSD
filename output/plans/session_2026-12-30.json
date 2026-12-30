@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-30",
- "official_asof": "2026-12-30T07:16:00+00:00",
+ "official_asof": "2026-12-30T07:41:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.84,
    "title": "Vendita su rimbalzo",
-   "pub": "2026-12-30T07:16:00+00:00",
+   "pub": "2026-12-30T07:41:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -62,11 +62,17 @@
      "rr": 2.09,
      "label": "Soglia psicologica 3500 +1",
      "proj": false
+    },
+    {
+     "price": 3426.4,
+     "rr": 7.0,
+     "label": "Min mese scorso +1",
+     "proj": false
     }
    ],
    "rr1": 1.33,
    "title": "Rottura ribassista",
-   "pub": "2026-12-30T07:16:00+00:00",
+   "pub": "2026-12-30T07:41:00+00:00",
    "official": true,
    "withdrawn": null
   }
