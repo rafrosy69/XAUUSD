@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-30",
- "asof": "2026-12-30T06:00:00+00:00",
- "price": 3566.465,
- "bias": "Ribassista forte",
- "score": -0.65,
+ "asof": "2026-12-30T06:25:00+00:00",
+ "price": 3571.485,
+ "bias": "Ribassista",
+ "score": -0.55,
  "close": "2026-12-30T22:00:00+00:00",
  "invalidation": 3614.7,
  "evaluated": false,
@@ -64,12 +64,6 @@
      "price": 3502.7,
      "rr": 2.09,
      "label": "Soglia psicologica 3500 +1",
-     "proj": false
-    },
-    {
-     "price": 3426.4,
-     "rr": 7.0,
-     "label": "Min mese scorso +1",
      "proj": false
     }
    ],
