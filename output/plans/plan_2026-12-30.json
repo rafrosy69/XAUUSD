@@ -1,7 +1,7 @@
 {
  "tday": "2026-12-30",
- "asof": "2026-12-30T01:38:00+00:00",
- "price": 3550.501,
+ "asof": "2026-12-30T02:04:00+00:00",
+ "price": 3551.185,
  "bias": "Ribassista forte",
  "score": -0.9,
  "close": "2026-12-30T22:00:00+00:00",
@@ -23,7 +23,7 @@
     {
      "price": 3550.0,
      "rr": 1.21,
-     "label": "Minimo di ieri (PDL) +4",
+     "label": "Minimo di ieri (PDL) +3",
      "proj": false
     },
     {
