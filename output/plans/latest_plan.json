@@ -1,68 +1,46 @@
 {
  "tday": "2026-12-30",
- "asof": "2026-12-30T13:46:00+00:00",
- "price": 3530.405,
+ "asof": "2026-12-30T14:12:00+00:00",
+ "price": 3546.465,
  "bias": "Ribassista forte",
- "score": -1.0,
+ "score": -0.9,
  "close": "2026-12-30T22:00:00+00:00",
- "invalidation": 3563.3,
+ "invalidation": 3585.9,
  "evaluated": false,
  "setups": [
   {
-   "id": "D",
+   "id": "F",
    "type": "fade",
    "dir": -1,
    "role": "con il trend",
-   "zone_lo": 3537.3,
-   "zone_hi": 3550.0,
+   "zone_lo": 3567.7,
+   "zone_hi": 3572.6,
    "trigger": null,
-   "entry": 3543.6,
-   "stop": 3563.3,
-   "risk": 19.7,
+   "entry": 3570.1,
+   "stop": 3585.9,
+   "risk": 15.8,
    "targets": [
     {
+     "price": 3550.0,
+     "rr": 1.28,
+     "label": "Minimo di ieri (PDL) +4",
+     "proj": false
+    },
+    {
      "price": 3514.4,
-     "rr": 1.49,
+     "rr": 3.54,
      "label": "Pivot S1 +1",
      "proj": false
     },
     {
      "price": 3502.7,
-     "rr": 2.08,
+     "rr": 4.28,
      "label": "Soglia psicologica 3500 +1",
      "proj": false
-    },
-    {
-     "price": 3426.4,
-     "rr": 5.96,
-     "label": "Min mese scorso +1",
-     "proj": false
     }
    ],
-   "rr1": 1.49,
+   "rr1": 1.28,
    "title": "Vendita su rimbalzo"
-  },
-  {
-   "id": "E",
-   "type": "break",
-   "dir": -1,
-   "role": "con il trend · rottura",
-   "zone_lo": 3510.7,
-   "zone_hi": 3515.2,
-   "trigger": 3510.7,
-   "entry": 3508.5,
-   "stop": 3524.0,
-   "risk": 15.5,
-   "targets": [
-    {
-     "price": 3426.4,
-     "rr": 5.29,
-     "label": "Min mese scorso +1",
-     "proj": false
-    }
-   ],
-   "rr1": 5.29,
-   "title": "Rottura ribassista"
   }
  ]
 }
