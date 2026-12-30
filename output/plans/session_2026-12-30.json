@@ -1,6 +1,6 @@
 {
  "tday": "2026-12-30",
- "official_asof": "2026-12-30T00:47:00+00:00",
+ "official_asof": "2026-12-30T01:12:00+00:00",
  "setups": [
   {
    "id": "A",
@@ -17,7 +17,7 @@
     {
      "price": 3550.0,
      "rr": 1.21,
-     "label": "Minimo di ieri (PDL) +5",
+     "label": "Minimo di ieri (PDL) +4",
      "proj": false
     },
     {
@@ -35,7 +35,7 @@
    ],
    "rr1": 1.21,
    "title": "Vendita su rimbalzo",
-   "pub": "2026-12-30T00:47:00+00:00",
+   "pub": "2026-12-30T01:12:00+00:00",
    "official": true,
    "withdrawn": null
   },
@@ -44,35 +44,23 @@
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3537.3,
-   "zone_hi": 3550.0,
-   "trigger": 3537.3,
-   "entry": 3535.1,
-   "stop": 3550.6,
+   "zone_lo": 3510.7,
+   "zone_hi": 3515.2,
+   "trigger": 3510.7,
+   "entry": 3508.5,
+   "stop": 3524.0,
    "risk": 15.5,
    "targets": [
     {
-     "price": 3514.4,
-     "rr": 1.33,
-     "label": "Pivot S1 +1",
-     "proj": false
-    },
-    {
-     "price": 3502.7,
-     "rr": 2.09,
-     "label": "Soglia psicologica 3500 +1",
-     "proj": false
-    },
-    {
      "price": 3426.4,
-     "rr": 7.0,
+     "rr": 5.29,
      "label": "Min mese scorso +1",
      "proj": false
     }
    ],
-   "rr1": 1.33,
+   "rr1": 5.29,
    "title": "Rottura ribassista",
-   "pub": "2026-12-30T00:47:00+00:00",
+   "pub": "2026-12-30T01:12:00+00:00",
    "official": true,
    "withdrawn": null
   }
