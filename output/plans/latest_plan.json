@@ -1,45 +1,39 @@
 {
  "tday": "2026-12-31",
- "asof": "2026-12-31T11:50:00+00:00",
- "price": 3559.175,
- "bias": "Ribassista",
- "score": -0.425,
+ "asof": "2026-12-31T12:20:00+00:00",
+ "price": 3554.095,
+ "bias": "Ribassista forte",
+ "score": -0.7,
  "close": "2026-12-31T22:00:00+00:00",
  "invalidation": 3585.6,
  "evaluated": false,
  "setups": [
   {
-   "id": "Q",
+   "id": "R",
    "type": "break",
    "dir": -1,
    "role": "con il trend · rottura",
-   "zone_lo": 3557.4,
-   "zone_hi": 3561.7,
-   "trigger": 3557.4,
-   "entry": 3555.2,
-   "stop": 3570.4,
+   "zone_lo": 3534.8,
+   "zone_hi": 3539.2,
+   "trigger": 3534.8,
+   "entry": 3532.7,
+   "stop": 3547.8,
    "risk": 15.2,
    "targets": [
     {
-     "price": 3537.0,
-     "rr": 1.2,
-     "label": "Pivot P",
-     "proj": false
-    },
-    {
      "price": 3514.4,
-     "rr": 2.7,
+     "rr": 1.21,
      "label": "Minimo di ieri (PDL) +2",
      "proj": false
     },
     {
      "price": 3502.7,
-     "rr": 3.47,
+     "rr": 1.98,
      "label": "Pivot S1 +2",
      "proj": false
     }
    ],
-   "rr1": 1.2,
+   "rr1": 1.21,
    "title": "Rottura ribassista"
   }
  ]
