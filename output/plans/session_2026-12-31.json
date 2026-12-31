@@ -149,7 +149,7 @@
    "title": "Vendita su resistenza (range)",
    "pub": "2026-12-31T02:58:00+00:00",
    "official": false,
-   "withdrawn": null
+   "withdrawn": "2026-12-31T08:09:00+00:00"
   },
   {
    "id": "F",
@@ -222,6 +222,43 @@
    "rr1": 1.22,
    "title": "Rottura ribassista",
    "pub": "2026-12-31T07:43:00+00:00",
+   "official": false,
+   "withdrawn": null
+  },
+  {
+   "id": "H",
+   "type": "fade",
+   "dir": -1,
+   "role": "con il trend",
+   "zone_lo": 3619.7,
+   "zone_hi": 3630.5,
+   "trigger": null,
+   "entry": 3625.1,
+   "stop": 3643.5,
+   "risk": 18.4,
+   "targets": [
+    {
+     "price": 3607.0,
+     "rr": 0.98,
+     "label": "Max H4 del 26/11 +1",
+     "proj": false
+    },
+    {
+     "price": 3587.2,
+     "rr": 2.06,
+     "label": "Max sessione Asia +3",
+     "proj": false
+    },
+    {
+     "price": 3572.6,
+     "rr": 2.85,
+     "label": "Massimo di ieri (PDH) +2",
+     "proj": false
+    }
+   ],
+   "rr1": 0.98,
+   "title": "Vendita su rimbalzo",
+   "pub": "2026-12-31T08:09:00+00:00",
    "official": false,
    "withdrawn": null
   }
