@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-31",
- "asof": "2026-12-31T19:35:00+00:00",
- "price": 3577.395,
+ "asof": "2026-12-31T20:10:00+00:00",
+ "price": 3575.485,
  "bias": "Neutrale / laterale",
- "score": 0.025,
+ "score": -0.075,
  "close": "2026-12-31T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -35,7 +35,7 @@
     {
      "price": 3572.6,
      "rr": 2.85,
-     "label": "Massimo di ieri (PDH) +2",
+     "label": "Massimo di ieri (PDH) +3",
      "proj": false
     }
    ],
@@ -63,7 +63,7 @@
     {
      "price": 3567.7,
      "rr": 2.54,
-     "label": "Massimo di ieri (PDH) +2",
+     "label": "Massimo di ieri (PDH) +3",
      "proj": false
     },
     {
