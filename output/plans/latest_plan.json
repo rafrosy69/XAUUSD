@@ -1,79 +1,79 @@
 {
- "tday": "2026-12-31",
- "asof": "2026-12-31T21:51:00+00:00",
- "price": 3579.057,
+ "tday": "2027-01-01",
+ "asof": "2026-12-31T22:00:00+00:00",
+ "price": 3577.098,
  "bias": "Neutrale / laterale",
  "score": 0.025,
- "close": "2026-12-31T22:00:00+00:00",
+ "close": "2027-01-01T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "S",
+   "id": "A",
    "type": "fade",
    "dir": -1,
    "role": "range",
-   "zone_lo": 3619.7,
-   "zone_hi": 3630.5,
+   "zone_lo": 3607.0,
+   "zone_hi": 3613.5,
    "trigger": null,
-   "entry": 3625.1,
-   "stop": 3643.5,
-   "risk": 18.4,
+   "entry": 3610.3,
+   "stop": 3626.4,
+   "risk": 16.2,
    "targets": [
     {
-     "price": 3607.0,
-     "rr": 0.98,
-     "label": "Max H4 del 26/11",
+     "price": 3593.8,
+     "rr": 1.01,
+     "label": "Massimo di ieri (PDH)",
      "proj": false
     },
     {
-     "price": 3587.2,
-     "rr": 2.06,
-     "label": "Max sessione Asia +3",
+     "price": 3570.6,
+     "rr": 2.45,
+     "label": "Min sett. scorsa (PWL) +2",
      "proj": false
     },
     {
-     "price": 3572.6,
-     "rr": 2.85,
-     "label": "Massimo di ieri (PDH) +3",
+     "price": 3559.9,
+     "rr": 3.11,
+     "label": "Pivot P +1",
      "proj": false
     }
    ],
-   "rr1": 0.98,
+   "rr1": 1.01,
    "title": "Vendita su resistenza (range)"
   },
   {
-   "id": "T",
+   "id": "B",
    "type": "fade",
    "dir": 1,
    "role": "range",
-   "zone_lo": 3524.9,
-   "zone_hi": 3530.5,
+   "zone_lo": 3508.8,
+   "zone_hi": 3514.4,
    "trigger": null,
-   "entry": 3527.7,
-   "stop": 3512.0,
+   "entry": 3511.6,
+   "stop": 3495.8,
    "risk": 15.8,
    "targets": [
     {
      "price": 3548.3,
-     "rr": 1.31,
+     "rr": 2.33,
      "label": "Cifra tonda 3550 +1",
      "proj": false
     },
     {
      "price": 3567.7,
-     "rr": 2.54,
-     "label": "Massimo di ieri (PDH) +3",
+     "rr": 3.56,
+     "label": "Min sett. scorsa (PWL) +2",
      "proj": false
     },
     {
-     "price": 3579.3,
-     "rr": 3.27,
-     "label": "Max sessione Asia +3",
+     "price": 3593.8,
+     "rr": 5.22,
+     "label": "Massimo di ieri (PDH)",
      "proj": false
     }
    ],
-   "rr1": 1.31,
+   "rr1": 2.33,
    "title": "Acquisto su supporto (range)"
   }
  ]

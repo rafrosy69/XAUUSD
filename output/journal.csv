@@ -62,3 +62,5 @@ seduta,piano_delle,trend,setup,titolo,esito,R,ingresso,uscita
 2026-12-29,08:57,Neutrale / laterale,A,Vendita su resistenza (range),non attivato,0.0,,
 2026-12-30,08:41,Ribassista forte,A,Vendita su rimbalzo,non attivato,0.0,,
 2026-12-30,08:41,Ribassista forte,B,Rottura ribassista,stop,-1.0,3533.865,3550.6
+2026-12-31,23:00,Ribassista forte,A,Vendita su rimbalzo,stop,-1.0,3570.1,3585.6
+2026-12-31,23:00,Ribassista forte,B,Rottura ribassista,stop,-1.0,3523.515,3537.9
