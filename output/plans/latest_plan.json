@@ -1,9 +1,9 @@
 {
  "tday": "2026-12-31",
- "asof": "2026-12-31T14:51:00+00:00",
- "price": 3578.895,
+ "asof": "2026-12-31T15:10:00+00:00",
+ "price": 3591.885,
  "bias": "Neutrale / laterale",
- "score": -0.125,
+ "score": -0.075,
  "close": "2026-12-31T22:00:00+00:00",
  "invalidation": null,
  "evaluated": false,
@@ -55,9 +55,15 @@
    "risk": 15.8,
    "targets": [
     {
-     "price": 3558.6,
-     "rr": 1.96,
-     "label": "Pivot R1 +3",
+     "price": 3548.3,
+     "rr": 1.31,
+     "label": "Cifra tonda 3550 +1",
+     "proj": false
+    },
+    {
+     "price": 3567.7,
+     "rr": 2.54,
+     "label": "Massimo di ieri (PDH) +2",
      "proj": false
     },
     {
@@ -65,15 +71,9 @@
      "rr": 3.27,
      "label": "Max sessione Asia +3",
      "proj": false
-    },
-    {
-     "price": 3596.1,
-     "rr": 4.34,
-     "label": "Soglia psicologica 3600 +3",
-     "proj": false
     }
    ],
-   "rr1": 1.96,
+   "rr1": 1.31,
    "title": "Acquisto su supporto (range)"
   }
  ]
