@@ -1,68 +1,80 @@
 {
  "tday": "2026-12-31",
- "asof": "2026-12-31T02:32:00+00:00",
- "price": 3535.985,
- "bias": "Ribassista forte",
- "score": -0.65,
+ "asof": "2026-12-31T02:58:00+00:00",
+ "price": 3567.841,
+ "bias": "Neutrale / laterale",
+ "score": -0.225,
  "close": "2026-12-31T22:00:00+00:00",
- "invalidation": 3585.6,
+ "invalidation": null,
  "evaluated": false,
  "setups": [
   {
-   "id": "A",
+   "id": "E",
    "type": "fade",
    "dir": -1,
-   "role": "con il trend",
-   "zone_lo": 3567.7,
-   "zone_hi": 3572.6,
+   "role": "range",
+   "zone_lo": 3596.4,
+   "zone_hi": 3600.7,
    "trigger": null,
-   "entry": 3570.1,
-   "stop": 3585.6,
-   "risk": 15.4,
+   "entry": 3598.5,
+   "stop": 3613.7,
+   "risk": 15.2,
    "targets": [
     {
-     "price": 3537.0,
-     "rr": 2.15,
-     "label": "Pivot P +1",
+     "price": 3572.6,
+     "rr": 1.71,
+     "label": "Massimo di ieri (PDH) +3",
+     "proj": false
+    },
+    {
+     "price": 3530.5,
+     "rr": 4.49,
+     "label": "Chiusura di ieri +2",
      "proj": false
     },
     {
      "price": 3514.4,
-     "rr": 3.61,
+     "rr": 5.56,
      "label": "Minimo di ieri (PDL) +1",
+     "proj": false
+    }
+   ],
+   "rr1": 1.71,
+   "title": "Vendita su resistenza (range)"
+  },
+  {
+   "id": "F",
+   "type": "fade",
+   "dir": 1,
+   "role": "range",
+   "zone_lo": 3524.9,
+   "zone_hi": 3530.5,
+   "trigger": null,
+   "entry": 3527.7,
+   "stop": 3512.0,
+   "risk": 15.8,
+   "targets": [
+    {
+     "price": 3558.6,
+     "rr": 1.96,
+     "label": "Pivot R1 +2",
      "proj": false
     },
     {
-     "price": 3502.7,
-     "rr": 4.37,
-     "label": "Pivot S1 +2",
+     "price": 3581.5,
+     "rr": 3.41,
+     "label": "Min H4 del 28/12 +2",
      "proj": false
-    }
-   ],
-   "rr1": 2.15,
-   "title": "Vendita su rimbalzo"
-  },
-  {
-   "id": "D",
-   "type": "break",
-   "dir": -1,
-   "role": "con il trend · rottura",
-   "zone_lo": 3524.9,
-   "zone_hi": 3530.5,
-   "trigger": 3524.9,
-   "entry": 3522.8,
-   "stop": 3537.9,
-   "risk": 15.2,
-   "targets": [
+    },
     {
-     "price": 3502.7,
-     "rr": 1.33,
-     "label": "Pivot S1 +2",
+     "price": 3596.1,
+     "rr": 4.34,
+     "label": "Soglia psicologica 3600 +3",
      "proj": false
     }
    ],
-   "rr1": 1.33,
-   "title": "Rottura ribassista"
+   "rr1": 1.96,
+   "title": "Acquisto su supporto (range)"
   }
  ]
 }
