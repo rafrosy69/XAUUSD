@@ -1,80 +1,40 @@
 {
  "tday": "2026-12-31",
- "asof": "2026-12-31T08:33:00+00:00",
- "price": 3567.305,
- "bias": "Neutrale / laterale",
- "score": -0.225,
+ "asof": "2026-12-31T08:59:00+00:00",
+ "price": 3558.545,
+ "bias": "Ribassista",
+ "score": -0.575,
  "close": "2026-12-31T22:00:00+00:00",
- "invalidation": null,
+ "invalidation": 3585.6,
  "evaluated": false,
  "setups": [
   {
-   "id": "H",
-   "type": "fade",
+   "id": "K",
+   "type": "break",
    "dir": -1,
-   "role": "range",
-   "zone_lo": 3619.7,
-   "zone_hi": 3630.5,
-   "trigger": null,
-   "entry": 3625.1,
-   "stop": 3643.5,
-   "risk": 18.4,
+   "role": "con il trend · rottura",
+   "zone_lo": 3534.8,
+   "zone_hi": 3539.2,
+   "trigger": 3534.8,
+   "entry": 3532.7,
+   "stop": 3547.8,
+   "risk": 15.2,
    "targets": [
     {
-     "price": 3607.0,
-     "rr": 0.98,
-     "label": "Max H4 del 26/11 +1",
+     "price": 3514.4,
+     "rr": 1.21,
+     "label": "Minimo di ieri (PDL) +2",
      "proj": false
     },
     {
-     "price": 3587.2,
-     "rr": 2.06,
-     "label": "Max sessione Asia +3",
-     "proj": false
-    },
-    {
-     "price": 3572.6,
-     "rr": 2.85,
-     "label": "Massimo di ieri (PDH) +2",
+     "price": 3502.7,
+     "rr": 1.98,
+     "label": "Pivot S1 +2",
      "proj": false
     }
    ],
-   "rr1": 0.98,
-   "title": "Vendita su resistenza (range)"
-  },
-  {
-   "id": "J",
-   "type": "fade",
-   "dir": 1,
-   "role": "range",
-   "zone_lo": 3524.9,
-   "zone_hi": 3530.5,
-   "trigger": null,
-   "entry": 3527.7,
-   "stop": 3512.0,
-   "risk": 15.8,
-   "targets": [
-    {
-     "price": 3558.6,
-     "rr": 1.96,
-     "label": "Pivot R1 +2",
-     "proj": false
-    },
-    {
-     "price": 3579.3,
-     "rr": 3.27,
-     "label": "Max sessione Asia +3",
-     "proj": false
-    },
-    {
-     "price": 3596.1,
-     "rr": 4.34,
-     "label": "Soglia psicologica 3600 +3",
-     "proj": false
-    }
-   ],
-   "rr1": 1.96,
-   "title": "Acquisto su supporto (range)"
+   "rr1": 1.21,
+   "title": "Rottura ribassista"
   }
  ]
 }
