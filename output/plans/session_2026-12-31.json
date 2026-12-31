@@ -118,7 +118,7 @@
    "id": "E",
    "type": "fade",
    "dir": -1,
-   "role": "range",
+   "role": "con il trend",
    "zone_lo": 3596.4,
    "zone_hi": 3600.7,
    "trigger": null,
@@ -185,6 +185,43 @@
    "rr1": 1.96,
    "title": "Acquisto su supporto (range)",
    "pub": "2026-12-31T02:58:00+00:00",
+   "official": false,
+   "withdrawn": "2026-12-31T07:43:00+00:00"
+  },
+  {
+   "id": "G",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3557.6,
+   "zone_hi": 3562.0,
+   "trigger": 3557.6,
+   "entry": 3555.5,
+   "stop": 3570.6,
+   "risk": 15.2,
+   "targets": [
+    {
+     "price": 3537.0,
+     "rr": 1.22,
+     "label": "Pivot P",
+     "proj": false
+    },
+    {
+     "price": 3514.4,
+     "rr": 2.71,
+     "label": "Minimo di ieri (PDL) +2",
+     "proj": false
+    },
+    {
+     "price": 3502.7,
+     "rr": 3.48,
+     "label": "Pivot S1 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.22,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-31T07:43:00+00:00",
    "official": false,
    "withdrawn": null
   }
