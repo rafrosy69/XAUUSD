@@ -88,6 +88,31 @@
    "pub": "2026-12-30T23:21:00+00:00",
    "official": false,
    "withdrawn": "2026-12-31T01:43:00+00:00"
+  },
+  {
+   "id": "D",
+   "type": "break",
+   "dir": -1,
+   "role": "con il trend · rottura",
+   "zone_lo": 3524.9,
+   "zone_hi": 3530.5,
+   "trigger": 3524.9,
+   "entry": 3522.8,
+   "stop": 3537.9,
+   "risk": 15.2,
+   "targets": [
+    {
+     "price": 3502.7,
+     "rr": 1.33,
+     "label": "Pivot S1 +2",
+     "proj": false
+    }
+   ],
+   "rr1": 1.33,
+   "title": "Rottura ribassista",
+   "pub": "2026-12-31T02:32:00+00:00",
+   "official": false,
+   "withdrawn": null
   }
  ]
 }
